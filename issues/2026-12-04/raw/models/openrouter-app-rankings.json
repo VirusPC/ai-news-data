@@ -1,0 +1,268 @@
+{
+  "skipped": false,
+  "board": "apps",
+  "source": "OpenRouter",
+  "source_url": "https://openrouter.ai/apps",
+  "endpoint": "https://openrouter.ai/api/v1/datasets/app-rankings",
+  "license": "CC BY 4.0",
+  "citation": "Source: OpenRouter (openrouter.ai/apps), as of 2026-12-04T01:27:54.491Z. Licensed under CC BY 4.0.",
+  "meta": {
+    "as_of": "2026-12-04T01:27:54.491Z",
+    "version": "v1",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-03"
+  },
+  "fetched_at": "2026-12-04T09:27:54+08:00",
+  "sort": "popular",
+  "category": null,
+  "unit": "trillion tokens (prompt+completion)",
+  "window": {
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-03"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "model": "Claude Code",
+      "organization": "app",
+      "score": 12.84,
+      "total_tokens": "12841865202333",
+      "app_id": 2627404,
+      "total_requests": 104225159
+    },
+    {
+      "rank": 2,
+      "model": "Hermes Agent",
+      "organization": "app",
+      "score": 12.3,
+      "total_tokens": "12302468446470",
+      "app_id": 3067167,
+      "total_requests": 112421355
+    },
+    {
+      "rank": 3,
+      "model": "Kilo Code",
+      "organization": "app",
+      "score": 7.86,
+      "total_tokens": "7862496689651",
+      "app_id": 2262242,
+      "total_requests": 72699629
+    },
+    {
+      "rank": 4,
+      "model": "pi",
+      "organization": "app",
+      "score": 6.85,
+      "total_tokens": "6848985070330",
+      "app_id": 2853275,
+      "total_requests": 79422964
+    },
+    {
+      "rank": 5,
+      "model": "Strix",
+      "organization": "app",
+      "score": 2.69,
+      "total_tokens": "2688393354242",
+      "app_id": 3003505,
+      "total_requests": 27711780
+    },
+    {
+      "rank": 6,
+      "model": "Codex",
+      "organization": "app",
+      "score": 2.67,
+      "total_tokens": "2671394460487",
+      "app_id": 2668297,
+      "total_requests": 34486417
+    },
+    {
+      "rank": 7,
+      "model": "DeepSeek Harness",
+      "organization": "app",
+      "score": 2.36,
+      "total_tokens": "2355776392739",
+      "app_id": 4706207,
+      "total_requests": 16165152
+    },
+    {
+      "rank": 8,
+      "model": "omp",
+      "organization": "app",
+      "score": 2.22,
+      "total_tokens": "2221908746321",
+      "app_id": 3682314,
+      "total_requests": 21926592
+    },
+    {
+      "rank": 9,
+      "model": "OpenClaw",
+      "organization": "app",
+      "score": 1.65,
+      "total_tokens": "1652159050275",
+      "app_id": 2725608,
+      "total_requests": 17821757
+    },
+    {
+      "rank": 10,
+      "model": "OpenHands",
+      "organization": "app",
+      "score": 1.19,
+      "total_tokens": "1192363723174",
+      "app_id": 189563,
+      "total_requests": 12022820
+    },
+    {
+      "rank": 11,
+      "model": "Portkey AI",
+      "organization": "app",
+      "score": 0.94,
+      "total_tokens": "937004186359",
+      "app_id": 169295,
+      "total_requests": 76244227
+    },
+    {
+      "rank": 12,
+      "model": "ISEKAI ZERO",
+      "organization": "app",
+      "score": 0.9,
+      "total_tokens": "895695345645",
+      "app_id": 2699842,
+      "total_requests": 11546345
+    },
+    {
+      "rank": 13,
+      "model": "HighLevel",
+      "organization": "app",
+      "score": 0.57,
+      "total_tokens": "570447025145",
+      "app_id": 4580044,
+      "total_requests": 8948005
+    },
+    {
+      "rank": 14,
+      "model": "Freebuff",
+      "organization": "app",
+      "score": 0.5,
+      "total_tokens": "501276790111",
+      "app_id": 4137556,
+      "total_requests": 6123145
+    },
+    {
+      "rank": 15,
+      "model": "Hello Minds, powered by Ethoswarm",
+      "organization": "app",
+      "score": 0.45,
+      "total_tokens": "449243833128",
+      "app_id": 4132065,
+      "total_requests": 2832681
+    }
+  ],
+  "data": [
+    {
+      "rank": 1,
+      "app_id": 2627404,
+      "app_name": "Claude Code",
+      "total_tokens": "12841865202333",
+      "total_requests": 104225159
+    },
+    {
+      "rank": 2,
+      "app_id": 3067167,
+      "app_name": "Hermes Agent",
+      "total_tokens": "12302468446470",
+      "total_requests": 112421355
+    },
+    {
+      "rank": 3,
+      "app_id": 2262242,
+      "app_name": "Kilo Code",
+      "total_tokens": "7862496689651",
+      "total_requests": 72699629
+    },
+    {
+      "rank": 4,
+      "app_id": 2853275,
+      "app_name": "pi",
+      "total_tokens": "6848985070330",
+      "total_requests": 79422964
+    },
+    {
+      "rank": 5,
+      "app_id": 3003505,
+      "app_name": "Strix",
+      "total_tokens": "2688393354242",
+      "total_requests": 27711780
+    },
+    {
+      "rank": 6,
+      "app_id": 2668297,
+      "app_name": "Codex",
+      "total_tokens": "2671394460487",
+      "total_requests": 34486417
+    },
+    {
+      "rank": 7,
+      "app_id": 4706207,
+      "app_name": "DeepSeek Harness",
+      "total_tokens": "2355776392739",
+      "total_requests": 16165152
+    },
+    {
+      "rank": 8,
+      "app_id": 3682314,
+      "app_name": "omp",
+      "total_tokens": "2221908746321",
+      "total_requests": 21926592
+    },
+    {
+      "rank": 9,
+      "app_id": 2725608,
+      "app_name": "OpenClaw",
+      "total_tokens": "1652159050275",
+      "total_requests": 17821757
+    },
+    {
+      "rank": 10,
+      "app_id": 189563,
+      "app_name": "OpenHands",
+      "total_tokens": "1192363723174",
+      "total_requests": 12022820
+    },
+    {
+      "rank": 11,
+      "app_id": 169295,
+      "app_name": "Portkey AI",
+      "total_tokens": "937004186359",
+      "total_requests": 76244227
+    },
+    {
+      "rank": 12,
+      "app_id": 2699842,
+      "app_name": "ISEKAI ZERO",
+      "total_tokens": "895695345645",
+      "total_requests": 11546345
+    },
+    {
+      "rank": 13,
+      "app_id": 4580044,
+      "app_name": "HighLevel",
+      "total_tokens": "570447025145",
+      "total_requests": 8948005
+    },
+    {
+      "rank": 14,
+      "app_id": 4137556,
+      "app_name": "Freebuff",
+      "total_tokens": "501276790111",
+      "total_requests": 6123145
+    },
+    {
+      "rank": 15,
+      "app_id": 4132065,
+      "app_name": "Hello Minds, powered by Ethoswarm",
+      "total_tokens": "449243833128",
+      "total_requests": 2832681
+    }
+  ],
+  "ok": true
+}

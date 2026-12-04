@@ -1,0 +1,10 @@
+{
+  "id": "https://www.philschmid.de/what-are-agent-swarms",
+  "title": "What Are Agent Swarms?",
+  "date": "2026-12-01",
+  "source": "raw/articles/feeds.json",
+  "publisher": "philschmid",
+  "category": "博客",
+  "url": "https://www.philschmid.de/",
+  "text": "Agent swarms run isolated peer agents in parallel around a shared message board with an independent verifier—using extra compute for parallel execution, clean context windows, and flexible model routing."
+}

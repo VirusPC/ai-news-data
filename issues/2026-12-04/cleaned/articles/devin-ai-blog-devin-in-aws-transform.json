@@ -1,0 +1,10 @@
+{
+  "id": "https://devin.ai/blog/devin-in-aws-transform",
+  "title": "Introducing Devin in AWS Transform: From modernized code to production on AWS",
+  "date": "2026-12-02",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Cognition",
+  "category": "博客",
+  "url": "https://devin.ai/blog",
+  "text": "Devin is now in AWS Transform. Start a Devin session from the job chat, and review its pull requests, test results and screenshots in the same job."
+}

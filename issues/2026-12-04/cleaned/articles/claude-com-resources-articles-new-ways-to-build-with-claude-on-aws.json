@@ -1,0 +1,10 @@
+{
+  "id": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+  "title": "New ways to build with Claude on AWS",
+  "date": "2026-12-02",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://claude.com/resources/articles",
+  "text": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude."
+}

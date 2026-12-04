@@ -1,0 +1,108 @@
+{
+  "skill": {
+    "name": "weekly-ai-blogs-digest",
+    "version": "0.0.12"
+  },
+  "themes": [
+    {
+      "kind": "model",
+      "tag": "推理效率",
+      "text": "本期新模型卡都把单位消耗和推理效率写成和分数同等重要的指标。MiniMax M4 用 2.74 万亿参数和稀疏注意力降低对 HBM 的依赖，官方对照里华为 950DT 上的吞吐可达英伟达 GB300 对照模型的 3 倍。Step 5 的综合智能指数从 Preview 的 29 分升到 40 分，同时给出 Token 用量和 API 成本下降。Amazon Ergo 作为面向软件工程的开权模型进入 Kiro，但本期 Artificial Analysis 前十五里还没有这三款。",
+      "refs": [
+        {
+          "id": "MiniMax M4",
+          "label": "MiniMax M4"
+        },
+        {
+          "id": "Step 5",
+          "label": "Step 5"
+        },
+        {
+          "id": "Amazon Ergo",
+          "label": "Amazon Ergo"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "记忆复用",
+      "text": "Agent 要跨会话、跨入口继续工作，关键是把纠正过的经验沉淀下来。腾讯用 Octop Memory 讨论怎样让记忆记得住、查得准、改得对；Kiro 则让跨入口记忆进入团队空间，并在共享 Crew 里把一次纠正变成全员可复用的技能。字节的 VikingDB 则把企业知识检索做成复杂问句也能查到的底座。",
+      "refs": [
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808338&idx=1&sn=57cfea874bf5950111a3c255609227b5",
+          "label": "Octop Memory"
+        },
+        {
+          "id": "https://kiro.dev/blog/memory",
+          "label": "跨入口记忆"
+        },
+        {
+          "id": "https://kiro.dev/blog/crew-for-teams",
+          "label": "共享 Crew"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525107&idx=2&sn=a5e6428442fed3274603b1bbf85e24e7",
+          "label": "VikingDB"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "可信交付",
+      "text": "写代码变快之后，线上稳定和评审反而成了瓶颈。快手把稳定性 Agent 用来扛发布后的故障；美团用 AIDE 把数据研发从生成代码推到可信交付；字节用 AgentKit 检验 Skill 能不能过生产关。阿里为 RCA 评测集从真实故障里取舍样本，腾讯的 LoopForge 让仓库可以昼夜自维护。同一条线上，开源的 open-code-review 和 CodeRabbit 谈的代码评审经济学，都在追问谁来给 Agent 产出把关。",
+      "refs": [
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDM0MQ==&mid=2247501793&idx=1&sn=ddf114beb8321f04f511e942715750ba",
+          "label": "稳定性 Agent"
+        },
+        {
+          "id": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+          "label": "AIDE"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524778&idx=1&sn=4a4780334578a8d6f020a5bf44bc034f",
+          "label": "AgentKit"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512998&idx=1&sn=cae5a3f85d54b8d7b6d8cbefa14e3eae",
+          "label": "RCA 评测集"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808339&idx=1&sn=2e9c890bc411b1419bc589e93718e241",
+          "label": "LoopForge"
+        },
+        {
+          "id": "https://github.com/alibaba/open-code-review",
+          "label": "open-code-review"
+        },
+        {
+          "id": "https://coderabbit.ai/blog/ai-coding-agents-are-changing-the-economics-of-code-review",
+          "label": "代码评审经济学"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "云端托管",
+      "text": "要让智能体日复一日地跑在生产流量上，调度和启动时延必须先过关。阿里把 Qoder 的 Serverless Harness 写成日 2000 万任务的云端托管架构，又把一个 7B 服务的冷启动从两分半压到 12 秒。同一周里，语义层被用来重做数据研发的接口，淘宝则把数字人文案从可生成推进到可控可交付。这些实践都在问：模型之外，托管与数据层要怎样跟上。",
+      "refs": [
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512981&idx=1&sn=fb75c04d79ae41f39f89bc3443a9f9a8",
+          "label": "Serverless Harness"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512965&idx=1&sn=586669b4c9bf2dd547b6766a6953e1a9",
+          "label": "12 秒"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547202&idx=1&sn=a15a057e30aef2239bc9cb1c4341158f",
+          "label": "语义层"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547240&idx=1&sn=4abfae5ddc1498e6677c27a80c86b67c",
+          "label": "数字人文案"
+        }
+      ]
+    }
+  ]
+}

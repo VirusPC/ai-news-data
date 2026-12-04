@@ -1,0 +1,16 @@
+{
+  "id": "https://kiro.dev/blog/memory",
+  "source": "cleaned/articles/kiro-dev-blog-memory.json",
+  "title": "Your memories now carry across Kiro and into Kiro Crew",
+  "link": "https://kiro.dev/blog/memory",
+  "lede": "Kiro 的记忆现在能跨 Kiro 并带进 Kiro Crew，调试和评审里攒下的偏好、约定和教训会延续到下一次协作。",
+  "category": "产品",
+  "company": "Kiro",
+  "sections": {
+    "解决什么问题": "十月记忆功能上线时只覆盖 Kiro IDE 和 CLI，跨入口协作时经验接不上；已经否决过的方案还要反复讨论很耗人。",
+    "如何解决": "十月先把 memory 带进 Kiro IDE 和 CLI，让 Kiro 记住协作中出现的偏好、约定和教训；现在这些记忆可以跨 Kiro 使用并进入 Kiro Crew。",
+    "效果怎样": "文中给的例子是一次调试让 Kiro 知道怎么测你的服务，一条评审意见影响它下一次怎么写改动，你不必再翻已被否决的方案，改动也会按你习惯的范围回来；没有量化指标。",
+    "洞察与启发": "记忆的价值不在存了多少，而在能不能跨入口复用；评审意见和调试结论本身就是天然的经验来源。",
+    "相关工作": "与 Shared Kiro Crew 共用同一份记忆和技能；腾讯 Octop Memory 实践更系统地讨论了 Agent 记忆的写入、检索与纠错。"
+  }
+}

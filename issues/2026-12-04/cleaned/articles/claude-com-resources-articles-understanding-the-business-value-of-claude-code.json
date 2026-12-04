@@ -1,0 +1,10 @@
+{
+  "id": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+  "title": "Understanding the business value of Claude Code",
+  "date": "2026-12-03",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://claude.com/resources/articles",
+  "text": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized."
+}

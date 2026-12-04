@@ -1,0 +1,40 @@
+{
+  "gaps": [
+    {
+      "path": "summary/models/MiniMax-M4.json",
+      "reason": "官方介绍未给出 API 输入/输出单价，本期 Artificial Analysis 免费目录和 OpenRouter 官方标准档端点也没有 MiniMax M4，因此价格、速度和智力指数只能写暂无。"
+    },
+    {
+      "path": "summary/models/Step-5.json",
+      "reason": "官方只写单任务加权平均 API 成本较 Preview 降低 36%，未公布输入/输出单价，因此价格写暂无；速度和智力指数来自本期清洗后的 OpenRouter 官方标准档与 Artificial Analysis 目录。"
+    },
+    {
+      "path": "summary/models/Amazon-Ergo.json",
+      "reason": "Kiro 官方介绍未给出 API 单价或延迟，本期 OpenRouter 官方标准档端点目录也没有该模型，因此价格和速度写暂无；智力指数采用本期 Artificial Analysis 目录中的 38。"
+    },
+    {
+      "path": "summary/articles/devin-ai-blog-devin-in-aws-transform.json",
+      "reason": "官方页面可见正文很短，只能根据公告里的入口和评审内容写卡片，没有周期缩短或成功率等量化结果。"
+    },
+    {
+      "path": "summary/articles/warp-dev-blog-agent-risk-assessment-code-review.json",
+      "reason": "材料只有一句产品概述，没有列出五个风险因子的定义、评分方式或效果数据。"
+    },
+    {
+      "path": "summary/articles/claude-com-resources-articles-claude-managed-agents-for-amazon-bedrock.json",
+      "reason": "材料只有公开预览公告，没有可用区域、定价或功能清单。"
+    },
+    {
+      "path": "summary/articles/blog-google-innovation-and-ai-technology-developers-tools-gemini-api-mid-conversation-updates.json",
+      "reason": "材料只有一句公告，没有披露支持的模型范围、延迟影响或计价方式。"
+    },
+    {
+      "path": "summary/articles/kiro-dev-blog-enterprise-management.json",
+      "reason": "企业管理公告没有给出策略语法、指标定义或客户数据。"
+    },
+    {
+      "path": "summary/articles/kiro-dev-blog-crew-for-teams.json",
+      "reason": "Shared Kiro Crew 是发布公告，只说明纠正一次即可全员复用，没有量化指标。"
+    }
+  ]
+}

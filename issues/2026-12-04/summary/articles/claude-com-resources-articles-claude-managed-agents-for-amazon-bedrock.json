@@ -1,0 +1,16 @@
+{
+  "id": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+  "source": "cleaned/articles/claude-com-resources-articles-claude-managed-agents-for-amazon-bedrock.json",
+  "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+  "link": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+  "lede": "Claude Managed Agents 在 Amazon Bedrock 上进入公开预览，团队可以在已经用惯的 AWS 治理控制下构建和部署 agent。",
+  "category": "产品",
+  "company": "Anthropic",
+  "sections": {
+    "解决什么问题": "想用托管 agent 的团队往往被平台的合规与权限体系卡住，需要的是能在既有 Bedrock 治理边界内落地。",
+    "如何解决": "公告说明可以在 Bedrock 上构建并部署基于 Claude 的 agent，并沿用客户已经在 Bedrock 上使用的 AWS 治理控制。",
+    "效果怎样": "目前是<mark class=\"note-card-hl\">public preview</mark>；材料只有这一句公告，没有可用区域、定价或功能清单。",
+    "洞察与启发": "agent 能力的竞争正从模型本身转向交付形态：能不能在客户既有的管控边界里跑起来，常常比几个百分点的差别更决定选型。",
+    "相关工作": "同日 Anthropic 的 New ways to build with Claude on AWS 把它和 AWS AI Factories 放在一起讲，都属“多一种部署选择”。"
+  }
+}

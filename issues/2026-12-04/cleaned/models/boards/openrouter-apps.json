@@ -1,0 +1,70 @@
+{
+  "id": "OpenRouter 应用用量",
+  "source": "raw/models/openrouter-app-rankings.json",
+  "publisher": "OpenRouter",
+  "category": "模型榜单",
+  "url": "https://openrouter.ai/rankings",
+  "publish_date": null,
+  "items": [
+    {
+      "name": "Claude Code",
+      "value": 12.84
+    },
+    {
+      "name": "Hermes Agent",
+      "value": 12.3
+    },
+    {
+      "name": "Kilo Code",
+      "value": 7.86
+    },
+    {
+      "name": "pi",
+      "value": 6.85
+    },
+    {
+      "name": "Strix",
+      "value": 2.69
+    },
+    {
+      "name": "Codex",
+      "value": 2.67
+    },
+    {
+      "name": "DeepSeek Harness",
+      "value": 2.36
+    },
+    {
+      "name": "omp",
+      "value": 2.22
+    },
+    {
+      "name": "OpenClaw",
+      "value": 1.65
+    },
+    {
+      "name": "OpenHands",
+      "value": 1.19
+    },
+    {
+      "name": "Portkey AI",
+      "value": 0.94
+    },
+    {
+      "name": "ISEKAI ZERO",
+      "value": 0.9
+    },
+    {
+      "name": "HighLevel",
+      "value": 0.57
+    },
+    {
+      "name": "Freebuff",
+      "value": 0.5
+    },
+    {
+      "name": "Hello Minds, powered by Ethoswarm",
+      "value": 0.45
+    }
+  ]
+}

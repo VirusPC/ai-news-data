@@ -1,0 +1,16 @@
+{
+  "id": "https://kiro.dev/blog/crew-for-teams",
+  "source": "cleaned/articles/kiro-dev-blog-crew-for-teams.json",
+  "title": "Shared Kiro Crew: one AI agent workspace for your whole team",
+  "link": "https://kiro.dev/blog/crew-for-teams",
+  "lede": "Kiro 推出共享 Crew：整个团队共用同一份记忆、技能和定时任务，一个人纠正出来的做法会变成全员可用的技能。",
+  "category": "产品",
+  "company": "Kiro",
+  "sections": {
+    "解决什么问题": "每个开发者的 agent 都从空白开始，团队里重复的纠正和约定无法沉淀，经验只留在个人会话里。",
+    "如何解决": "团队共享一个 crew，共用 memory、skills 和 schedules；某位开发者做的一次纠正会变成 crew 使用的技能，其他成员不必再从零起步。",
+    "效果怎样": "材料是发布公告，给出的效果是纠正一次即可全员复用；没有量化指标。",
+    "洞察与启发": "让 agent 的经验在组织层面复利，关键在于共享的是<mark class=\"note-card-hl\">技能和记忆</mark>而不是聊天记录。",
+    "相关工作": "与 Kiro 的 memories 跨 Kiro 与 Crew 贯通是同一套设计；腾讯 Octop Memory 实践则从工程角度讲 Agent 记忆怎么记得住、查得准、改得对。"
+  }
+}

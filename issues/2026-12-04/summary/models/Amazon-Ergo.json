@@ -1,0 +1,35 @@
+{
+  "id": "Amazon Ergo",
+  "source": "cleaned/models/Amazon-Ergo.json",
+  "title": "Amazon Ergo is now available in Kiro",
+  "link": "https://kiro.dev/blog/ergo",
+  "lede": "Kiro 宣布 <mark class=\"note-card-hl\">Amazon Ergo</mark> 作为面向软件工程和智能体工作流的开权前沿模型，开始向付费用户以实验模型形式开放。",
+  "price": {
+    "text": "暂无"
+  },
+  "speed": {
+    "text": "暂无"
+  },
+  "effect": {
+    "text": "38",
+    "rank": 60
+  },
+  "points": [
+    {
+      "label": "上线",
+      "text": "2026-12-01，Kiro 官方博客宣布 Ergo 向付费用户滚动开放。"
+    },
+    {
+      "label": "定位",
+      "text": "面向软件工程和 agentic workflows 的开权模型，强调在能力、速度和成本之间提供一个可切换的选项。"
+    },
+    {
+      "label": "成绩",
+      "text": "本期 Artificial Analysis 免费接口里 Amazon Ergo 智力指数为 <mark class=\"note-card-hl\">38</mark>，在 163 个有分数的模型中排第 60。"
+    },
+    {
+      "label": "可用或实测",
+      "text": "官方只称其 fast and cost-effective，未给 API 单价或延迟；本期 OpenRouter 官方标准档端点目录没有该模型。"
+    }
+  ]
+}

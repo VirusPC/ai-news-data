@@ -1,0 +1,10 @@
+{
+  "id": "https://github.com/obsidianmd/obsidian-skills",
+  "source": "raw/projects/github-trending.json",
+  "publisher": "GitHub",
+  "category": "GitHub Trending",
+  "url": "https://github.com/trending?since=weekly",
+  "released": "2026-11-25",
+  "license": "MIT",
+  "stars": 56103
+}

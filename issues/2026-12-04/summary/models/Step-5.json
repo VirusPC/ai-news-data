@@ -1,0 +1,36 @@
+{
+  "id": "Step 5",
+  "source": "cleaned/models/Step-5.json",
+  "title": "阶跃旗舰模型 Step 5 正式发布！让前沿智能成为日常生产力",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488272&idx=1&sn=27de23c3c060cc36840dc0833e9e7d1c",
+  "lede": "阶跃星辰正式发布旗舰基座模型 <mark class=\"note-card-hl\">Step 5</mark>，官方写明 Artificial Analysis Intelligence Index 为 40 分，并强调较 Preview 更低的 Token 消耗。",
+  "price": {
+    "text": "暂无"
+  },
+  "speed": {
+    "text": "OpenRouter 官方标准档延迟 <mark class=\"note-card-hl\">2.023 秒</mark>，吞吐 87 token/s。",
+    "rank": 23
+  },
+  "effect": {
+    "text": "40",
+    "rank": 58
+  },
+  "points": [
+    {
+      "label": "上线",
+      "text": "2026-12-01，阶跃官方宣布 Step 5 正式发布，延续 Step 5 Preview 架构。"
+    },
+    {
+      "label": "定位",
+      "text": "面向真实工作场景的旗舰基座模型，官方强调综合智能与推理效率，并强化 Coding 与知识工作。"
+    },
+    {
+      "label": "成绩",
+      "text": "官方写明 Intelligence Index 达到 <mark class=\"note-card-hl\">40 分</mark>，较 Preview 的 29 分提升；本期免费接口中该模型智力指数同样为 40，在 163 个有分数的模型中排第 58。"
+    },
+    {
+      "label": "可用或实测",
+      "text": "官方只写单任务加权平均 API 成本较 Preview 降低 36%，未给输入/输出单价。OpenRouter 官方标准档有 stepfun/step-5 端点，延迟排名第 23（共 42）。"
+    }
+  ]
+}

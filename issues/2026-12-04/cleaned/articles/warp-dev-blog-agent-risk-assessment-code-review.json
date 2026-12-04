@@ -1,0 +1,10 @@
+{
+  "id": "https://www.warp.dev/blog/agent-risk-assessment-code-review",
+  "title": "Agent risk assessment: The cure to your code review problem",
+  "date": "2026-11-29",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Warp",
+  "category": "博客",
+  "url": "https://www.warp.dev/blog",
+  "text": "Agent risk assessment helps you trust AI-written PRs: write visual PR descriptions, score five merge-risk factors, and mitigate risk before review."
+}

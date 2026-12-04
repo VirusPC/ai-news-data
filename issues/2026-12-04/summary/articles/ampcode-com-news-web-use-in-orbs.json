@@ -1,0 +1,16 @@
+{
+  "id": "https://ampcode.com/news/web-use-in-orbs",
+  "source": "cleaned/articles/ampcode-com-news-web-use-in-orbs.json",
+  "title": "Web Use in Orbs",
+  "link": "https://ampcode.com/news/web-use-in-orbs",
+  "lede": "Amp 的 orb 现在能在云端替你操作网页，团队明确说他们已经更偏好 orb web use 而不是在自己电脑上做 computer use，因为它不抢窗口、也拿不到你本机的全部登录态。",
+  "category": "产品",
+  "company": "Amp",
+  "sections": {
+    "解决什么问题": "让 agent 干网页上的活有两个现实顾虑：它会在你干活时弹窗口、开标签页，并且能接触你电脑上所有登录信息；此外很多网站会直接拦截云 IP。",
+    "如何解决": "web use 跑在 Amp 的云机器上，只拿得到指定站点的登录；针对云 IP 被拦，可以让 orb 走你的家用或办公室网络；profiles 用来跨 orb 复用 Chrome 的登录和 cookie，不必每次新线程重新登录；可以把团队成员加进线程一起驱动 agent 和浏览器；passkey 登录目前只有 macOS app 支持。",
+    "效果怎样": "文中举的例子包括订 250 张印公司 logo 和二维码的卡片、在 Minted 上做节日贺卡、开与生产完全隔离的 AWS 和 Azure 测试账号、把 LinkedIn 内容做成印刷书，并称想做的网页类任务<mark class=\"note-card-hl\">还没有遇到阻塞</mark>；没有给出成功率或耗时数字。",
+    "洞察与启发": "把浏览器执行从个人机器搬到隔离的云环境，等于用“能力边界更窄”换“信任成本更低”，这是 agent 能力产品化时最容易被低估的一步。",
+    "相关工作": "与 Hot-Swappable Orbs 属于 orb 形态的同一条演进线；Kiro 的 Crew 和 memory 则在协作与记忆维度做类似的事。"
+  }
+}

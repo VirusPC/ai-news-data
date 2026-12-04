@@ -1,0 +1,10 @@
+{
+  "id": "https://kiro.dev/blog/ergo",
+  "title": "Amazon Ergo is now available in Kiro",
+  "date": "2026-12-01",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Kiro",
+  "category": "博客",
+  "url": "https://kiro.dev/blog/",
+  "text": "Amazon Ergo is a new frontier open-weights model for software engineering and agentic workflows, and it’s now rolling out in Kiro as an experimental model for paying customers. Model choice has always been part of how we build Kiro. You pick the model that fits each task on capability, speed and cost, and Kiro keeps the rest of your workflow steady with the same specs, steering and checks, whichever model is doing the building. Ergo adds a fast and cost-effective open-weights option to that lineup, quick enough for interactive work and affordable enough to put a team of agents on a hard problem."
+}

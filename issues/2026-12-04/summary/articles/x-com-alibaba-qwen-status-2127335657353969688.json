@@ -1,0 +1,16 @@
+{
+  "id": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+  "source": "cleaned/articles/x-com-alibaba-qwen-status-2127335657353969688.json",
+  "title": "Meet Qwen-Audio-3.1-Live, a full-duplex real-time speech model for live conversations and task c...",
+  "link": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+  "lede": "Qwen-Audio-3.1-Live 是一个全双工实时语音模型，主打边听边说、边对话边办事，并支持接入自定义后端模型和业务 agent 系统。",
+  "category": "模型",
+  "company": "千问",
+  "sections": {
+    "解决什么问题": "实时语音交互要做到自然，必须解决打断和误判停顿的问题；同时企业希望语音模型不只是聊天，还能并行推进真实任务。",
+    "如何解决": "主要升级有四点：交错双流架构让用户音频和助手状态对齐在同一条时间线上，模型同时学习说什么和什么时候说；更聪明的轮次判断会随新音频修正抢话和误停，并追问用户刚提到的细节；持续生成与流式执行让口译、跟读和音色调整与输入语音并行，推理和工具调用不中断；实时任务 harness 把语音、后端模型或自定义 agent、工具、上下文和任务管理整合在一起。",
+    "效果怎样": "公告把目标场景列为客服、移动办公、教育、车载助手和数字人，并已在 QwenCloud 上提供试用；这是一条发布推文，没有给出延迟、准确率或价格数据。",
+    "洞察与启发": "全双工的关键不只是响应快，而是把“何时说”也交给模型学，再让语音和工具调用在同一条时间线上并行推进。",
+    "相关工作": "本期 MiniMax M4 的能力清单里也包含 Computer Use 与多模态；阿里侧的 VikingDB 企业知识 Agent 实践则补上了检索这一环，材料之间没有直接互相引用。"
+  }
+}

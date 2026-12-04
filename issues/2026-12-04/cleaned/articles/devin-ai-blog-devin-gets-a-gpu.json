@@ -1,0 +1,10 @@
+{
+  "id": "https://devin.ai/blog/devin-gets-a-gpu",
+  "title": "Devin Gets a GPU",
+  "date": "2026-12-02",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Cognition",
+  "category": "博客",
+  "url": "https://devin.ai/blog",
+  "text": "Today, we’re launching GPU support for Devin’s Cloud VMs. Teams working on graphics, game development, machine learning, or scientific workloads can use NVIDIA T4s directly in Devin Cloud."
+}

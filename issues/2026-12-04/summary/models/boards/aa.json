@@ -1,0 +1,84 @@
+{
+  "id": "Artificial Analysis",
+  "source": "cleaned/models/boards/aa.json",
+  "caption": "与上一期相比，Top 15 仍是同一组模型，没有新进或离开；中后段名次有对调，智力指数多为整数化后的小幅变动。窗口内新发布的 MiniMax M4、Step 5 和 Amazon Ergo 都没有进入这张 Top 15，因此没有红圈。",
+  "highlights": [],
+  "arena_publish_date": null,
+  "items": [
+    {
+      "id": "Artificial Analysis Claude Fable 5.2 (Max, Default Fallback)",
+      "name": "Claude Fable 5.2 (Max, Default Fallback)",
+      "value": 65
+    },
+    {
+      "id": "Artificial Analysis Claude Fable 5.2 (High, Default Fallback)",
+      "name": "Claude Fable 5.2 (High, Default Fallback)",
+      "value": 62
+    },
+    {
+      "id": "Artificial Analysis Claude Fable 5.2 (Xhigh, Default Fallback)",
+      "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+      "value": 62
+    },
+    {
+      "id": "Artificial Analysis GPT-6.2 Astra (Max)",
+      "name": "GPT-6.2 Astra (Max)",
+      "value": 62
+    },
+    {
+      "id": "Artificial Analysis GPT-6.2 Astra (Xhigh)",
+      "name": "GPT-6.2 Astra (Xhigh)",
+      "value": 62
+    },
+    {
+      "id": "Artificial Analysis Gemini 4 Neon (Xhigh)",
+      "name": "Gemini 4 Neon (Xhigh)",
+      "value": 62
+    },
+    {
+      "id": "Artificial Analysis GPT-6.2 Astra (High)",
+      "name": "GPT-6.2 Astra (High)",
+      "value": 60
+    },
+    {
+      "id": "Artificial Analysis Gemini 4 Carbon (High)",
+      "name": "Gemini 4 Carbon (High)",
+      "value": 60
+    },
+    {
+      "id": "Artificial Analysis Gemini 4 Neon (High)",
+      "name": "Gemini 4 Neon (High)",
+      "value": 60
+    },
+    {
+      "id": "Artificial Analysis Claude Opus 5.5 (Max, Default Fallback)",
+      "name": "Claude Opus 5.5 (Max, Default Fallback)",
+      "value": 59
+    },
+    {
+      "id": "Artificial Analysis Claude Opus 5.5 (Xhigh, Default Fallback)",
+      "name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+      "value": 58
+    },
+    {
+      "id": "Artificial Analysis Gemini 4 Carbon (Medium)",
+      "name": "Gemini 4 Carbon (Medium)",
+      "value": 58
+    },
+    {
+      "id": "Artificial Analysis GPT-6 Astra (Max)",
+      "name": "GPT-6 Astra (Max)",
+      "value": 57
+    },
+    {
+      "id": "Artificial Analysis GPT-6.2 Astra (Medium)",
+      "name": "GPT-6.2 Astra (Medium)",
+      "value": 57
+    },
+    {
+      "id": "Artificial Analysis GPT-6.2 Sol (Max)",
+      "name": "GPT-6.2 Sol (Max)",
+      "value": 57
+    }
+  ]
+}

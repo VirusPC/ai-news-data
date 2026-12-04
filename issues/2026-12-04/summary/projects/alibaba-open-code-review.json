@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/alibaba/open-code-review",
+  "source": "cleaned/projects/alibaba-open-code-review.json",
+  "title": "open-code-review",
+  "link": "https://github.com/alibaba/open-code-review",
+  "lede": "阿里开源的 OpenCodeReview 把确定性规则管线与 LLM Agent 结合，做行级代码审查，本周周榜排在<mark class=\"note-card-hl\">第 5</mark>。",
+  "category": "开源",
+  "company": "alibaba",
+  "purpose": "混合架构的代码审查工具：确定性管线加上 LLM Agent，输出精确到行的评论，并内置多语言规则集。",
+  "change": "本周周榜第五；仓库在 2026-12-03 发布了 v1.14.8。",
+  "sections": {
+    "解决什么问题": "只靠大模型做代码审查容易不稳，只靠静态规则又难覆盖语义问题；团队需要二者结合、并能接到现有编码 Agent 里。",
+    "如何解决": "项目采用确定性管线与 LLM Agent 的混合架构，内置空指针、线程安全、XSS、SQL 注入等规则，兼容 OpenAI 与 Anthropic 接口，并可与 Claude Code、Codex、Cursor、Kimi Code 等配合。",
+    "效果怎样": "官方称其在阿里内部大规模使用。清洗时核验到 <mark class=\"note-card-hl\">58063</mark> stars，许可证 Apache-2.0；窗口结束日及之前最近的 Release 是 2026-12-03 的 v1.14.8。",
+    "洞察与启发": "把规则引擎和 Agent 分成明确的两层，比把全部审查都交给一次模型调用更容易解释，也更容易接到已有的编码工具里。",
+    "相关工作": "同一周的 Plannotator 也涉及代码审查，但它更偏人在回路的批注界面；OpenCodeReview 本身是可运行的审查引擎。"
+  },
+  "stars": 58063,
+  "license": "Apache-2.0"
+}

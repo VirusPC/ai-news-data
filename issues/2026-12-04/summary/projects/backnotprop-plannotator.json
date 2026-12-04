@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/backnotprop/plannotator",
+  "source": "cleaned/projects/backnotprop-plannotator.json",
+  "title": "plannotator",
+  "link": "https://github.com/backnotprop/plannotator",
+  "lede": "Plannotator 是一套给编码 Agent 做批注、计划和代码审查的工作区，本周周榜排在<mark class=\"note-card-hl\">第 1</mark>。",
+  "category": "开源",
+  "company": "backnotprop",
+  "purpose": "让人在多 Agent 工作中保持在回路里：批注计划、规格和产物，审查 diff 与 PR，并把反馈一次性发回 Agent。",
+  "change": "本周周榜第一；仓库在 2026-12-03 发布了 v0.29.17。",
+  "sections": {
+    "解决什么问题": "多 Agent 并行时，计划、原型、决策和代码审查散落在各处，人很难停下来批注并把反馈送回同一个工作流。",
+    "如何解决": "项目提供 Inbox、产物批注和代码审查界面，可对接 Claude Code、Codex、Cursor、Gemini CLI、Kiro 等多种编码 Agent，把批注和反馈一键发回。",
+    "效果怎样": "官方把它写成面向多 Agent 工作的评审层。清洗时核验到 <mark class=\"note-card-hl\">16362</mark> stars，许可证 Apache-2.0；窗口结束日及之前最近的 Release 是 2026-12-03 的 v0.29.17。",
+    "洞察与启发": "Agent 越能并行，人就越需要一个统一的批注和审查面，而不是只在每个对话窗口里来回切换。",
+    "相关工作": "同一周还有 stitch-skills、Modern Web Guidance 等面向编码 Agent 的技能或指导库，但它们补的是设计或平台知识，不是人在回路里的批注工作区。"
+  },
+  "stars": 16362,
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "Step 5",
+  "name": "Step 5",
+  "release_url": "https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488272&idx=1&sn=27de23c3c060cc36840dc0833e9e7d1c",
+  "openrouter_slug": "stepfun/step-5",
+  "released": "2026-12-01",
+  "price": {
+    "input": null,
+    "output": null,
+    "unit": "USD per million tokens",
+    "source": "official_article_missing",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488272&idx=1&sn=27de23c3c060cc36840dc0833e9e7d1c",
+    "source_quote": "单任务加权平均 API 成本降低 36%。",
+    "provider": null,
+    "rank": 55,
+    "rank_of": 148,
+    "rank_metric": "blended_input_plus_3_output_over_4",
+    "rank_source": "artificial_analysis",
+    "rank_value": 2.275,
+    "rank_variant": "Step 5"
+  },
+  "speed": {
+    "latency_s": 2.023,
+    "throughput_tps": 87,
+    "source": "openrouter_official_standard",
+    "note": "速度取自本期 OpenRouter 官方标准档端点 stepfun/step-5。",
+    "rank": 23,
+    "rank_of": 42,
+    "rank_metric": "latency_p50_s",
+    "rank_source": "openrouter_official_standard"
+  },
+  "aa": {
+    "intelligence_index": 40,
+    "rank": 58,
+    "rank_of": 163,
+    "variant": "Step 5",
+    "aa_slug": "step-5",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 774,
+    "scored_models": 163,
+    "intelligence_index_version": 5,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-04T09:27:49+08:00",
+    "coding_index": null
+  },
+  "best_for": {
+    "text": "面向真实工作场景的旗舰基座模型；官方称综合智能与推理效率较 Step 5 Preview 全面提升，强调 Coding 与知识工作，并写明 Artificial Analysis Intelligence Index 为 40 分。",
+    "source": "release_article",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488272&idx=1&sn=27de23c3c060cc36840dc0833e9e7d1c",
+    "source_quote": "今天，阶跃新一代旗舰模型Step 5正式发布！ 在延续 Step 5 Preview 架构的基础上，Step 5 在综合智能水平与推理效率上完成全面提升。 在全球权威的 Artificial Analysis 评测中，Step 5 综合智能指数（Intelligence Index）达到40 分，较 Step 5 Preview 的 29 分显著提升。"
+  },
+  "source": "raw/articles/feeds.json",
+  "publisher": "StepFun",
+  "category": "博客",
+  "url": "https://www.stepfun.com/news",
+  "intelligence": {
+    "intelligence_index": 40,
+    "rank": 58,
+    "rank_of": 163,
+    "variant": "Step 5",
+    "aa_slug": "step-5",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 774,
+    "scored_models": 163,
+    "intelligence_index_version": 5,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-04T09:27:49+08:00",
+    "coding_index": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488272&idx=1&sn=27de23c3c060cc36840dc0833e9e7d1c",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzkyntyxnzg5mg-3d-3d-idx-1-mid-2247488272-sn-27de23c3c060cc36840dc0833e9e7d1c.json",
+  "title": "阶跃旗舰模型 Step 5 正式发布！让前沿智能成为日常生产力",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488272&idx=1&sn=27de23c3c060cc36840dc0833e9e7d1c",
+  "lede": "阶跃 Step 5 在延续 Preview 架构的基础上把智能水平和推理效率一起提上去，几乎每个评测都同时给出分数和 Token 用量的变化。",
+  "category": "模型",
+  "company": "StepFun",
+  "sections": {
+    "解决什么问题": "面向真实工作场景的基座模型如果只涨能力、不降消耗，长链路任务的成本和时延就会成为落地瓶颈。",
+    "如何解决": "Step 5 延续 Step 5 Preview 的架构，在综合智能与推理效率上全面提升，强化 Coding 与知识工作、视觉设计与交互创作、科研、网络安全和 AI 研发等能力。发布前以 HungerG 为代号在 Qoder、OpenCode 上匿名上线收集开发者反馈。",
+    "效果怎样": "Artificial Analysis 综合智能指数从 Preview 的 29 分升到 40 分，整套评测输出 Token 总量减少约 38%，单任务加权平均 Token 用量减少 53%、API 成本降低 36%，进入高智能低消耗象限。Coding 侧 Terminal-Bench 4.1 从 33.8% 升到 44.4%，FrontierCode-AA 2.0 从 11.6% 升到 25.1%，DeepSWE 从 62.0% 升到 74.8%；安全侧 SEC-bench Pro 从 19.67% 升到 64.48%，ExploitBench 从 34.70% 升到 65.24%。Office Core 得分 65.8，DeskWork Arena 的 103 项任务对比中评审在 68% 的比较里更倾向 Step 5。",
+    "洞察与启发": "把效率指标和能力指标并列汇报，说明这一代模型的竞争点已经是单位任务成本，而不是单点分数。",
+    "相关工作": "同期 MiniMax M4 同样把推理效率做成架构议题；Step 5 用 Step 5 自动构建训练环境并生成轨迹来微调 Qwen-3.5-35B-A3B-Base，把平均得分从 39.2% 提到 43.2%，与 M4 用早期版本反哺自身研发的做法方向一致。"
+  }
+}

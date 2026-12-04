@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/GoogleChrome/modern-web-guidance-src",
+  "source": "cleaned/projects/googlechrome-modern-web-guidance-src.json",
+  "title": "modern-web-guidance-src",
+  "link": "https://github.com/GoogleChrome/modern-web-guidance-src",
+  "lede": "Modern Web Guidance 把现代 Web 平台实践做成可安装技能，用来给编码 Agent 纠偏过时写法，本周周榜排在<mark class=\"note-card-hl\">第 3</mark>。",
+  "category": "开源",
+  "company": "GoogleChrome",
+  "purpose": "一套面向编码 Agent 的现代 Web 指导技能，源仓库负责编写、校准和评测这些内容。",
+  "change": "本周周榜第三；窗口结束日及之前最近的 Release 是 2026-10-14 的 audit-data。",
+  "sections": {
+    "解决什么问题": "编码 Agent 容易沿用过时的 Web 写法，缺少一份能直接装进工作区的、带兼容性数据的现代平台实践。",
+    "如何解决": "项目用 npx modern-web-guidance 安装技能，也可以搜索、读取指南，或扫描代码库中的遗留模式；本仓库是内容与评测的源仓。",
+    "效果怎样": "官方由 Chrome、Edge、Firefox 和 MDN 团队共同维护。清洗时核验到 <mark class=\"note-card-hl\">12516</mark> stars，许可证 Apache-2.0；窗口结束日及之前最近的 Release 是 2026-10-14 的 audit-data。",
+    "洞察与启发": "给 Agent 补平台知识，不只是再写一份人类文档，而是做成可安装、可检索、可评测的技能。",
+    "相关工作": "同一周的 stitch-skills 也是 Agent Skills，但针对的是 Stitch 设计工作流，而这里针对的是 Web 平台实践。"
+  },
+  "stars": 12516,
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "https://coderabbit.ai/blog/coderabbit-microsoft-teams",
+  "source": "cleaned/articles/coderabbit-ai-blog-coderabbit-microsoft-teams.json",
+  "title": "From conversation to resolution: CodeRabbit is now in Microsoft Teams",
+  "link": "https://coderabbit.ai/blog/coderabbit-microsoft-teams",
+  "lede": "CodeRabbit 接入 Microsoft Teams，让讨论问题的群聊同时成为调查和动手的地方，不必再跨工具拼上下文。",
+  "category": "产品",
+  "company": "CodeRabbit",
+  "sections": {
+    "解决什么问题": "客户报出问题后，往往要先有人在多个工具之间把上下文拼起来，这段时间本该用来修问题、帮客户。",
+    "如何解决": "CodeRabbit 把调查和执行带进 Microsoft Teams：借助组织上下文和已连接的工具，工程师可以在 Datadog 里排查反复出现的错误并准备修复 PR；安全人员可以在同一线程里处理漏洞并规划修复；支持团队用 Pylon 的上下文把客户问题变成一份由负责人复核后再发出的答复；需要汇报时还能生成 PowerPoint。",
+    "效果怎样": "公告称其价值不只是省几步操作，而是让人把时间花在判断修复是否解决问题、客户下一步要什么上。集成已在 CodeRabbit 应用中对所有组织开放，可从 Microsoft Teams 商店一键安装；材料没有给出用量或效果数据。",
+    "洞察与启发": "把 agent 放进讨论发生的地方，比让人再学一个入口更有效；产物仍然保留人工复核环节，只是复核的对象从零散信息变成了可直接判断的成果。",
+    "相关工作": "同一周 CodeRabbit 另有一篇长文讨论 AI 编码 agent 如何改变代码评审的经济学；Warp 的 agent risk assessment 则用风险打分处理同类信任问题。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "https://coderabbit.ai/blog/ai-coding-agents-are-changing-the-economics-of-code-review",
+  "source": "cleaned/articles/coderabbit-ai-blog-ai-coding-agents-are-changing-the-economics-of-code-review.json",
+  "title": "AI coding agents are changing the economics of code review",
+  "link": "https://coderabbit.ai/blog/ai-coding-agents-are-changing-the-economics-of-code-review",
+  "lede": "如果你在评估 coding agent 的落地成效，这篇文章提醒的是：PR 数量涨了，<mark class=\"note-card-hl\">合入却更慢</mark>，瓶颈已经从写代码转到了评审。",
+  "category": "实践",
+  "company": "CodeRabbit",
+  "sections": {
+    "解决什么问题": "coding agent 几分钟就能开出一个 PR，但合并仍然需要一个熟悉服务的人来判断：这个改动是否做到了 ticket 要求的事、是否破坏了别处的调用方、是否把引发这次工作的故障留在未测试状态。这样的人如果正在 on call，PR 就只能等着。只用 commit 数或 PR 数来评估 AI 落地，很容易漏掉这段等待，所以文章主张把代码评审写进 rollout 计划。",
+    "如何解决": "先度量队列再改流程：挑一个团队或仓库，在 rollout 之前定好基线窗口、之后设对比窗口，两个窗口用同一个 ready for review 定义，把自动评论排除在人工响应指标之外，按周统计进入和离开评审的 PR，盯首次人工评审时间的中位数和 90 分位，并查看仍未关闭 PR 的账龄，再抽样读最长的首次评审到合并案例。工具侧，CodeRabbit Review 按团队标准和仓库上下文检查每个 PR，CodeRabbit Triage 依据评审发现、关联 issue 的优先级以及是否有其他 PR 依赖来给开放改动排序，CodeRabbit Explain 在代码旁给出分层讲解，CodeRabbit Coding Agent 可以直接写改动处理评审发现，对符合条件的开放 PR 还能设 Auto-fix 规则，改完的代码再走团队配置好的评审与检查；涉及安全敏感代码时 CodeRabbit Secure 会在 PR 评审中给出发现，合并之后还可以跑 Deep Scan 查仓库里已有代码的安全风险。",
+    "效果怎样": "材料给的是研究估计，不是 CodeRabbit 自己的实测：采用 coding agent 十二个月后，每人开出的 PR 增加 35.7%，提交到合并的时间增加 <mark class=\"note-card-hl\">1.99 天</mark>，相对 3.56 天的基线是 56.1% 的增长；在能识别出首次人工评论的 PR 里，到首次评论的时间增加 59.9%，从该评论到合并增加 58.5%。已解决的 Jira 编码 issue 每人增加 13.7%，但置信区间包含零，且取决于各公司如何记录完成的工作。82.8% 的评审发生在评审者此前提交过代码或开过 PR 的代码库，如果评审随机分配给同公司当月符合条件的 PR，这一比例估计是 17.2%。",
+    "洞察与启发": "单一的 time-to-merge 数字会把两种情况混在一起：躺了两天没人评论的 PR 更可能是 ownership 或人力配置问题，而很快得到首次回应、随后又来回改了四轮的 PR，更可能是范围不清或测试证据不足，拆分后的两个区间正好给工程负责人两个可以分别下手的落点。评审能力受限于上下文而不是人数，团队可能人手充足，却<mark class=\"note-card-hl\">只有两个人有把握评审某个改动</mark>；agent 省下的是写补丁的时间，判断重试是否会重复发通知这类工作仍留在团队手里，所以作者强调把度量保持在团队层面，因为看仓库和 PR 数据的目的就是找到团队能改的那次交接。",
+    "相关工作": "材料引用的两项研究是 Harvard 的工作论文（Fiona Chen 和 James Stratton，基于 655 家公司的 445 million 工作事件、720,542 名员工，覆盖 2021 年 1 月到 2026 年 8 月的 GitHub 活动、Jira issue 和 Google Calendar 事件，数据来自使用 Jellyfish 的公司）和 LeadDev 调查（45% 的受访者把评审容量视为最大的交付瓶颈）。本期 Warp 的 agent risk assessment 从 PR 风险打分一侧处理同一个评审瓶颈，Devin in AWS Transform 则把 agent 放进从代码现代化到上生产的流程里。"
+  }
+}
