@@ -1,0 +1,10 @@
+{
+  "id": "https://x.com/Alibaba_Qwen/status/2127794931947516291",
+  "title": "Speech synthesis model Qwen-Audio-3.1-TTS-Plus has ranked #1 on both the Provider Voices and Control...",
+  "date": "2026-12-01",
+  "source": "raw/articles/feeds.json",
+  "publisher": "千问",
+  "category": "博客",
+  "url": "https://qwen.ai/research",
+  "text": "Speech synthesis model Qwen-Audio-3.1-TTS-Plus has ranked #1 on both the Provider Voices and Controlled Voice leaderboards, excelling in native voice synthesis and voice cloning. Try it out! 🎙️ Artificial Analysis@ArtificialAnlys Qwen-Audio-3.1-TTS-Plus takes #1 on both Artificial Analysis Speech Arena leaderboards: the Provider Voice Arena, ahead of Eleven v4 Turbo and Eleven v4, and the Controlled Voice Arena, ahead of HeyGen Voice and Simba 3.5 ➤ Provider Voice Arena: #1 with Alibaba's own eight voices, narrowly ahead of Eleven v4 Turbo, Eleven v4 and StepAudio 3 TTS ➤ Controlled Voice Arena: a clear #1, with every model cloning the same eight reference voices ➤ Pronunciation Robustness: 90.5%, #5 on the board, strongest on contextual disambiguation and text normalization ➤ $27.59 per 1M characters, below HeyGen Voice at $30 and Eleven v4 Turbo at $40, with generation speed of ~15 characters per second, among the slowest we benchmark Congratulations to @Alibaba_Qwen on the result! 🧵 🔗 View Quoted Tweet 💬51🔄43❤️638👀57537📊116 ⚡ Powered by xgo.ing"
+}

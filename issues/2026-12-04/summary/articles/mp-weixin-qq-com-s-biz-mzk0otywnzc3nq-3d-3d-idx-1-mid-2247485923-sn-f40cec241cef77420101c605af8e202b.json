@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&mid=2247485923&idx=1&sn=f40cec241cef77420101c605af8e202b",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzk0otywnzc3nq-3d-3d-idx-1-mid-2247485923-sn-f40cec241cef77420101c605af8e202b.json",
+  "title": "DeepSeek 开源生产级昇腾推理代码：国产算力换挡提速",
+  "link": "https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&mid=2247485923&idx=1&sn=f40cec241cef77420101c605af8e202b",
+  "lede": "DeepSeek 开源了 DeepInfer 在华为昇腾平台上的生产级推理代码，并给出承接 DeepSeek V4.1 Flash 线上流量的真实运行数据。",
+  "category": "开源",
+  "company": "DeepSeek",
+  "sections": {
+    "解决什么问题": "国产算力要真正承接大规模在线流量，推理侧必须在低延迟和经济性上同时过关，而不是只做能跑通的适配。",
+    "如何解决": "本次开源版本系统优化了核心算子、通信与内存管理、推理流程与任务调度等环节，开源地址是 github.com/deepseek-ai/DeepInfer。",
+    "效果怎样": "官方称 DeepInfer 在昇腾平台上实现了全球第一梯队的低延迟和经济性，并在生产环境承接 DeepSeek V4.1 Flash 的大规模用户流量。在昇腾 950DT-PC16 UBL128 机型、平均 98K Tokens 输入长度下，P50 首字时延 277 ms，单流输出速度 138 Tokens/s，折合每卡每小时收入 118 元（按闲时价格）。",
+    "洞察与启发": "把每卡每小时的收入直接摆出来，等于把推理优化换算成商业账：服务质量与回报被放在同一个指标体系里衡量。",
+    "相关工作": "同期 MiniMax M4 也在国产芯片上做推理效率优化，并给出华为 950DT 上的吞吐对比，两篇都把国产算力的可用性当成模型竞争的一部分。"
+  }
+}

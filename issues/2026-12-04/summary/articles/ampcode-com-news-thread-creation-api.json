@@ -1,0 +1,16 @@
+{
+  "id": "https://ampcode.com/news/thread-creation-api",
+  "source": "cleaned/articles/ampcode-com-news-thread-creation-api.json",
+  "title": "Threads HTTP API",
+  "link": "https://ampcode.com/news/thread-creation-api",
+  "lede": "Amp 开放 Threads HTTP API，告警、CI、定时任务和内部机器人可以自己开 orb 线程、读 agent 回复、继续追问，agent 由此变成自动化流水线里可调用的一环。",
+  "category": "产品",
+  "company": "Amp",
+  "sections": {
+    "解决什么问题": "自动化系统早就想把活交给 agent，但只能靠人手动开线程；排查告警、修 CI、每天汇总错误这些场景需要的是机器自己发起并取回结果。",
+    "如何解决": "在 Settings → Access Tokens 建个人令牌，授予 amp.api:threads:write、amp.api:threads.meta:read、amp.api:threads.contents:read 三个 scope，终端里设成 AMP_TOKEN；POST /api/v2/threads 带上 project、title、labels、message 开线程，GET /api/v2/threads/$THREAD_ID/messages 读回复，往同一路径 POST 就能追问。组织级自动化建议改用 service account（在 Workspace Settings → Service Accounts 里建令牌），并且要把 service account 连到 GitHub 或你的代码托管方，它才能克隆仓库。",
+    "效果怎样": "材料给出四类可直接套用的用法：查告警、修 CI 失败、按日程分诊、从 bot 和内部工具发起。公告没有披露限流、吞吐或价格。",
+    "洞察与启发": "agent 平台真正的落地门槛常常不是模型能力，而是能不能被既有的告警和工单系统调用；个人令牌与 service account 的区分，说明他们在设计时就把人的权限和系统的权限分开。",
+    "相关工作": "同期的 Web Use in Orbs 与 Hot-Swappable Orbs 补上了执行环境的浏览器能力和生命周期，API 则是把这些能力接进外部系统的入口。"
+  }
+}

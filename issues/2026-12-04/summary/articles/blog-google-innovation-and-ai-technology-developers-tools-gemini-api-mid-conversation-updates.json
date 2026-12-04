@@ -1,0 +1,16 @@
+{
+  "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "source": "cleaned/articles/blog-google-innovation-and-ai-technology-developers-tools-gemini-api-mid-conversation-updates.json",
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "lede": "Gemini API 支持在对话中途更新 system instructions 和 tools，同时保住 prompt cache，长会话不必为了改配置而推翻重建。",
+  "category": "产品",
+  "company": "Google",
+  "sections": {
+    "解决什么问题": "对话进行到一半要调整系统指令或工具集合时，常规做法会打断已有上下文，已经建立的缓存也随之失效。",
+    "如何解决": "材料只有一句公告：在对话中途更新 system instructions 与 tools，并保留你的 prompt cache。",
+    "效果怎样": "公告确认了“改指令和工具不丢缓存”这一行为，没有披露支持的模型范围、延迟影响或计价方式。",
+    "洞察与启发": "提示缓存把上下文变成了有成本的状态，于是“中途可改配置”不再只是便利功能，而是长会话架构的前提。",
+    "相关工作": "本期 Anthropic 在 AWS 侧的 Managed Agents、Devin in AWS Transform 同样是让 agent 能力嵌进既有平台；材料没有提到彼此的竞争关系。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "https://openai.com/index/how-we-measure-alignment",
+  "title": "How we measure alignment",
+  "date": "2026-12-03",
+  "source": "raw/articles/feeds.json",
+  "publisher": "OpenAI",
+  "category": "博客",
+  "url": "https://openai.com/news/",
+  "text": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+}

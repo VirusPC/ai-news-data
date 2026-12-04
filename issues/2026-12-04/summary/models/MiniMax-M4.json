@@ -1,0 +1,34 @@
+{
+  "id": "MiniMax M4",
+  "source": "cleaned/models/MiniMax-M4.json",
+  "title": "MiniMax M4: 算力约束下的智能前沿",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83",
+  "lede": "MiniMax 发布原生多模态旗舰 <mark class=\"note-card-hl\">MiniMax M4</mark>：2.74 万亿参数、单 Token 激活 660 亿，支持百万 Token 上下文。",
+  "price": {
+    "text": "暂无"
+  },
+  "speed": {
+    "text": "暂无"
+  },
+  "effect": {
+    "text": "暂无"
+  },
+  "points": [
+    {
+      "label": "上线",
+      "text": "2026-12-03，MiniMax 官方介绍；权重将在完成内部及第三方安全评测后继续开放，官方希望在未来几周内完成。"
+    },
+    {
+      "label": "定位",
+      "text": "原生多模态旗舰，<mark class=\"note-card-hl\">2.74 万亿</mark>参数、单 Token 激活 660 亿参数，支持百万 Token 上下文，面向编程、专业知识、芯片设计与 Computer Use 等任务。"
+    },
+    {
+      "label": "成绩",
+      "text": "官方称在所能观测的多数任务上站在国内模型与开源模型的智能前沿。本期 Artificial Analysis 免费语言模型目录里没有 MiniMax M4，智力指数暂无。"
+    },
+    {
+      "label": "可用或实测",
+      "text": "公告写了华为 950DT 部署对照中的设定输出速度，但不是 OpenRouter 官方标准档延迟；本期端点目录也没有该模型，价格和速度均暂无。"
+    }
+  ]
+}

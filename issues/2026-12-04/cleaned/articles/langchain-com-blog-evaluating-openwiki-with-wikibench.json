@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
+  "title": "Evaluating OpenWiki with WikiBench",
+  "date": "2026-12-02",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "We built WikiBench to test whether generated wikis help coding agents. Pairing a wiki with source code scored higher than source alone, at lower cost."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+  "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+  "date": "2026-12-02",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://claude.com/resources/articles",
+  "text": "Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock."
+}

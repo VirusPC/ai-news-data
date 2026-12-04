@@ -1,0 +1,16 @@
+{
+  "id": "https://ampcode.com/news/orb-cleanup",
+  "source": "cleaned/articles/ampcode-com-news-orb-cleanup.json",
+  "title": "Hot-Swappable Orbs",
+  "link": "https://ampcode.com/news/orb-cleanup",
+  "lede": "Amp 把 orb 变成可热插拔、也会自动过期的执行环境：线程中途可以换机器或换供应商，闲置 7 天的 orb 会被删掉并在下一条消息时恢复工作区。",
+  "category": "产品",
+  "company": "Amp",
+  "sections": {
+    "解决什么问题": "长时间运行的 agent 线程常常需要中途换一台更大的机器，或者把线程从 Amp 迁到自己的基础设施；同时 orb 里存着仓库副本和 setup 写进去的密钥，旧环境一旦命中漏洞，打补丁意味着先把有漏洞的镜像启起来，而 7 天之后还会被真正唤醒的 orb 只有 <mark class=\"note-card-hl\">2%</mark>。",
+    "如何解决": "在线程的 Orb 菜单里选 Change Orb…，或者直接让 agent 替你换；未提交的 Git 改动和 .amp/in/orb-backup/ 里的文件会恢复到新 orb，运行中的服务、已安装的包、仓库外或被 git 忽略的文件都不保留。清理方面，闲置 orb 到期前三天会在输入框上方提示，发一条消息（或让定时自动化跑一次）就能续用；7 天后 Amp 删除它，下一条消息时新开 orb 并恢复工作区。自托管 orb 默认不清理，可在 workspace 或个人设置里打开 Idle Orb Cleanup，Amp 会给你的 dispatch program 下发删除任务。",
+    "效果怎样": "换 orb 与清理共用同一套保存—恢复机制，线程总是落到新的、已打补丁的环境上，而不是老化磁盘。材料没有给出换机耗时或恢复成功率之类的数字。",
+    "洞察与启发": "把 agent 的执行环境当成可丢弃的缓存而不是有状态机器，安全和成本才能同时收敛；真正需要持久化的只有 Git 改动和 agent 明确要用的文件。",
+    "相关工作": "同一周 Amp 的 Web Use in Orbs 和 Threads HTTP API 都在强化 orb 这个托管形态：前者让 orb 在云端做浏览器操作，后者让外部系统直接开线程。"
+  }
+}

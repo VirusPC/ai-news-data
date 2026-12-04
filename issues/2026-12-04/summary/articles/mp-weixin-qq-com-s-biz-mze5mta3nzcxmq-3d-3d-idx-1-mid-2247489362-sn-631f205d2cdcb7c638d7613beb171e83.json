@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mze5mta3nzcxmq-3d-3d-idx-1-mid-2247489362-sn-631f205d2cdcb7c638d7613beb171e83.json",
+  "title": "MiniMax M4: 算力约束下的智能前沿",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83",
+  "lede": "MiniMax M4 用 2.74 万亿参数、单 Token 激活 660 亿参数和百万上下文，把国产芯片上的推理效率做成了模型架构问题，而不是单纯堆卡的问题。",
+  "category": "模型",
+  "company": "MiniMax",
+  "sections": {
+    "解决什么问题": "超大模型的训练长期受算力限制，尤其在国内 HBM 资源相对有限、上下文又不断增长的情况下，存储容量成了用满算力的主要约束。",
+    "如何解决": "M4 的 68 个注意力层全部使用稀疏注意力 MSA2，通过共享 KV 的 Multi-Query Attention、细粒度块稀疏注意力、压缩多头索引和提前两层的索引预测降低单 Token 的 KV 容量；配套的 MFlashKV 把绝大部分 KV Cache 放到 SSD，只留热块与索引在 HBM，并用 lookahead 把索引计算和加载掩盖在前一层计算里。强化学习上投入相当于预训练 20% 的算力，沿用 CISPO 算法，先按 28 个领域训练专家模型再整合为统一模型，并在训推引擎、算力集群和 Agent 沙盒做容错设计。",
+    "效果怎样": "相对上一版本，单 Token 所需 KV 容量下降 4 倍，Prefilling 和 Decoding 吞吐分别提升 4.48 倍和 8 倍；在 100TPS 输出速度下，部署在华为 950DT 上的 M4 吞吐是英伟达 GB300 上 Kimi-K3.1 的 3 倍，而 950DT 的 HBM 容量和算力只有 GB300 的 50% 和 13%。Posttrain Bench v1.2 得分 38.2；国内 API 定价为每百万 Token 输入 5 元、输出 20 元、缓存读取 0.3 元。",
+    "洞察与启发": "把“算力不够”转成架构与系统协同设计的问题，才能让不同芯片生态的算力都能被累积起来；文中提到强化学习和评测占研发算力的 30-40%，所以推理效率与训练效率同等重要。",
+    "相关工作": "模型自身参与自身研发是另一条主线：M4 早期版本被用于构造强化学习数据、RFT、Infra 优化和训练监控，相关算力已占研发总算力约 15%；同期 Step 5 也在做用模型加速内部模型研发和自动生成训练数据的尝试。"
+  }
+}

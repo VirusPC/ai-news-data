@@ -1,0 +1,60 @@
+{
+  "id": "MiniMax M4",
+  "name": "MiniMax M4",
+  "release_url": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83",
+  "openrouter_slug": null,
+  "released": "2026-12-03",
+  "price": {
+    "input": null,
+    "output": null,
+    "unit": "USD per million tokens",
+    "source": "official_article_missing",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83",
+    "source_quote": "完成内部及第三方安全评测后，我们将继续开放模型权重。我们希望能在未来几周内完成。",
+    "provider": null,
+    "rank": null,
+    "rank_of": null,
+    "rank_metric": "blended_input_plus_3_output_over_4",
+    "rank_source": "artificial_analysis"
+  },
+  "speed": {
+    "latency_s": null,
+    "throughput_tps": null,
+    "source": "official_article",
+    "note": "官方给出的是华为 950DT 部署对照测试中的设定输出速度，不是 OpenRouter 官方标准档 latency；本期端点目录里没有 MiniMax M4。",
+    "official_claim": "在输出速度是 100TPS 的情况下，在华为 950DT 上部署的 M4 的吞吐比英伟达最先进的 GB300 上部署的 Kimi-K3.1 大 3 倍（相关测试数据援引于 SemiAnalysis）。",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83",
+    "rank": null,
+    "rank_of": null,
+    "rank_metric": "latency_p50_s",
+    "rank_source": "openrouter_official_standard"
+  },
+  "aa": {
+    "intelligence_index": null,
+    "rank": null,
+    "rank_of": null,
+    "aa_slug": null,
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-04T09:27:49+08:00",
+    "note": "本期 aa-language-models.json 中没有 MiniMax M4 或其变体。"
+  },
+  "best_for": {
+    "text": "原生多模态旗舰模型，约 2.74 万亿参数、单 Token 激活 660 亿参数，支持百万 Token 上下文；官方称在编程、专业知识、芯片设计、Computer Use 等任务上站在国内与开源模型前沿。",
+    "source": "release_article",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83",
+    "source_quote": "我们来介绍下 MiniMax M4，一个拥有 2.74 万亿参数、单 Token 激活 660 亿参数、支持百万 Token 上下文的原生多模态模型，也是我们迄今训练过的最智能的模型。在大部分我们能观测的任务上，包括编程、专业知识、RSI、芯片设计、金融和商业、设计（3D 建模、游戏、视频制作）以及 Computer Use 上，M4 都站在了国内模型和开源模型的智能前沿。"
+  },
+  "source": "raw/articles/feeds.json",
+  "publisher": "MiniMax",
+  "category": "博客",
+  "url": "https://www.minimax.io/blog",
+  "intelligence": {
+    "intelligence_index": null,
+    "rank": null,
+    "rank_of": null,
+    "aa_slug": null,
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-04T09:27:49+08:00",
+    "note": "本期 aa-language-models.json 中没有 MiniMax M4 或其变体。"
+  }
+}

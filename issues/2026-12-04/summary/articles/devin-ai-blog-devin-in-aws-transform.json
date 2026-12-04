@@ -1,0 +1,16 @@
+{
+  "id": "https://devin.ai/blog/devin-in-aws-transform",
+  "source": "cleaned/articles/devin-ai-blog-devin-in-aws-transform.json",
+  "title": "Introducing Devin in AWS Transform: From modernized code to production on AWS",
+  "link": "https://devin.ai/blog/devin-in-aws-transform",
+  "lede": "Devin 接入 AWS Transform：在 job chat 里就能开一个 Devin 会话，并在同一个 job 里看它产出的 PR、测试结果和截图。",
+  "category": "产品",
+  "company": "Cognition",
+  "sections": {
+    "解决什么问题": "代码现代化改造通常止步于“改完代码”，从现代化后的代码走到生产，还隔着验证和评审这些环节。",
+    "如何解决": "从 AWS Transform 的 job chat 启动 Devin 会话，产出 PR，并在同一个 job 内评审 PR、测试结果和截图。",
+    "效果怎样": "材料只说明入口和评审内容，标题点明目标是从现代化代码走到生产；没有给出周期缩短或成功率数字。",
+    "洞察与启发": "把 agent 的产物（PR、测试结果、截图）收在同一个工作单元里，评审成本才可能跟着产出量一起下降。",
+    "相关工作": "本期 CodeRabbit 关于 AI 编码 agent 改变代码评审经济学的文章把评审环节视作 agent 时代的瓶颈；Anthropic 的 AWS 侧发布则属同一类平台化动作。"
+  }
+}

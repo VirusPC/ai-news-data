@@ -1,0 +1,10 @@
+{
+  "id": "https://x.com/ManusAI/status/2128132217302134796",
+  "title": "Manus now supports @Microsoft Execution Containers (MXC) on compatible Windows 11 devices. Setting...",
+  "date": "2026-12-02",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Manus",
+  "category": "博客",
+  "url": "https://manus.im/blog",
+  "text": "Manus now supports @Microsoft Execution Containers (MXC) on compatible Windows 11 devices. Setting up local sandboxing on Windows used to hit admin prompts and extra system configuration. With MXC, Windows enforces file and network boundaries natively at the OS level out of the box, with no admin setup or hidden accounts. Update Manus Desktop and manage Microsoft Execution Container under Settings > General > Security. 💬7🔄4❤️84👀11679📊19 ⚡ Powered by xgo.ing"
+}

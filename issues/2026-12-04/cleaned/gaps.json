@@ -1,0 +1,32 @@
+{
+  "gaps": [
+    {
+      "path": "projects/tradermonty-claude-trading-skills.json#released",
+      "reason": "tradermonty/claude-trading-skills 在窗口结束日 2026-12-03 及之前没有可核验的 GitHub Release，released 留空，不把仓库创建日或窗口之后的发布写成当期发布。"
+    },
+    {
+      "path": "models/MiniMax-M4.json#price",
+      "reason": "官方公告只写完成安全评测后将继续开放模型权重，未公布 API 输入/输出价；本期 OpenRouter 官方端点目录也没有 MiniMax M4。input/output 留空。"
+    },
+    {
+      "path": "models/MiniMax-M4.json#intelligence",
+      "reason": "本期 aa-language-models.json 中没有 MiniMax M4 或其变体，智力指数与名次留空。"
+    },
+    {
+      "path": "models/MiniMax-M4.json#speed",
+      "reason": "官方只给出华为 950DT 部署对照中“输出速度是 100TPS”的设定及相对吞吐，不是 OpenRouter 官方标准档 latency；端点目录无 MiniMax M4，speed.rank 为 null。"
+    },
+    {
+      "path": "models/Step-5.json#price",
+      "reason": "官方公告只写单任务加权平均 API 成本较 Preview 降低 36%，未公布输入/输出单价。input/output 留空。Artificial Analysis 目录价仅用于脚本算出的 price.rank（rank_value 2.275），不把该目录价写成官方发布价。"
+    },
+    {
+      "path": "models/Amazon-Ergo.json#price",
+      "reason": "Kiro 官方介绍只称其 cost-effective / affordable，未给出 API 输入/输出价；本期 OpenRouter 官方端点目录也没有 Amazon Ergo。input/output 留空。Artificial Analysis 目录价仅用于脚本算出的 price.rank（rank_value 2.5），不把该目录价写成官方发布价。"
+    },
+    {
+      "path": "models/Amazon-Ergo.json#speed",
+      "reason": "官方介绍未给出 API 延迟数字，本期 OpenRouter 官方标准档端点目录没有 Amazon Ergo，speed.rank 为 null。"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "date": "2026-12-03",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Google",
+  "category": "博客",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/",
+  "text": "Update system instructions and tools mid-conversation while preserving your prompt cache."
+}

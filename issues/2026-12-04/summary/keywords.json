@@ -1,0 +1,85 @@
+{
+  "keywords": [
+    {
+      "name": "常生产力",
+      "weight": 2.2,
+      "targets": [
+        "https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488272&idx=1&sn=27de23c3c060cc36840dc0833e9e7d1c",
+        "Step 5"
+      ],
+      "theme": true
+    },
+    {
+      "name": "记忆复用",
+      "weight": 5,
+      "targets": [
+        "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808338&idx=1&sn=57cfea874bf5950111a3c255609227b5",
+        "https://kiro.dev/blog/memory",
+        "https://kiro.dev/blog/crew-for-teams",
+        "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525107&idx=2&sn=a5e6428442fed3274603b1bbf85e24e7"
+      ]
+    },
+    {
+      "name": "可信交付",
+      "weight": 5,
+      "targets": [
+        "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDM0MQ==&mid=2247501793&idx=1&sn=ddf114beb8321f04f511e942715750ba",
+        "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+        "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524778&idx=1&sn=4a4780334578a8d6f020a5bf44bc034f",
+        "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512998&idx=1&sn=cae5a3f85d54b8d7b6d8cbefa14e3eae",
+        "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808339&idx=1&sn=2e9c890bc411b1419bc589e93718e241",
+        "https://github.com/alibaba/open-code-review",
+        "https://coderabbit.ai/blog/ai-coding-agents-are-changing-the-economics-of-code-review"
+      ]
+    },
+    {
+      "name": "推理效率",
+      "weight": 5,
+      "targets": [
+        "MiniMax M4",
+        "Step 5",
+        "Amazon Ergo"
+      ]
+    },
+    {
+      "name": "云端托管",
+      "weight": 5,
+      "targets": [
+        "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512981&idx=1&sn=fb75c04d79ae41f39f89bc3443a9f9a8",
+        "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512965&idx=1&sn=586669b4c9bf2dd547b6766a6953e1a9",
+        "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547202&idx=1&sn=a15a057e30aef2239bc9cb1c4341158f",
+        "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547240&idx=1&sn=4abfae5ddc1498e6677c27a80c86b67c"
+      ]
+    },
+    {
+      "name": "MiniMax M4",
+      "weight": 5,
+      "targets": [
+        "https://kiro.dev/blog/ergo",
+        "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83",
+        "https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&mid=2247485923&idx=1&sn=f40cec241cef77420101c605af8e202b",
+        "https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488272&idx=1&sn=27de23c3c060cc36840dc0833e9e7d1c",
+        "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+        "MiniMax M4"
+      ]
+    },
+    {
+      "name": "Step 5",
+      "weight": 4.4,
+      "targets": [
+        "https://kiro.dev/blog/ergo",
+        "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83",
+        "https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488272&idx=1&sn=27de23c3c060cc36840dc0833e9e7d1c",
+        "Step 5"
+      ]
+    },
+    {
+      "name": "Amazon Ergo",
+      "weight": 2.2,
+      "targets": [
+        "https://kiro.dev/blog/ergo",
+        "Amazon Ergo"
+      ]
+    }
+  ]
+}

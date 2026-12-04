@@ -1,0 +1,16 @@
+{
+  "id": "https://www.warp.dev/blog/agent-risk-assessment-code-review",
+  "source": "cleaned/articles/warp-dev-blog-agent-risk-assessment-code-review.json",
+  "title": "Agent risk assessment: The cure to your code review problem",
+  "link": "https://www.warp.dev/blog/agent-risk-assessment-code-review",
+  "lede": "Warp 给 AI 写的 PR 加了一层风险评估：自动写可视化 PR 说明、给五个合并风险因子打分，并在人工评审前先把风险降下来。",
+  "category": "产品",
+  "company": "Warp",
+  "sections": {
+    "解决什么问题": "AI 生成的 PR 变多之后，评审者很难判断该重点看哪里，信任成本成了新的瓶颈。",
+    "如何解决": "做法包括生成可视化的 PR 描述、对五个 merge-risk 因子打分、在进入评审之前先缓解风险。",
+    "效果怎样": "公告声称这样能帮你信任 AI 写的 PR；材料只有一句概述，没有列出五个因子的定义、评分方式或效果数据。",
+    "洞察与启发": "面对 agent 产出的增长，评审环节要靠结构化信号（说明、风险分、预先缓解），而不是让人更仔细地读 diff。",
+    "相关工作": "本期 CodeRabbit 关于 AI 编码 agent 改变代码评审经济学的长文把同一问题放在成本结构里讨论；Kiro 的企业管理更新则从组织策略侧做治理。"
+  }
+}

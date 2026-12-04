@@ -1,0 +1,16 @@
+{
+  "id": "https://kiro.dev/blog/ergo",
+  "source": "cleaned/articles/kiro-dev-blog-ergo.json",
+  "title": "Amazon Ergo is now available in Kiro",
+  "link": "https://kiro.dev/blog/ergo",
+  "lede": "Amazon Ergo 这个面向软件工程与 agentic workflow 的前沿开放权重模型开始以实验模型形式进入 Kiro，给按任务挑模型的团队多一个又快又便宜的选项。",
+  "category": "产品",
+  "company": "Kiro",
+  "sections": {
+    "解决什么问题": "交互式开发要求模型足够快，而让一支 agent 小队去啃一个硬问题又要求成本可控，现有模型谱系里需要这样的位置。",
+    "如何解决": "Ergo 是面向软件工程和 agentic workflow 的开放权重模型，作为实验模型向付费客户灰度；Kiro 的做法是模型可换，specs、steering 和 checks 保持不变，换哪个模型来构建，工作流其余部分都稳定。",
+    "效果怎样": "文中把 Ergo 定位为快且具成本效益的开放权重选项，既够快支撑交互式工作，也够便宜让一队 agent 上手硬问题；作为实验模型，材料没有给出 benchmark、上下文长度或价格。",
+    "洞察与启发": "把模型当成可替换零件、让工程约束（规格、引导、检查）跨模型稳定，是模型快速迭代期降低迁移成本的现实做法。",
+    "相关工作": "本期 MiniMax M4 与 Step 5 是同期的旗舰模型发布；DeepSeek 开源的昇腾推理代码代表另一条开放与算力的路线。"
+  }
+}

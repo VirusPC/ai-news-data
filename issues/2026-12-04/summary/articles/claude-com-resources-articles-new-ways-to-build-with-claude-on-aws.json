@@ -1,0 +1,16 @@
+{
+  "id": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+  "source": "cleaned/articles/claude-com-resources-articles-new-ways-to-build-with-claude-on-aws.json",
+  "title": "New ways to build with Claude on AWS",
+  "link": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+  "lede": "Anthropic 在 AWS 上给出两条新路径——Bedrock 上的 Claude Managed Agents 和经由 AWS AI Factories 使用 Claude，客户可以按治理与基础设施要求选。",
+  "category": "产品",
+  "company": "Anthropic",
+  "sections": {
+    "解决什么问题": "客户在构建 agent 和部署 Claude 时需要更多选择，尤其是对数据位置和基础设施有要求的场景。",
+    "如何解决": "两条路径分别是 Claude Managed Agents for Amazon Bedrock，以及通过 AWS AI Factories 部署 Claude。",
+    "效果怎样": "公告只说提供了更多构建与部署上的选择，没有披露区域、性能或价格细节。",
+    "洞察与启发": "同一家模型公司同时提供托管 agent 和自带基础设施两种形态，说明部署选项本身正在成为产品卖点。",
+    "相关工作": "与 Claude Managed Agents for Amazon Bedrock 的公开预览是同一批发布；本期 Devin in AWS Transform 也是把 agent 放进 AWS 平台。"
+  }
+}

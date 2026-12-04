@@ -1,0 +1,10 @@
+{
+  "id": "https://www.warp.dev/blog/next-hard-problems-software-engineering",
+  "title": "The next hard problems in software engineering",
+  "date": "2026-12-02",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Warp",
+  "category": "博客",
+  "url": "https://www.warp.dev/blog",
+  "text": "Zach Lloyd on the hard problems developers must solve in 2027 to trust coding agents: code review, verification, value metrics, security, and software factories."
+}

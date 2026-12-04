@@ -1,0 +1,10 @@
+{
+  "id": "https://kiro.dev/blog/memory",
+  "title": "Your memories now carry across Kiro and into Kiro Crew",
+  "date": "2026-12-01",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Kiro",
+  "category": "博客",
+  "url": "https://kiro.dev/blog/",
+  "text": "In October, we brought memory to Kiro IDE and CLI so Kiro keeps the preferences, conventions, and lessons that come up while you work together. A debugging session leaves Kiro knowing how to test your service. A review comment shapes how Kiro writes the next change. You don’t relitigate an approach you already ruled out, and changes come back scoped the way you like them."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/n8n-io/nod",
+  "source": "cleaned/projects/n8n-io-nod.json",
+  "title": "nod",
+  "link": "https://github.com/n8n-io/nod",
+  "lede": "n8n 开源的个人 Agent Nod 在本机运行、自带电脑环境，会先询问再替人操作真实网站，本周周榜排在<mark class=\"note-card-hl\">第 4</mark>。",
+  "category": "开源",
+  "company": "n8n-io",
+  "purpose": "运行在本机的开源个人 Agent，用自选模型在真实网站上追发票、准备会议或取消试用，行动前会询问。",
+  "change": "本周周榜第四；仓库在 2026-12-03 发布了 nod-v0.10.8。",
+  "sections": {
+    "解决什么问题": "很多人希望有一个能操作真实网站的个人助手，但不想把环境和模型选择完全交给云端托管。",
+    "如何解决": "Nod 在本机运行，使用用户自选的模型，在真实网页上执行任务，并在行动前征求确认；官方提供 macOS 安装包，以及 Windows 与 Linux 预览。",
+    "效果怎样": "官方定位为 research preview 的开源个人 Agent。清洗时核验到 <mark class=\"note-card-hl\">6572</mark> stars，许可证 Apache-2.0；窗口结束日及之前最近的 Release 是 2026-12-03 的 nod-v0.10.8。",
+    "洞察与启发": "把“有一台自己的电脑”和“行动前询问”写进个人 Agent 的默认行为，是在用产品约束补上云端托管助手常缺的可控性。",
+    "相关工作": "同一周周榜上的 Plannotator 也强调人在回路，但它服务的是编码 Agent 的批注和审查，而 Nod 面向个人事务的真实网站操作。"
+  },
+  "stars": 6572,
+  "license": "Apache-2.0"
+}

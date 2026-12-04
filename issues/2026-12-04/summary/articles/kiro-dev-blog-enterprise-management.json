@@ -1,0 +1,16 @@
+{
+  "id": "https://kiro.dev/blog/enterprise-management",
+  "source": "cleaned/articles/kiro-dev-blog-enterprise-management.json",
+  "title": "Kiro enterprise management offers policy-as-code governance and OpenTelemetry",
+  "link": "https://kiro.dev/blog/enterprise-management",
+  "lede": "Kiro 企业管理新增 policy-as-code 治理和 OpenTelemetry，让组织能随着信任积累逐步放宽 agent 自主度，同时把质量、成本和安全管住。",
+  "category": "产品",
+  "company": "Kiro",
+  "sections": {
+    "解决什么问题": "组织希望扩大 agent 的自主权，但质量、成本和安全需要一条可治理的边界，否则只能靠人盯。",
+    "如何解决": "提供 policy-as-code 的治理方式，以及 OpenTelemetry 的观测能力。",
+    "效果怎样": "公告称组织可以在信任增长时逐步扩大 agent 自主度，同时把质量、成本和安全控制在范围内；材料没有给出策略语法、指标定义或客户数据。",
+    "洞察与启发": "agent 自主度的放开更适合做成可版本管理的策略，而可观测性是前提而不是附加项。",
+    "相关工作": "Kiro 同周的 Crew 与 memory 更新指向协作和记忆，本条补上企业侧管控；本期 Warp 的 agent risk assessment 则从 PR 风险打分的角度做同类控制。"
+  }
+}

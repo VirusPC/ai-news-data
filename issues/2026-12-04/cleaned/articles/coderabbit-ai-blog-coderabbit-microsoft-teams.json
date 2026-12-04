@@ -1,0 +1,10 @@
+{
+  "id": "https://coderabbit.ai/blog/coderabbit-microsoft-teams",
+  "title": "From conversation to resolution: CodeRabbit is now in Microsoft Teams",
+  "date": "2026-12-01",
+  "source": "raw/articles/feeds.json",
+  "publisher": "CodeRabbit",
+  "category": "博客",
+  "url": "https://www.coderabbit.ai/blog",
+  "text": "A customer reports a problem, and before anyone can act on it, someone has to piece together context across tools. Gathering that context takes time away from fixing the issue and helping the customer. We believe the place where you discuss a problem should also be where you can solve it. CodeRabbit brings investigation and action into Microsoft Teams, helping you move from a question to work you can review without leaving the conversation. With access to your organization's context and connected tools, CodeRabbit lets engineers investigate recurring errors in Datadog and prepare a fix for review in a pull request. Security specialists can do the same with a vulnerability, planning remediation directly in the thread. For support teams, CodeRabbit uses context from Pylon to turn a customer question into an informed response that a lead can review before it is sent. And when colleagues need a presentation to make a decision or share findings, CodeRabbit can create a PowerPoint from the available information. Beyond saving a few steps, people get more time to decide whether a fix addresses the problem or what a customer needs next. CodeRabbit does the supporting work, and colleagues can ask questions and review the results together. The integration is live for all organizations in the CodeRabbit app, with single-click installation from the Microsoft Teams store. Visit [app.coderabbit.ai](https://app.coderabbit.ai) to get started."
+}

@@ -1,0 +1,72 @@
+{
+  "id": "Amazon Ergo",
+  "name": "Amazon Ergo",
+  "release_url": "https://kiro.dev/blog/ergo",
+  "openrouter_slug": null,
+  "released": "2026-12-01",
+  "price": {
+    "input": null,
+    "output": null,
+    "unit": "USD per million tokens",
+    "source": "official_article_missing",
+    "source_url": "https://kiro.dev/blog/ergo",
+    "source_quote": "Ergo adds a fast and cost-effective open-weights option to that lineup, quick enough for interactive work and affordable enough to put a team of agents on a hard problem.",
+    "provider": null,
+    "rank": 62,
+    "rank_of": 148,
+    "rank_metric": "blended_input_plus_3_output_over_4",
+    "rank_source": "artificial_analysis",
+    "rank_value": 2.5,
+    "rank_variant": "Amazon Ergo"
+  },
+  "speed": {
+    "latency_s": null,
+    "throughput_tps": null,
+    "source": "openrouter_official_standard",
+    "note": "本期 OpenRouter 官方标准档端点目录没有 Amazon Ergo，官方介绍也未给出 API 延迟数字。",
+    "rank": null,
+    "rank_of": null,
+    "rank_metric": "latency_p50_s",
+    "rank_source": "openrouter_official_standard"
+  },
+  "aa": {
+    "intelligence_index": 38,
+    "rank": 60,
+    "rank_of": 163,
+    "variant": "Amazon Ergo",
+    "aa_slug": "amazon-ergo",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 774,
+    "scored_models": 163,
+    "intelligence_index_version": 5,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-04T09:27:49+08:00",
+    "coding_index": null
+  },
+  "best_for": {
+    "text": "面向软件工程和智能体工作流的开权前沿模型，已作为实验模型向 Kiro 付费用户开放，强调速度与成本适合交互式工作和多智能体协作。",
+    "source": "release_article",
+    "source_url": "https://kiro.dev/blog/ergo",
+    "source_quote": "Amazon Ergo is a new frontier open-weights model for software engineering and agentic workflows, and it’s now rolling out in Kiro as an experimental model for paying customers."
+  },
+  "source": "raw/articles/feeds.json",
+  "publisher": "Kiro",
+  "category": "博客",
+  "url": "https://kiro.dev/blog/",
+  "intelligence": {
+    "intelligence_index": 38,
+    "rank": 60,
+    "rank_of": 163,
+    "variant": "Amazon Ergo",
+    "aa_slug": "amazon-ergo",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 774,
+    "scored_models": 163,
+    "intelligence_index_version": 5,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-04T09:27:49+08:00",
+    "coding_index": null
+  }
+}
