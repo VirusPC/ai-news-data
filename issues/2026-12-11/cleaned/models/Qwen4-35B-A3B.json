@@ -1,0 +1,72 @@
+{
+  "id": "Qwen4-35B-A3B",
+  "name": "Qwen4-35B-A3B",
+  "release_url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513003&idx=1&sn=5646713f6266e8c7ab0f45302c80c17e",
+  "openrouter_slug": "qwen/qwen4-35b-a3b",
+  "released": "2026-12-04",
+  "price": {
+    "input": 0.06,
+    "output": 0.36,
+    "unit": "USD per million tokens",
+    "source": "openrouter_official_provider",
+    "source_url": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints",
+    "source_quote": "阿里官方发布原文未写 API 单价；OpenRouter 官方提供商 Alibaba（tag alibaba）端点 pricing：prompt 0.00000006、completion 0.00000036 USD/token（2026-12-11 09:25 Asia/Shanghai 读取）。",
+    "provider": "Alibaba",
+    "rank": 15,
+    "rank_of": 160,
+    "rank_metric": "blended_input_plus_3_output_over_4",
+    "rank_source": "artificial_analysis",
+    "rank_value": 0.285,
+    "rank_variant": "Qwen4 35B A3B (Xhigh)"
+  },
+  "speed": {
+    "latency_s": 0.735,
+    "throughput_tps": 96,
+    "source": "openrouter_official_standard",
+    "note": "速度取自本期 OpenRouter 官方标准档端点 qwen/qwen4-35b-a3b。",
+    "rank": 5,
+    "rank_of": 46,
+    "rank_metric": "latency_p50_s",
+    "rank_source": "openrouter_official_standard"
+  },
+  "aa": {
+    "intelligence_index": 25,
+    "rank": 109,
+    "rank_of": 176,
+    "variant": "Qwen4 35B A3B (Xhigh)",
+    "aa_slug": "qwen4-35b-a3b",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 789,
+    "scored_models": 176,
+    "intelligence_index_version": 5,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-11T09:20:26+08:00",
+    "coding_index": null
+  },
+  "best_for": {
+    "text": "Qwen4 系列首款中小尺寸开源模型，MoE 架构总参数 350 亿、激活 30 亿，原生多模态理解与百万上下文，量化后单卡可跑，面向长文档分析、企业知识库、私有化与端侧部署。",
+    "source": "release_article",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513003&idx=1&sn=5646713f6266e8c7ab0f45302c80c17e",
+    "source_quote": "Qwen4-35B-A3B 采用混合专家（MoE）架构，总参数量350亿、激活仅30亿，能以更低的部署成本，实现更高的智能输出。"
+  },
+  "source": "raw/articles/feeds.json",
+  "publisher": "阿里",
+  "category": "国内互联网",
+  "url": "https://developer.aliyun.com/",
+  "intelligence": {
+    "intelligence_index": 25,
+    "rank": 109,
+    "rank_of": 176,
+    "variant": "Qwen4 35B A3B (Xhigh)",
+    "aa_slug": "qwen4-35b-a3b",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 789,
+    "scored_models": 176,
+    "intelligence_index_version": 5,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-11T09:20:26+08:00",
+    "coding_index": null
+  }
+}

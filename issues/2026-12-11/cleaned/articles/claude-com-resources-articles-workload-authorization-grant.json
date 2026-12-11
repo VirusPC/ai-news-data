@@ -1,0 +1,10 @@
+{
+  "id": "https://claude.com/resources/articles/workload-authorization-grant",
+  "title": "Workload Authorization Grant: an open standard for secure agent access",
+  "date": "2026-12-08",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://claude.com/resources/articles",
+  "text": "Workload Authorization Grant: an open standard for secure agent access"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "https://www.warp.dev/blog/software-factories-vs-agent-teams-explained",
+  "title": "Software factories vs. agent teams: how to choose",
+  "date": "2026-12-08",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Warp",
+  "category": "博客",
+  "url": "https://www.warp.dev/blog",
+  "text": "Software factories vs. agent teams: an agent team divides a task, a factory is the code-defined cloud system that measures and improves it. A four-question test for which one you are actually running."
+}

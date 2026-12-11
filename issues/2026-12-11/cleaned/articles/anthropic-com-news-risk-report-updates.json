@@ -1,0 +1,10 @@
+{
+  "id": "https://www.anthropic.com/news/risk-report-updates",
+  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+  "date": "2026-12-10",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://www.anthropic.com/news",
+  "text": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "https://x.com/cognition/status/2128964649962156146",
+  "title": "Security teams are drowning in open findings. Today we're introducing the Security Bot to help teams...",
+  "date": "2026-12-04",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Cognition",
+  "category": "博客",
+  "url": "https://cognition.com/blog",
+  "text": "Security teams are drowning in open findings. Today we're introducing the Security Bot to help teams finally clear their backlog. ‣ Create a remediation plan that clusters related findings and prioritizes by severity and complexity. ‣ The Bot pings code owners in Slack, and follows up until each fix is merged. ‣ The Bot keeps fixes merge-ready by resolving conflicts and closing duplicate work. ‣ It remembers your feedback over time and applies it to every future PR. Get started today at devin.ai/security Your browser does not support the video tag. 🔗 View on Twitter 💬49🔄38❤️366👀67087📊106 ⚡ Powered by xgo.ing"
+}

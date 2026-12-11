@@ -1,0 +1,10 @@
+{
+  "id": "https://www.warp.dev/blog/introducing-the-open-factory-spec-an-open-specification-for-software-factories",
+  "title": "Introducing the Open Factory Spec: An open specification for software factories",
+  "date": "2026-12-10",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Warp",
+  "category": "博客",
+  "url": "https://www.warp.dev/blog",
+  "text": "Today, we're publishing the Open Factory Spec (OFS), an open specification for defining software factories as code, under the MIT License."
+}

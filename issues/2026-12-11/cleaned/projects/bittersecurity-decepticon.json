@@ -1,0 +1,10 @@
+{
+  "id": "https://github.com/BitterSecurity/Decepticon",
+  "source": "raw/projects/github-trending.json",
+  "publisher": "GitHub",
+  "category": "GitHub Trending",
+  "url": "https://github.com/trending?since=weekly",
+  "released": "2026-10-28",
+  "license": "Apache-2.0",
+  "stars": 10650
+}

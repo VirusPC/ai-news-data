@@ -1,0 +1,44 @@
+{
+  "gaps": [
+    {
+      "path": "projects/voltagent-awesome-design-md.json#released",
+      "reason": "VoltAgent/awesome-design-md 在窗口结束日 2026-12-10 及之前没有可核验的 GitHub Release，released 留空，不把仓库创建日或窗口之后的发布写成当期发布。"
+    },
+    {
+      "path": "projects/infisical-infisical.json#license",
+      "reason": "Infisical/infisical 的 GitHub 仓库没有可识别的 SPDX 许可（NOASSERTION），license 留空。"
+    },
+    {
+      "path": "projects/laravel-rust-framework.json#released",
+      "reason": "laravel/rust-framework 在窗口结束日 2026-12-10 及之前没有可核验的 GitHub Release，released 留空，不把仓库创建日或窗口之后的发布写成当期发布。"
+    },
+    {
+      "path": "projects/arnasdon-wacrm.json#released",
+      "reason": "ArnasDon/wacrm 在窗口结束日 2026-12-10 及之前没有可核验的 GitHub Release，released 留空，不把仓库创建日或窗口之后的发布写成当期发布。"
+    },
+    {
+      "path": "projects/cursor-plugins.json#released",
+      "reason": "cursor/plugins 在窗口结束日 2026-12-10 及之前没有可核验的 GitHub Release，released 留空，不把仓库创建日或窗口之后的发布写成当期发布。"
+    },
+    {
+      "path": "projects/cursor-plugins.json#license",
+      "reason": "cursor/plugins 的 GitHub 仓库没有可识别的 SPDX 许可（无 license 字段），license 留空。"
+    },
+    {
+      "path": "projects/figma-mcp-server-guide.json#released",
+      "reason": "figma/mcp-server-guide 在窗口结束日 2026-12-10 及之前没有可核验的 GitHub Release，released 留空，不把仓库创建日或窗口之后的发布写成当期发布。"
+    },
+    {
+      "path": "projects/figma-mcp-server-guide.json#license",
+      "reason": "figma/mcp-server-guide 的 GitHub 仓库没有可识别的 SPDX 许可（无 license 字段），license 留空。"
+    },
+    {
+      "path": "models/Qwen4-35B-A3B.json#price",
+      "reason": "阿里官方发布原文与 Qwen 官方推文都未写 API 单价，价格按规则改用 OpenRouter 官方提供商 Alibaba 端点（0.06/0.36 USD 每百万 token），该端点响应不在 raw/ 快照内，来源 URL 记在条目里。"
+    },
+    {
+      "path": "models/Muse-Ember-1.1.json",
+      "reason": "Muse Ember 1.1（2026-12-08，Meta 官方页 https://research.meta.ai/blog/muse-ember-1-1，官方价 0.07/0.35 USD 每百万 token，AA 智力指数 41）只来自列表页退路 meta-ai-research；research.meta.ai 不在 OPML，stamp_publishers.py 对模型条目按 release_url 主机名、公众号或型号前缀都对不上发布方，按 Skill 不能手写发布方，本期不出模型卡，只保留为文章候选。"
+    }
+  ]
+}

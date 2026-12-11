@@ -1,0 +1,10 @@
+{
+  "id": "https://www.warp.dev/blog/build-self-improving-software-factory",
+  "title": "How to build a software factory that self-improves",
+  "date": "2026-12-09",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Warp",
+  "category": "博客",
+  "url": "https://www.warp.dev/blog",
+  "text": "Build a self-improving software factory with Warp Factories: track cost per PR, grade agent runs with LLM scorers, and automate improvement PRs."
+}

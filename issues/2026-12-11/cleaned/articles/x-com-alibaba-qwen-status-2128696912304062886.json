@@ -1,0 +1,10 @@
+{
+  "id": "https://x.com/Alibaba_Qwen/status/2128696912304062886",
+  "title": "Thanks @ollama! Qwen4-35B-A3B is all you need to start building locally. 🙌",
+  "date": "2026-12-04",
+  "source": "raw/articles/feeds.json",
+  "publisher": "千问",
+  "category": "博客",
+  "url": "https://qwen.ai/research",
+  "text": "Thanks @ollama! Qwen4-35B-A3B is all you need to start building locally. 🙌 ollama@ollama Qwen4-35B-A3B from @Alibaba_Qwen is now available on Ollama! Strong coding and agentic skills with image understanding that runs on your own device. ollama run qwen4 Claude Code: ollama launch claude --model qwen4 Hermes Agent: ollama launch hermes --model qwen4 🔗 View Quoted Tweet 💬79🔄39❤️984👀62918📊134 ⚡ Powered by xgo.ing"
+}

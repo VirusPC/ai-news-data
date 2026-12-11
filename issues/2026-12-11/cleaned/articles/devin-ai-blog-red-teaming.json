@@ -1,0 +1,10 @@
+{
+  "id": "https://devin.ai/blog/red-teaming",
+  "title": "Introducing Devin Red Teaming: Attack Yourself First",
+  "date": "2026-12-07",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Cognition",
+  "category": "博客",
+  "url": "https://devin.ai/blog",
+  "text": "Devin Red Teaming is generally available: autonomous agents test your live systems like an attacker would, prove every finding, and open pull requests with the fixes."
+}

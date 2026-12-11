@@ -1,0 +1,10 @@
+{
+  "id": "https://x.com/Alibaba_Qwen/status/2128684188610261276",
+  "title": "Qnow indeed! 😆 Thanks @sgl_project for the quick support. Run it locally and enjoy. 👀",
+  "date": "2026-12-04",
+  "source": "raw/articles/feeds.json",
+  "publisher": "千问",
+  "category": "博客",
+  "url": "https://qwen.ai/research",
+  "text": "Qnow indeed! 😆 Thanks @sgl_project for the quick support. Run it locally and enjoy. 👀 SGLang@sgl_project Qwhen is Qnow!! Qwen4-35B-A3B inherits the QSA + HC + PLE architecture from Qwen3.8-Flash-Next, and raises the bar again for an efficient, capable model on local devices. SGLang decode speed at cc=1, with @radixark NVFP4 + DFlash2: - RTX 5090: 512.1 tok/s - RTX PRO 6000: 435.7 tok/s - DGX Spark: 104.1 tok/s We also implemented Paged Experts so 16 GB NVIDIA GPUs can run it (we got 102 tok/s on a 16 GB Blackwell). Ideally pair it with 64 GB of host RAM. Have fun running it with SGLang! Your browser does not support the video tag. 🔗 View on Twitter 🔗 View Quoted Tweet 💬27🔄50❤️1195👀85638📊133 ⚡ Powered by xgo.ing"
+}

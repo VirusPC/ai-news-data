@@ -1,0 +1,10 @@
+{
+  "id": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+  "title": "Bringing QuickBooks Financial Platform into Claude",
+  "date": "2026-12-08",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://claude.com/resources/articles",
+  "text": "Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved."
+}

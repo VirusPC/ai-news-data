@@ -1,0 +1,10 @@
+{
+  "id": "https://claude.com/resources/articles/async-tools",
+  "title": "Keep agents working while they wait for tools",
+  "date": "2026-12-09",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://claude.com/resources/articles",
+  "text": "Keep agents working while they wait for tools"
+}

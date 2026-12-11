@@ -1,0 +1,10 @@
+{
+  "id": "https://devin.ai/blog/opensysml",
+  "title": "Systems engineering at a new pace with OpenMBEE, NASA JPL & Devin",
+  "date": "2026-12-08",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Cognition",
+  "category": "博客",
+  "url": "https://devin.ai/blog",
+  "text": "Engineers from the OpenMBEE community built OpenSysML, the first open runtime for SysML v2, in 10 weeks with Devin, which authored 80.8% of the project's 17,228 commits."
+}
