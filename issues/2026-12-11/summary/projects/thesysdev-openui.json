@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/thesysdev/openui",
+  "source": "cleaned/projects/thesysdev-openui.json",
+  "title": "openui",
+  "link": "https://github.com/thesysdev/openui",
+  "lede": "OpenUI 想做生成式 UI 的开放标准：让模型按组件库流式输出界面，而不只是文本，本周周榜排在<mark class=\"note-card-hl\">第 1</mark>。",
+  "category": "开源",
+  "company": "thesysdev",
+  "purpose": "全栈、与框架无关的生成式 UI 框架，核心是紧凑、面向流式输出的 OpenUI Lang。",
+  "change": "本周周榜第一；仓库在 2026-12-10 有新 Release。",
+  "sections": {
+    "解决什么问题": "模型回答通常只能输出文本或 Markdown，想让它生成图表、表单、表格等可交互界面，需要自己定义格式、写提示词并处理流式解析。",
+    "如何解决": "开发者先定义允许使用的组件库，项目据此生成系统提示词；模型以 OpenUI Lang 流式输出，渲染器在 React、Vue、Svelte、Angular、SwiftUI、Jetpack Compose 中边收边渲染，并能在 Slack、Teams、Discord 等聊天平台渲染成原生交互卡片。",
+    "效果怎样": "官方称 OpenUI Lang 比 JSON 最多少用 67% 的 token。清洗时核验到 <mark class=\"note-card-hl\">22447</mark> stars，许可证 MIT；窗口结束日及之前最近的 Release 是 2026-12-10 发布的版本。",
+    "洞察与启发": "用组件库约束模型能生成什么，比让模型自由输出 HTML 更安全，也更容易在多端保持一致。",
+    "相关工作": "awesome-design-md 本周同样上榜，它从设计规范一侧帮 Agent 生成一致的界面；OpenUI 则管运行时的结构化 UI 输出。"
+  },
+  "stars": 22447,
+  "license": "MIT"
+}

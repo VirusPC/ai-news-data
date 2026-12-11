@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/jesdga95/basalt",
+  "source": "cleaned/projects/jesdga95-basalt.json",
+  "title": "basalt",
+  "link": "https://github.com/jesdga95/basalt",
+  "lede": "Basalt 是针对 <mark class=\"note-card-hl\">NVIDIA Blackwell</mark> 优化的本地大模型推理引擎，把放不进显存的 MoE 专家放到系统内存，本周周榜排在第 3。",
+  "category": "开源",
+  "company": "jesdga95",
+  "purpose": "在 Blackwell 显卡、DGX Spark 或 RTX Spark 上本地运行 Qwen、DeepSeek、Hy4、GLM 等开源模型，并提供 OpenAI 与 Anthropic 兼容接口。",
+  "change": "本周周榜第三；仓库在 2026-12-09 有新 Release。",
+  "sections": {
+    "解决什么问题": "想在单张消费级或工作站显卡上跑大型 MoE 模型，显存放不下全部专家，通用引擎又未必针对新架构调优。",
+    "如何解决": "项目面向 sm_120 的 Blackwell 独显以及 DGX Spark、RTX Spark 的集成 Blackwell（sm_121），支持 Linux、Windows x64 和 Arm64，把 MoE 专家放到系统内存，也可以跨多张 GPU 运行；服务端兼容 OpenAI 和 Anthropic API。",
+    "效果怎样": "README 列出的支持模型包括 Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen4-35B-A3B、Hy4-flash、GLM-5.3-Flash 等。清洗时核验到 <mark class=\"note-card-hl\">5670</mark> stars，许可证 MIT；窗口结束日及之前最近的 Release 是 2026-12-09 发布的版本。",
+    "洞察与启发": "只针对一代硬件做深度优化，换来的是对新模型和新显卡的快速跟进，这是专用引擎与通用引擎竞争的一种方式。",
+    "相关工作": "Magnitude 走跨硬件通用路线；Basalt 支持本期模型卡中的 Qwen4-35B-A3B。"
+  },
+  "stars": 5670,
+  "license": "MIT"
+}

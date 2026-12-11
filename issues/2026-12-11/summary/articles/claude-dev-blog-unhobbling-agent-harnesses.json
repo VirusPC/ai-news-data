@@ -1,0 +1,16 @@
+{
+  "id": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+  "source": "cleaned/articles/claude-dev-blog-unhobbling-agent-harnesses.json",
+  "title": "Unhobbling agent harnesses",
+  "link": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+  "lede": "Anthropic 总结了几类正在拖累前沿模型的 Harness 反模式，并在 claude-api skill 里提供 <mark class=\"note-card-hl\">harness-audit</mark> 和 prompt-audit 两个命令帮助排查。",
+  "category": "实践",
+  "company": "Anthropic",
+  "sections": {
+    "解决什么问题": "Harness 工程习惯为模型的旧缺陷打补丁，比如要求“再检查一遍”、每步加审查；模型变强后，这些结构只增加成本而不提升效果。",
+    "如何解决": "文章逐类列出过时的补丁：验证仪式、冗余审查步骤、推理脚手架、告诉模型怎么解题、隐藏或扭曲资源信号等，建议把中间审查改成一次完成检查，例如 Claude Code 的 /goal。",
+    "效果怎样": "在一个 44 张工单的客服基准上，要求 Opus 5.5 退款后重查订单使成本增加约 23%；逐个工具调用加审查模型使成本增加约 <mark class=\"note-card-hl\">89%</mark>，准确率都没有提升。",
+    "洞察与启发": "Harness 的“恰到好处区间”随模型而变，每次换代都应该审计并删掉已经过时的结构。",
+    "相关工作": "与 MiniMax Code 本周强调的上下文与请求次数优化方向一致，都是把成本花在真正有效的步骤上。"
+  }
+}

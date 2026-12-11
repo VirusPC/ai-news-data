@@ -1,0 +1,118 @@
+{
+  "keywords": [
+    {
+      "name": "常驻型 Agent",
+      "weight": 5,
+      "targets": [
+        "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+        "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+        "https://www.langchain.com/blog/langsmith-managed-agents",
+        "https://blog.qoder.com/qbot-launch",
+        "https://github.com/andrewyng/openworker",
+        "https://claude.com/resources/articles/workload-authorization-grant",
+        "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/"
+      ]
+    },
+    {
+      "name": "高效小模型",
+      "weight": 5,
+      "targets": [
+        "Qwen4-35B-A3B"
+      ]
+    },
+    {
+      "name": "审查与验证",
+      "weight": 5,
+      "targets": [
+        "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+        "https://coderabbit.ai/blog/v2-review-harness-usage-based-pricing-model",
+        "https://blog.qoder.com/qoder-forge",
+        "https://devin.ai/blog/red-teaming",
+        "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513085&idx=1&sn=acd5d6c73c3f82b7c5191a9ab3b4fe75",
+        "https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607933&idx=1&sn=4dca1215bc0bc98f6044c27b841f3c3c"
+      ]
+    },
+    {
+      "name": "推理降本",
+      "weight": 5,
+      "targets": [
+        "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489435&idx=1&sn=dd73cab95e7fea6e8cae6d23a27f41aa",
+        "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810004&idx=1&sn=b35ba02a3ba02c7204c12a483b58e9a8",
+        "https://github.com/magnitudedev/magnitude",
+        "https://github.com/jesdga95/basalt",
+        "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525515&idx=3&sn=f3ca0b777459d24155c3a7b58a05e4f6"
+      ]
+    },
+    {
+      "name": "Harness 减负",
+      "weight": 5,
+      "targets": [
+        "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489456&idx=1&sn=aa89911a3152b7276f2eedd41f48a3e0",
+        "https://claude.dev/blog/unhobbling-agent-harnesses/",
+        "https://claude.com/resources/articles/async-tools",
+        "https://huggingface.co/blog/harness-adapters-for-all",
+        "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547388&idx=1&sn=3b134f7d6142ac397147e8526953ae0a",
+        "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525158&idx=2&sn=2788ea54ac370c3f867b378bad595492"
+      ]
+    },
+    {
+      "name": "Qoder Bot",
+      "weight": 5,
+      "targets": [
+        "https://blog.qoder.com/qbot-launch",
+        "https://blog.qoder.com/qoder-forge",
+        "https://www.langchain.com/blog/langsmith-managed-agents",
+        "https://github.com/andrewyng/openworker"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "weight": 5,
+      "targets": [
+        "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513003&idx=1&sn=5646713f6266e8c7ab0f45302c80c17e",
+        "https://research.meta.ai/blog/muse-ember-1-1",
+        "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+        "https://github.com/jesdga95/basalt",
+        "Qwen4-35B-A3B"
+      ]
+    },
+    {
+      "name": "Devin Red Teaming",
+      "weight": 2.8,
+      "targets": [
+        "https://devin.ai/blog/red-teaming",
+        "https://x.com/cognition/status/2128964649962156146"
+      ]
+    },
+    {
+      "name": "LangSmith Managed Agents",
+      "weight": 2.8,
+      "targets": [
+        "https://blog.qoder.com/qbot-launch",
+        "https://www.langchain.com/blog/langsmith-managed-agents"
+      ]
+    },
+    {
+      "name": "Muse Ember 1.1",
+      "weight": 2.2,
+      "targets": [
+        "https://research.meta.ai/blog/muse-ember-1-1",
+        "OpenRouter 本周用量 Muse Ember 1.1 (free)"
+      ]
+    },
+    {
+      "name": "DFly2",
+      "weight": 1.4,
+      "targets": [
+        "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810004&idx=1&sn=b35ba02a3ba02c7204c12a483b58e9a8"
+      ]
+    },
+    {
+      "name": "Qwen-SVG",
+      "weight": 1.4,
+      "targets": [
+        "https://x.com/Alibaba_Qwen/status/2130971078004724007"
+      ]
+    }
+  ]
+}

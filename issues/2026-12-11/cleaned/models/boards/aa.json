@@ -1,0 +1,70 @@
+{
+  "id": "Artificial Analysis",
+  "source": "raw/models/aa-language-models.json",
+  "publisher": "Artificial Analysis",
+  "category": "模型榜单",
+  "url": "https://artificialanalysis.ai/leaderboards/models",
+  "publish_date": null,
+  "items": [
+    {
+      "name": "Claude Fable 5.2 (Max, Default Fallback)",
+      "value": 65
+    },
+    {
+      "name": "Claude Fable 5.2 (High, Default Fallback)",
+      "value": 62
+    },
+    {
+      "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+      "value": 62
+    },
+    {
+      "name": "GPT-6.2 Astra (Max)",
+      "value": 62
+    },
+    {
+      "name": "GPT-6.2 Astra (Xhigh)",
+      "value": 62
+    },
+    {
+      "name": "Gemini 4 Neon (Xhigh)",
+      "value": 62
+    },
+    {
+      "name": "GPT-6.2 Astra (High)",
+      "value": 60
+    },
+    {
+      "name": "Gemini 4 Carbon (High)",
+      "value": 60
+    },
+    {
+      "name": "Gemini 4 Neon (High)",
+      "value": 60
+    },
+    {
+      "name": "Claude Opus 5.5 (Max, Default Fallback)",
+      "value": 59
+    },
+    {
+      "name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+      "value": 58
+    },
+    {
+      "name": "Gemini 4 Carbon (Medium)",
+      "value": 58
+    },
+    {
+      "name": "GPT-6 Astra (Max)",
+      "value": 57
+    },
+    {
+      "name": "GPT-6.2 Astra (Medium)",
+      "value": 57
+    },
+    {
+      "name": "GPT-6.2 Sol (Max)",
+      "value": 57
+    }
+  ]
+}

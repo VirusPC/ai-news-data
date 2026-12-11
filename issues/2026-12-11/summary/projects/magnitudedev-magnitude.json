@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/magnitudedev/magnitude",
+  "source": "cleaned/projects/magnitudedev-magnitude.json",
+  "title": "magnitude",
+  "link": "https://github.com/magnitudedev/magnitude",
+  "lede": "Magnitude 是开源本地推理引擎，把模型分摊到 GPU、内存和 SSD 上，让普通 Mac 和 PC 也能跑大模型，本周周榜排在<mark class=\"note-card-hl\">第 2</mark>。",
+  "category": "开源",
+  "company": "magnitudedev",
+  "purpose": "在已有的个人电脑上运行大型开源模型，并一键接入常用编码 Agent。",
+  "change": "本周周榜第二；仓库在 2026-12-10 有新 Release。",
+  "sections": {
+    "解决什么问题": "大型开源模型往往超出个人电脑显存，其他本地引擎多用通用内核，需要手动调参，难以给并发 Agent 提供足够速度。",
+    "如何解决": "项目利用超稀疏 MoE 每个 token 只激活约 5% 专家的特点，把共享层和常用专家放在显存、次常用的放在内存、其余放在 NVMe SSD，并提前预取即将用到的专家；还会针对具体芯片自动编译调优内核，提供弹性 KV 内存和共享前缀缓存，可一键连接 Pi、OpenCode、Hermes、Codex 等。",
+    "效果怎样": "支持 Apple Silicon、NVIDIA、AMD、Intel 和纯 CPU，以 Apache 2.0 开源，数据不离开本机。清洗时核验到 <mark class=\"note-card-hl\">16514</mark> stars，许可证 Apache-2.0；窗口结束日及之前最近的 Release 是 2026-12-10 发布的版本。",
+    "洞察与启发": "分层存放专家并预取，是让稀疏大模型走出数据中心的关键手段，Agent 场景还要额外照顾并发和前缀缓存。",
+    "相关工作": "同周上榜的 Basalt 也是本地推理引擎，但专门针对 NVIDIA Blackwell；MiniMax 开源的 MFlashKV 则在数据中心侧用 SSD 承载 KV Cache。"
+  },
+  "stars": 16514,
+  "license": "Apache-2.0"
+}

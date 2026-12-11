@@ -1,0 +1,10 @@
+{
+  "id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "title": "How much water and electricity does AI use?",
+  "date": "2026-12-09",
+  "source": "raw/articles/feeds.json",
+  "publisher": "OpenAI",
+  "category": "博客",
+  "url": "https://openai.com/news/",
+  "text": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+}

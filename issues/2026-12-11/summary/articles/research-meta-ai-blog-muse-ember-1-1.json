@@ -1,0 +1,16 @@
+{
+  "id": "https://research.meta.ai/blog/muse-ember-1-1",
+  "source": "cleaned/articles/research-meta-ai-blog-muse-ember-1-1.json",
+  "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+  "link": "https://research.meta.ai/blog/muse-ember-1-1",
+  "lede": "Meta 发布效率档模型 Muse Ember 1.1，在智能体、编程和多模态任务上更强，每任务成本约为上一代的<mark class=\"note-card-hl\">一半</mark>。",
+  "category": "模型",
+  "company": "Meta",
+  "sections": {
+    "解决什么问题": "大量 Agent 子任务需要便宜、快速又足够聪明的模型，长上下文的成本溢价让这类调用很难铺开。",
+    "如何解决": "新版本采用更高效的架构，长上下文增加的单 token 成本大幅下降；官方取消长上下文溢价，新输入输出价格下调 30%，缓存读取降价 50%，提供 1M 上下文。",
+    "效果怎样": "Artificial Analysis Intelligence Index 为 40.8（上一代两档为 34.2 和 36.1），Terminal-Bench 4.1-AA 从 41.9 升到 <mark class=\"note-card-hl\">54.0</mark>；发布一周内免费，之后每百万 token 输入 0.07 美元、输出 0.35 美元。",
+    "洞察与启发": "官方建议让 Muse Wonder 这类大模型做规划、Muse Ember 承担大量子任务，小模型的定位越来越像“子代理专用”。",
+    "相关工作": "可通过 Muse Code、Meta Model API 以及 OpenRouter、Vercel 等平台使用；本期 Qwen4-35B-A3B 同样主打小激活参数下的高性价比。"
+  }
+}

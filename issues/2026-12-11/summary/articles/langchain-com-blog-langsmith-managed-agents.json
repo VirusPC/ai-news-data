@@ -1,0 +1,16 @@
+{
+  "id": "https://www.langchain.com/blog/langsmith-managed-agents",
+  "source": "cleaned/articles/langchain-com-blog-langsmith-managed-agents.json",
+  "title": "Introducing LangSmith Managed Agents",
+  "link": "https://www.langchain.com/blog/langsmith-managed-agents",
+  "lede": "LangChain 推出 <mark class=\"note-card-hl\">LangSmith Managed Agents</mark>，让团队不用花几个月搭 Harness 和运行时，就能构建、部署和改进常驻型 Agent。",
+  "category": "产品",
+  "company": "LangChain",
+  "sections": {
+    "解决什么问题": "个人助理式的常驻 Agent 很流行，但企业想为业务搭建时，需要处理后台运行、跨渠道交互、数据驻留、隐私和权限治理等基础设施问题。",
+    "如何解决": "在 LangSmith Studio 用自然语言快速原型，再用 Python 或 TypeScript 扩展；一键接入 Slack、Gmail 等渠道；支持任意模型供应商，对敏感动作施加确定性护栏，可运行在 LangSmith Cloud、BYOC 私有云或自托管环境。",
+    "效果怎样": "官方以内部 GTM Agent、工程 Agent Robin 和 LangSmith Engine 为例说明用法，未给出量化效果；常驻 Agent 被概括为目标导向、<mark class=\"note-card-hl\">始终在线</mark>、自我学习和多人多渠道。",
+    "洞察与启发": "常驻 Agent 的门槛正在从“能不能做”转向“能不能被治理”，平台化托管把这部分做成默认能力。",
+    "相关工作": "与 Anthropic 的 Claude Managed Agents、Qoder Bot 一样，都在把长期在线的 Agent 做成托管产品。"
+  }
+}

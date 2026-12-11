@@ -1,0 +1,10 @@
+{
+  "id": "https://github.com/andrewyng/openworker",
+  "source": "raw/projects/github-trending.json",
+  "publisher": "GitHub",
+  "category": "GitHub Trending",
+  "url": "https://github.com/trending?since=weekly",
+  "released": "2026-11-07",
+  "license": "MIT",
+  "stars": 22921
+}

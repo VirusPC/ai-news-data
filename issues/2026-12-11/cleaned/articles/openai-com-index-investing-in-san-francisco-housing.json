@@ -1,0 +1,10 @@
+{
+  "id": "https://openai.com/index/investing-in-san-francisco-housing",
+  "title": "Investing in San Francisco",
+  "date": "2026-12-10",
+  "source": "raw/articles/feeds.json",
+  "publisher": "OpenAI",
+  "category": "博客",
+  "url": "https://openai.com/news/",
+  "text": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "date": "2026-12-05",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://www.anthropic.com/news",
+  "text": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards."
+}

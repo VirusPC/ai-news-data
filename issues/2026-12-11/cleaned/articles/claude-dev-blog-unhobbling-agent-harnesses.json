@@ -1,0 +1,10 @@
+{
+  "id": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+  "title": "Unhobbling agent harnesses",
+  "date": "2026-12-08",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://claude.com/resources/articles",
+  "text": "Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them."
+}

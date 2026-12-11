@@ -1,0 +1,16 @@
+{
+  "id": "https://x.com/cognition/status/2128964649962156146",
+  "source": "cleaned/articles/x-com-cognition-status-2128964649962156146.json",
+  "title": "Introducing the Security Bot",
+  "link": "https://x.com/cognition/status/2128964649962156146",
+  "lede": "Devin Security 新增 <mark class=\"note-card-hl\">Security Bot</mark>，帮安全团队把堆积的未处理漏洞发现清掉。",
+  "category": "产品",
+  "company": "Cognition",
+  "sections": {
+    "解决什么问题": "安全团队手里的漏洞发现越积越多，修复要找代码负责人、追进度、处理冲突，往往卡在跟进环节。",
+    "如何解决": "Bot 先把相关发现聚类，按严重度和复杂度制定修复计划；在 Slack 里提醒代码负责人并跟进到修复合并；自动解决冲突、关闭重复工作，并记住团队反馈用于以后的 PR。",
+    "效果怎样": "推文介绍了能力，没有给出清理速度或修复率等数字；已在 <mark class=\"note-card-hl\">Devin Security</mark> 上线。",
+    "洞察与启发": "安全修复的难点常在协作而非写代码，让 Agent 负责追人和保持 PR 可合并，正对准这个瓶颈。",
+    "相关工作": "与同周推出的 Devin Red Teaming 一起，构成从发现漏洞到修复落地的闭环。"
+  }
+}

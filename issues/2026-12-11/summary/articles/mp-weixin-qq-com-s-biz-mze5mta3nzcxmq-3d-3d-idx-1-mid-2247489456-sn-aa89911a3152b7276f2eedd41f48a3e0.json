@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489456&idx=1&sn=aa89911a3152b7276f2eedd41f48a3e0",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mze5mta3nzcxmq-3d-3d-idx-1-mid-2247489456-sn-aa89911a3152b7276f2eedd41f48a3e0.json",
+  "title": "MiniMax Code: Token Efficiency is all you need",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489456&idx=1&sn=aa89911a3152b7276f2eedd41f48a3e0",
+  "lede": "MiniMax 把“模型 + Harness”当成一个整体来优化效率，在 230 个综合任务的盲测里拿到第一梯队质量，单任务 Token 比 Claude Code 少 <mark class=\"note-card-hl\">57.1%</mark>。",
+  "category": "产品",
+  "company": "MiniMax",
+  "sections": {
+    "解决什么问题": "底层模型过了能力门槛之后，开发者能不能高频使用一款 Agent，取决于同样的活要花多少 Token、占多少人的注意力、能否复用；多轮执行里固定前缀和不断累积的历史被反复计费，形成“上下文税”。",
+    "如何解决": "MiniMax Code 用 Window Freeze、Compact History、Tool Search 和 Multi-step Programs 减少每轮上下文开销和请求次数，在浏览器与桌面场景用 PTC 和批量执行合并动作；架构上采用 <mark class=\"note-card-hl\">Coordinator + Worker</mark>，只有关键决策才回到人。",
+    "效果怎样": "同一底层模型、统一判分器下对 8 款主流 Harness 盲测，MiniMax Code 得分 57.59%，与最高分 Claude Code 的 58.18% 统计无显著差异，加权成本降低 <mark class=\"note-card-hl\">55.1%</mark>；Browser 和 Computer Use 场景中模型请求从 132 次降到 26 次。",
+    "洞察与启发": "官方把效率拆成省 Token、省注意力、攒复利三层，并要求失败任务也计入成本，这让“省钱”不能靠放弃难题换来。",
+    "相关工作": "技术报告与核心代码已按 MIT 协议开源；同一周 MiniMax 还开源了支撑 M4 推理的 MFlashKV。"
+  }
+}

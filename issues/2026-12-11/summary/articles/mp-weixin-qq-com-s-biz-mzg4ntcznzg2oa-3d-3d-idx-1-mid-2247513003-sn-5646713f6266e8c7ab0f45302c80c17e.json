@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513003&idx=1&sn=5646713f6266e8c7ab0f45302c80c17e",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzg4ntcznzg2oa-3d-3d-idx-1-mid-2247513003-sn-5646713f6266e8c7ab0f45302c80c17e.json",
+  "title": "阿里开源 Qwen4-35B-A3B",
+  "link": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513003&idx=1&sn=5646713f6266e8c7ab0f45302c80c17e",
+  "lede": "阿里开源 Qwen4 系列首款中小尺寸模型 Qwen4-35B-A3B，总参数 350 亿、激活仅 <mark class=\"note-card-hl\">30 亿</mark>，原生多模态并支持百万上下文。",
+  "category": "模型",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "企业和开发者想在本地或私有环境部署能力足够的模型，但大模型的部署成本和显存门槛太高。",
+    "如何解决": "模型基于 Qwen4 新一代架构，采用 MoE，原生支持多模态理解与百万上下文；量化后可在单张显卡上运行，并以 Apache 2.0 协议在魔搭和 Hugging Face 开源。",
+    "效果怎样": "官方称在 12 项核心基准中有 <mark class=\"note-card-hl\">10 项</mark>超过稠密模型 Qwen3.8-27B，在 DeepSWE、NL2Repo 等智能体与专业场景评测中超过千亿参数的 Qwen3.8-Flash。",
+    "洞察与启发": "小激活参数加长上下文，让“单卡本地跑 Agent”从演示变成可选的部署方案。",
+    "相关工作": "已上架千问 AI 平台，可基于平头哥真武芯片提供推理服务；vLLM、SGLang、Ollama 等社区工具首日支持。"
+  }
+}

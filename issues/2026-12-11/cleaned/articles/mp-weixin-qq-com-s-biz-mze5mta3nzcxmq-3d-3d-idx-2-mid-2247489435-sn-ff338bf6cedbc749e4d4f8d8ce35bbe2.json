@@ -1,0 +1,10 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489435&idx=2&sn=ff338bf6cedbc749e4d4f8d8ce35bbe2",
+  "title": "关于 MiniMax M4 模型服务的说明",
+  "date": "2026-12-07",
+  "source": "raw/articles/feeds.json",
+  "publisher": "MiniMax",
+  "category": "博客",
+  "url": "https://www.minimax.io/blog",
+  "text": "原创 MiniMax 2026-12-07 23:11 上海 MiniMax M4 正式上线后，全球已有超 60 家合作伙伴完成接入，覆盖从推理基础设施、云服务、生产力工具到各行各业的应用。我们收到了全球开发者和用户大量的反馈和精彩作品，感谢大家的支持和建议。我们期待与用户一同继续拓宽 M4 在各行各业的生产力边界。 同时，我们注意到部分第三方平台以 “MiniMax M4” 的名义提供服务，但实际调用的模型并非 M4 模型，损害了用户的使用体验。 为获得准确的模型体验和最佳的推理服务，我们建议通过 MiniMax 官方 API 或 MiniMax Code 使用 M4。 API: https://platform.minimax.cn/docs/pricing/overview M Plan: https://www.minimax.cn/m-plan MiniMax Code: https://code.minimax.cn M4 目前仅由以上渠道提供官方服务。我们将逐步开放经 MiniMax 官方质量认证的第三方服务平台。欢迎有意愿的合作伙伴申请，成为官方认证的模型托管服务商，共同为用户提供可靠、稳定的 M4 模型服务。 申请渠道：tokenpartner@minimax.io Intelligence with Everyone. 跳转微信打开"
+}

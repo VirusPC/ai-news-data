@@ -1,0 +1,10 @@
+{
+  "id": "https://zed.dev/blog/gpui-own-repository",
+  "title": "GPUI Has Its Own Repository",
+  "date": "2026-12-09",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Zed",
+  "category": "博客",
+  "url": "https://zed.dev/blog",
+  "text": "GPUI, the Rust UI framework behind Zed and Delta, now lives in its own repository under Apache 2.0, with a new release on crates.io."
+}

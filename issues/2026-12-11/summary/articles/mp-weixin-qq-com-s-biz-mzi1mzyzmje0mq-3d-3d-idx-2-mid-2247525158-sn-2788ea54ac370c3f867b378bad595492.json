@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525158&idx=2&sn=2788ea54ac370c3f867b378bad595492",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzi1mzyzmje0mq-3d-3d-idx-2-mid-2247525158-sn-2788ea54ac370c3f867b378bad595492.json",
+  "title": "任务一多，就得排队等？Agent Plan × CUA，让多件事同时推进",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525158&idx=2&sn=2788ea54ac370c3f867b378bad595492",
+  "lede": "火山方舟 Agent Plan 中的 Computer Use Agent 在云桌面上同时推进多个任务，并把点击、输入等动作<mark class=\"note-card-hl\">成批执行</mark>。",
+  "category": "产品",
+  "company": "字节",
+  "sections": {
+    "解决什么问题": "很多桌面工作互不依赖，却因为共用一台电脑、一套键鼠只能排队完成；让 Agent 逐动作操作界面又会产生大量往返。",
+    "如何解决": "CUA 让多个任务各自推进，前台键鼠保持单一归属，符合条件的界面操作在后台完成；动作编成一批按序执行。可通过 ark-cua skill 或 MCP 接入 Claude Code、Codex 等工具，并能同步本机浏览器登录态到云桌面。",
+    "效果怎样": "演示中记事本打字与资源管理器后台设置两个任务约 86 秒完成、重叠约 66 秒；三路浏览器调研约 <mark class=\"note-card-hl\">2 分 16 秒</mark>完成，依次执行约需 5 分钟。",
+    "洞察与启发": "桌面 Agent 的效率不只看单步准确率，还要看能否像人开多个窗口那样并行、并把重复动作批量化。",
+    "相关工作": "MiniMax Code 本周也用批量执行减少 Computer Use 场景的模型请求次数；EFS Agentic Workspace 则补上云端 Agent 的文件层。"
+  }
+}

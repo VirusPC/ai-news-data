@@ -1,0 +1,16 @@
+{
+  "id": "https://coderabbit.ai/blog/v2-review-harness-usage-based-pricing-model",
+  "source": "cleaned/articles/coderabbit-ai-blog-v2-review-harness-usage-based-pricing-model.json",
+  "title": "Introducing the CodeRabbit v2 review harness and usage-based pricing",
+  "link": "https://coderabbit.ai/blog/v2-review-harness-usage-based-pricing-model",
+  "lede": "CodeRabbit 发布 v2 审查 Harness，审查时边查代码库边验证，跨文件缺陷检出比 v1 多 <mark class=\"note-card-hl\">70%</mark>。",
+  "category": "产品",
+  "company": "CodeRabbit",
+  "sections": {
+    "解决什么问题": "编码 Agent 让 PR 数量激增，只在开头收集上下文的审查容易漏掉只有把多处改动放在一起才显现的问题。",
+    "如何解决": "审查流程从五个阶段扩展到七个：新增 Investigate，审查者遇到疑问时搜索代码库并派研究 Agent 带证据回答；新增 Reconcile，由最终 Agent 把所有发现放回整个 PR 核对。审查分小批并行，发布前还可修订或删除站不住的发现。",
+    "效果怎样": "官方评测中，重大问题召回率相对提升 <mark class=\"note-card-hl\">16%</mark>；新客户改为按用量计费，取消按席位的每小时审查上限，老客户方案不变。",
+    "洞察与启发": "审查 Agent 也在走“边做边查证”的路线，把研究和裁决分给不同角色，比一次性塞满上下文更能抓跨文件问题。",
+    "相关工作": "Anthropic 同周披露内部用 Claude Approvals 分流审查，两者都在回应 Agent 带来的 PR 洪峰。"
+  }
+}

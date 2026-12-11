@@ -1,0 +1,10 @@
+{
+  "id": "https://lovable.dev/blog/redesigned-security-view",
+  "title": "A redesigned Security view for your Lovable projects",
+  "date": "2026-12-08",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Lovable",
+  "category": "博客",
+  "url": "https://lovable.dev/blog",
+  "text": "The Security view has a new design. See what Lovable has checked, start with the critical findings, and test each fix before you publish."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "https://claude.com/resources/articles/workload-authorization-grant",
+  "source": "cleaned/articles/claude-com-resources-articles-workload-authorization-grant.json",
+  "title": "Workload Authorization Grant: an open standard for secure agent access",
+  "link": "https://claude.com/resources/articles/workload-authorization-grant",
+  "lede": "Anthropic 参与起草基于 OAuth 的开放标准 <mark class=\"note-card-hl\">Workload Authorization Grant</mark>，让每个 Agent 用自己的短期凭证访问系统。",
+  "category": "产品",
+  "company": "Anthropic",
+  "sections": {
+    "解决什么问题": "现有授权默认每个请求背后有一个人；Agent 代表团队工作时往往共用 API Key 或服务账号，系统分不清是哪个 Agent 在调用，权限过宽，吊销一个就得换掉所有人的 Key。",
+    "如何解决": "Agent 平台为每个 Agent 签发短期凭证，Agent 向目标系统的授权服务器出示，验证来自可信平台后换取限定范围的访问令牌；身份提供方可以居中，让 MCP 服务器只需信任企业自己的 IdP。",
+    "效果怎样": "Claude Tag 与 Claude Managed Agents 已以 beta 支持；Datadog、PostHog 的 MCP 服务器已接入，Defakto 支持、<mark class=\"note-card-hl\">Okta</mark> 正在开发支持。",
+    "洞察与启发": "Agent 规模化之后，身份和权限要从“借人的账号”变成“每个 Agent 一张证”，可追溯和可吊销才谈得上治理。",
+    "相关工作": "与 Claude Tag 的联邦访问配合使用；LangSmith 等平台本周也在推进托管 Agent 的治理能力。"
+  }
+}

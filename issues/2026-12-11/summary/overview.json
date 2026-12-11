@@ -1,0 +1,143 @@
+{
+  "skill": {
+    "name": "weekly-ai-blogs-digest",
+    "version": "0.0.12"
+  },
+  "themes": [
+    {
+      "kind": "model",
+      "tag": "高效小模型",
+      "text": "本周唯一的新模型卡把重点放在用更小的激活参数换取可部署性。阿里开源的 Qwen4-35B-A3B 采用 MoE 架构，总参数 350 亿、激活 30 亿，原生多模态并支持百万上下文，量化后单卡可跑，官方称在 12 项核心基准中有 10 项超过 Qwen3.8-27B。第三方数字给出的是另一面：它在 Artificial Analysis 智力指数上为 25 分，排第 109，但在 OpenRouter 官方标准档的延迟排到第 5，混合价排第 15，定位是便宜、快、能本地落地，而不是冲榜。",
+      "refs": [
+        {
+          "id": "Qwen4-35B-A3B",
+          "label": "Qwen4-35B-A3B"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "常驻型 Agent",
+      "text": "Agent 正在变成全天在线、主动接活的同事。Claude Duet 取消候补，每天主动发简报；Claude Tag 在 Slack 正式可用，会自行发起事故排查。LangSmith Managed Agents 把运行时和护栏做成托管平台，Qoder Bot 只在需要授权或决策时找人，开源的 openworker 把审批与沙箱做成默认设计。长期在线也需要新的授权方式：Workload Authorization Grant 给每个 Agent 发短期凭证，AgentCore payments 让买家先批准购物车再由 Agent 结账。",
+      "refs": [
+        {
+          "id": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "label": "Claude Duet"
+        },
+        {
+          "id": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+          "label": "Claude Tag"
+        },
+        {
+          "id": "https://www.langchain.com/blog/langsmith-managed-agents",
+          "label": "LangSmith Managed Agents"
+        },
+        {
+          "id": "https://blog.qoder.com/qbot-launch",
+          "label": "Qoder Bot"
+        },
+        {
+          "id": "https://github.com/andrewyng/openworker",
+          "label": "openworker"
+        },
+        {
+          "id": "https://claude.com/resources/articles/workload-authorization-grant",
+          "label": "Workload Authorization Grant"
+        },
+        {
+          "id": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+          "label": "AgentCore payments"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "Harness 减负",
+      "text": "模型变强后，Harness 从加约束转向减负担。MiniMax Code 在与 Claude Code 同档质量下把 Token 减少 57.1%；Anthropic 的 Unhobbling agent harnesses 指出验证仪式和逐步审查只加成本，异步工具则让 Claude 在等测试结果时继续干活。另一种思路是让模型去适应 Harness：Hugging Face 用 LoRA 训练 Harness Adapter，淘宝的 Jev 借业务图把真机操作压到 15 秒，火山方舟的 CUA 让桌面任务并行推进。",
+      "refs": [
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489456&idx=1&sn=aa89911a3152b7276f2eedd41f48a3e0",
+          "label": "MiniMax Code"
+        },
+        {
+          "id": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+          "label": "Unhobbling agent harnesses"
+        },
+        {
+          "id": "https://claude.com/resources/articles/async-tools",
+          "label": "异步工具"
+        },
+        {
+          "id": "https://huggingface.co/blog/harness-adapters-for-all",
+          "label": "Harness Adapter"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547388&idx=1&sn=3b134f7d6142ac397147e8526953ae0a",
+          "label": "Jev"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525158&idx=2&sn=2788ea54ac370c3f867b378bad595492",
+          "label": "CUA"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "审查与验证",
+      "text": "Agent 产出的代码越多，验证就越成为交付的主战场。Anthropic 的 PR 大约每 45 天翻一倍，靠 Claude Approvals 决定哪些改动需要人看；CodeRabbit v2 审查 Harness 新增调查和复核阶段，跨文件缺陷检出多出 70%。Qoder Forge 把验收标准前置，交付时附上验证证据；Devin Red Teaming 先攻击自己的系统，再给出可合并的修复。在内部实践里，阿里把可扩展的 Verifier 当作自我改进的核心，百度的垂搜诊断系统也以自动打分和 A/B 验证驱动经验写回。",
+      "refs": [
+        {
+          "id": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+          "label": "Claude Approvals"
+        },
+        {
+          "id": "https://coderabbit.ai/blog/v2-review-harness-usage-based-pricing-model",
+          "label": "CodeRabbit v2"
+        },
+        {
+          "id": "https://blog.qoder.com/qoder-forge",
+          "label": "Qoder Forge"
+        },
+        {
+          "id": "https://devin.ai/blog/red-teaming",
+          "label": "Devin Red Teaming"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513085&idx=1&sn=acd5d6c73c3f82b7c5191a9ab3b4fe75",
+          "label": "Verifier"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607933&idx=1&sn=4dca1215bc0bc98f6044c27b841f3c3c",
+          "label": "垂搜诊断系统"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "推理降本",
+      "text": "长上下文和大型 MoE 的推理成本，本周从数据中心到个人电脑都有人在拆。MiniMax 开源 MFlashKV，让加速器直接从 SSD 读取 KV 块，官方称成本可降约 99.4%；腾讯混元开源草稿模型 DFly2，复用目标模型的 KV cache，最高提速 4.2 倍。个人硬件一侧，周榜第二的 magnitude 把专家分摊到显存、内存和 SSD 并提前预取，basalt 专门为 NVIDIA Blackwell 优化本地推理。火山引擎的 EFS Agentic Workspace 则从存储侧为海量 Agent 沙箱提供可持久的文件空间。",
+      "refs": [
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489435&idx=1&sn=dd73cab95e7fea6e8cae6d23a27f41aa",
+          "label": "MFlashKV"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810004&idx=1&sn=b35ba02a3ba02c7204c12a483b58e9a8",
+          "label": "DFly2"
+        },
+        {
+          "id": "https://github.com/magnitudedev/magnitude",
+          "label": "magnitude"
+        },
+        {
+          "id": "https://github.com/jesdga95/basalt",
+          "label": "basalt"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525515&idx=3&sn=f3ca0b777459d24155c3a7b58a05e4f6",
+          "label": "EFS Agentic Workspace"
+        }
+      ]
+    }
+  ]
+}

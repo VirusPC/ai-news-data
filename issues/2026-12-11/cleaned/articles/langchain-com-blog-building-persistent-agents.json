@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/building-persistent-agents",
+  "title": "Building Persistent Agents",
+  "date": "2026-12-09",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior."
+}

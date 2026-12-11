@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547388&idx=1&sn=3b134f7d6142ac397147e8526953ae0a",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzaxndewnjk5oq-3d-3d-idx-1-mid-2650547388-sn-3b134f7d6142ac397147e8526953ae0a.json",
+  "title": "基于 Jev 的高性能自动化 Agent Harness：15秒操控真机从桌面进入淘宝直播",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547388&idx=1&sn=3b134f7d6142ac397147e8526953ae0a",
+  "lede": "淘宝直播团队用 Jev 决策模型加 Graph One 业务图搭出手机自动化 Agent，<mark class=\"note-card-hl\">15 秒</mark>就能操控 Android 真机从桌面进入直播间。",
+  "category": "架构",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "传统多模态 LLM Agent 缺少业务知识，完成同样任务要数分钟甚至数十分钟，遇到弹窗容易中断，难以支撑业务场景。",
+    "如何解决": "构建 Android 无障碍树观察与执行通道；Graph One 把页面当节点、可操作元素当边沉淀业务知识；主 Agent 读图规划路径并构造精确 goal，Jev 做低延迟的结构化逐步决策，遇到视觉阻塞时主 Agent 截图接管。",
+    "效果怎样": "评测中 Jev 有图用时 42.6 秒、无图 579.1 秒；旗舰模型有图 112.3 秒、无图 1084.9 秒。Jev 平均单次决策约 0.9 秒，旗舰模型约 <mark class=\"note-card-hl\">13.0 秒</mark>。",
+    "洞察与启发": "把业务知识显式成图、把逐步决策交给不生成文本的小模型，是让移动端 Agent 从“能用”到“够快”的分层思路。",
+    "相关工作": "Jev Ultrafast 是基于 Jev 的开源浏览器 Agent；字节 CUA 本周也在桌面端追求并行与批量执行。"
+  }
+}

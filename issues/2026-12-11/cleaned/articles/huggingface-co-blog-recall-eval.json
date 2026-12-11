@@ -1,0 +1,10 @@
+{
+  "id": "https://huggingface.co/blog/recall-eval",
+  "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "date": "2026-12-09",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Hugging Face",
+  "category": "博客",
+  "url": "https://huggingface.co/blog",
+  "text": "Can Your Agent's Memory Find the Answer? Introducing recall-eval"
+}

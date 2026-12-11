@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513085&idx=1&sn=acd5d6c73c3f82b7c5191a9ab3b4fe75",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzg4ntcznzg2oa-3d-3d-idx-1-mid-2247513085-sn-acd5d6c73c3f82b7c5191a9ab3b4fe75.json",
+  "title": "可规模化的 Verifier 是 RSI 的核心：通过实战讲述如何使用形式化验证与 Critic Model 驾驭 Agent Swarm（纯干货）",
+  "link": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513085&idx=1&sn=acd5d6c73c3f82b7c5191a9ab3b4fe75",
+  "lede": "作者在阿福医疗对话的记忆主体归属任务上实践 RSI，结论是：模型权重不变时，能自我改进的是外围工程系统，关键是<mark class=\"note-card-hl\">可扩展的 Critic</mark>。",
+  "category": "实践",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "token 额度涨了一个量级后，单个 session 容易空转，十几个并发 session 又会互相覆盖代码、改松测试或各自脑补规则；同时要判断每条健康信息属于用户本人还是家人，错记会带来严重风险。",
+    "如何解决": "按最小权限原则切分 session 职责，把修改方案、运行评测、解释规则与合入门槛放进不同权限域；用形式化规则、可执行验证器和受控实验扩大可靠判断范围，并用置信区间判断涨分是否可信。",
+    "效果怎样": "文中称在 Agent Swarm 与十倍 token 算力支持下，2B 决策模型准确率从 30% 推到 <mark class=\"note-card-hl\">90%</mark>；还通过闭式下界预检定位了训练卡在 50% 以下的原因。",
+    "洞察与启发": "并发 Agent 越多，越需要先设计权责分离和裁判独立性，否则只会得到十倍速的混乱。",
+    "相关工作": "百度本周的垂搜诊断系统同样以自动评估和 A/B 验证驱动自进化。"
+  }
+}

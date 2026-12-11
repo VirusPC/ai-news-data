@@ -1,0 +1,16 @@
+{
+  "id": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+  "source": "cleaned/articles/claude-com-resources-articles-claude-tag-generally-available-in-slack.json",
+  "title": "Claude Tag is now generally available in Slack",
+  "link": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+  "lede": "Claude Tag 在 Slack 正式可用，每周已有 <mark class=\"note-card-hl\">20,000</mark> 多个组织在频道里像同事一样 @Claude 交活。",
+  "category": "产品",
+  "company": "Anthropic",
+  "sections": {
+    "解决什么问题": "团队讨论和工作发生在聊天频道里，把上下文搬到另一个工具再交给 AI 成本很高，值班告警和缺陷报告也需要有人第一时间响应。",
+    "如何解决": "Claude 进入频道后理解线程上下文，按近期消息、频道笔记和团队指令决定是否介入；可连接 GitHub 交回草稿 PR、连接 Snowflake 回答数据问题，并监听告警做首轮排查。新增个人连接器、Slack Connect 和 Enterprise 的委派管理与 Claude Tag API。",
+    "效果怎样": "官方称约<mark class=\"note-card-hl\">五分之四</mark>的事故排查在无人 @ 时由 Claude 自行发起，接到告警通常一分钟内回复。",
+    "洞察与启发": "频道笔记让成员可以纠正 Claude 的理解，记忆因此变成团队可维护的共享资产，而不是黑箱。",
+    "相关工作": "与同周发布的 Workload Authorization Grant 配合，管理员可以控制哪些频道能访问哪些系统。"
+  }
+}

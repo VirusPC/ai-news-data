@@ -1,0 +1,16 @@
+{
+  "id": "https://www.warp.dev/blog/introducing-the-open-factory-spec-an-open-specification-for-software-factories",
+  "source": "cleaned/articles/warp-dev-blog-introducing-the-open-factory-spec-an-open-specification-for-software-factories.json",
+  "title": "Introducing the Open Factory Spec: An open specification for software factories",
+  "link": "https://www.warp.dev/blog/introducing-the-open-factory-spec-an-open-specification-for-software-factories",
+  "lede": "Warp 以 MIT 协议发布 <mark class=\"note-card-hl\">Open Factory Spec</mark>，用代码声明式定义“软件工厂”的 Agent、工作流、自动化和治理规则。",
+  "category": "开源",
+  "company": "Warp",
+  "sections": {
+    "解决什么问题": "工程组织从单个编码 Agent 走向由多 Agent、工作流和反馈回路组成的软件工厂，但对工厂该如何构建缺少共同参照，配置也难以版本化和复用。",
+    "如何解决": "规范以 factory.yaml 为入口，配合一组目录文件描述 Agent 的职责、指令、技能和模型配置，工作流如何在 Agent、人和系统之间流转，事件与定时触发，以及权限、执行环境和审批关卡。",
+    "效果怎样": "Warp 称这是 Warp Factories 背后的规范，并同时发布了常见工厂形态的规范；文章没有给出量化效果，重点在于让工厂可以<mark class=\"note-card-hl\">版本化</mark>、复现、扩展和度量改进。",
+    "洞察与启发": "就像基础设施即代码改变了资源管理，把工厂写成代码后，才能用 PR 评审、回滚和实验来改进生产软件的系统本身。",
+    "相关工作": "Warp 同周还发表了如何让软件工厂自我改进、用 LLM 评分衡量工厂的文章。"
+  }
+}

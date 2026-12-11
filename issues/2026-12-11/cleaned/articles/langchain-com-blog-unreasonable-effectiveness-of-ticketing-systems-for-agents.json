@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+  "title": "The unreasonable effectiveness of ticketing systems for agents",
+  "date": "2026-12-07",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them."
+}

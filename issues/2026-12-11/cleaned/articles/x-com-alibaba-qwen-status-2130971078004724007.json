@@ -1,0 +1,10 @@
+{
+  "id": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+  "title": "📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in ...",
+  "date": "2026-12-10",
+  "source": "raw/articles/feeds.json",
+  "publisher": "千问",
+  "category": "博客",
+  "url": "https://qwen.ai/research",
+  "text": "📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code. Multimodal alignment is hard: pixels and waveforms stay implicit and hard to read. So Qwen-SVG writes them as code — shapes as <path>, text as <text>, motion as transform. And yes, audio too. Sound becomes <cosine> coefficients, decoded right in the browser. That's the new part: images, video, and voice now share one representation. Readable, editable, executable. From \"perceptual realism\" to \"semantic unity\", from black-box sampling to controllable creation. Qwen-SVG is just a starting point. 🙌 Explore the technical details: - Homepage:qwen.ai/blog?id=qwen-s…3s - Paper:github.com/QwenLM/Qwen-SV…p7 - Github:github.com/QwenLM/Qwen-SVGgI - Blog:qwen.ai/blog?id=qwen-s…Jl 💬313🔄839❤️8084👀441058📊2048 ⚡ Powered by xgo.ing"
+}

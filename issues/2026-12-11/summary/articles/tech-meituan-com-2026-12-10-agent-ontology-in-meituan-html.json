@@ -1,0 +1,16 @@
+{
+  "id": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+  "source": "cleaned/articles/tech-meituan-com-2026-12-10-agent-ontology-in-meituan-html.json",
+  "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
+  "link": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+  "lede": "美团在搜索运营 Agent 中引入<mark class=\"note-card-hl\">本体</mark>建模，让 Agent 自主完成取数、异动诊断和归因分析，单次分析从周级压缩到分钟级。",
+  "category": "实践",
+  "company": "美团",
+  "sections": {
+    "解决什么问题": "服务零售搜索数据分散在多个数据域，同一指标口径不一，归因依赖个人经验；Agent 会误选字段、凭猜测跨表 JOIN，查询失败后仍可能输出看似完整的结论。",
+    "如何解决": "把实体、关系和指标口径结构化成 Agent 可读的知识资产，Agent 按摘要速查、意图匹配、按需加载三级查找，每次只加载 1 到 2 个文件；输出侧用确定性校验和独立复核治理幻觉，并搭建面向长程任务的分层评测。",
+    "效果怎样": "有语义层的任务完成率从 31.7% 提升到 85%，幻觉率从 38.3% 降到 <mark class=\"note-card-hl\">8.3%</mark>，覆盖 90% 以上的高频问题。",
+    "洞察与启发": "Agent 不会取数与新人不会取数是同一个问题，缺的是领域知识；知识供给和结果校验要分开解决。",
+    "相关工作": "上一期阿里讨论语义层重做数据研发接口，本期美团给出了本体在运营分析中的量化效果。"
+  }
+}

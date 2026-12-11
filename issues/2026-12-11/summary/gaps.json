@@ -1,0 +1,20 @@
+{
+  "gaps": [
+    {
+      "path": "summary/articles/langchain-com-blog-langsmith-tool-gateway.json",
+      "reason": "LangChain 订阅源把 LangSmith Tool Gateway 标为 2026-12-09，但官方页面正文写发布于 2026-11-19，日期冲突时以原文为准，落在窗口 2026-12-04 至 2026-12-10 之外，本期不出卡片。"
+    },
+    {
+      "path": "summary/models/Muse-Ember-1.1.json",
+      "reason": "Muse Ember 1.1 在清洗阶段因 stamp_publishers.py 对不上发布方而没有模型条目，本期不出模型卡，只以 Meta 文章卡片呈现其价格与 Artificial Analysis 成绩。"
+    },
+    {
+      "path": "summary/models/Qwen4-35B-A3B.json#price",
+      "reason": "阿里官方原文未写 API 单价，价格行采用清洗结果中的 OpenRouter 官方提供商 Alibaba 端点单价（0.06/0.36 USD 每百万 token），不是官方发布价。"
+    },
+    {
+      "path": "summary/articles",
+      "reason": "Meta AI、千问 AI 平台、DeepSeek Harness、CodeBuddy、DataCamp 等来源本期订阅源停更或列表页无法读取（见 raw/gaps.json），这些来源在窗口内若有文章本期未能覆盖。"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/langsmith-managed-agents",
+  "title": "Build persistent agents with LangSmith Managed Agents",
+  "date": "2026-12-09",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted."
+}
