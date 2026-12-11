@@ -1,0 +1,48 @@
+{
+  "gaps": [
+    {
+      "path": "projects/releases.json",
+      "reason": "没有单独的仓库发布记录来源，不编空发布列表。"
+    },
+    {
+      "path": "articles/feeds.json#qwen-ai-platform",
+      "reason": "主源 wechat2rss 已 stopped（最新条目 2026-07-20），meta 没有 listUrls，无法走列表页退路。与上两期 2026-11-27、2026-12-04 连续主源失败，建议换源。"
+    },
+    {
+      "path": "articles/feeds.json#meta-ai",
+      "reason": "主源 feed_meta_ai.xml 与备源 meta-ai-rsshub 均 stopped（最新分别 2026-07-27、2026-07-26）。列表页 https://ai.meta.com/blog/ 返回 HTTP 400，无法核对本窗口是否有新文。与上两期连续主源和备源都失败，建议换源。（Meta 研究博客 meta-ai-research 列表页可用，本窗口收录 1 篇。）"
+    },
+    {
+      "path": "articles/feeds.json#deepseek-harness",
+      "reason": "主源已 stopped（最新条目 2026-11-08），meta 没有 listUrls，无法走列表页退路，无法核对窗口 2026-12-04 至 2026-12-10内是否有新文。"
+    },
+    {
+      "path": "articles/feeds.json#codebuddy",
+      "reason": "无原生 feed。列表页 https://www.codebuddy.ai/blog 本次连接失败（curl 无响应），无法核对窗口 2026-12-04 至 2026-12-10内是否有新文。与上两期连续列表页失败，建议换源。"
+    },
+    {
+      "path": "articles/feeds.json#datacamp",
+      "reason": "无原生 feed。列表页 https://www.datacamp.com/blog/category/ai 本次返回 HTTP 403，本次运行没有浏览器可用，无法核对窗口 2026-12-04 至 2026-12-10内是否有新文。"
+    },
+    {
+      "path": "articles/feeds.json#roocode",
+      "reason": "无原生 feed。列表页 https://roocode.com/blog 跳转到产品首页 https://roomote.dev/，看不到博客文章入口，无法核对本窗口是否有新文。与上两期连续列表页失败，建议换源。"
+    },
+    {
+      "path": "articles/feeds.json#jxnl",
+      "reason": "主源 feed_rss_created.xml 已 stopped（最新 2026-07-05）。列表页 https://jxnl.co/writing/ 已打开，窗口 2026-12-04 至 2026-12-10内无新文（页面最新日期 2026-07-05）。与上两期连续主源失败，建议换源。"
+    },
+    {
+      "path": "articles/feeds.json#baoyu",
+      "reason": "主源 baoyu.io/feed.xml 已 stopped（最新 2026-10-20）。列表页 https://baoyu.io/ 已打开，窗口 2026-12-04 至 2026-12-10内无新文（页面最新日期 2026-10-20）。与上一期连续主源失败，建议换源。"
+    },
+    {
+      "path": "articles/feeds.json#sankalp",
+      "reason": "主源 sankalp.bearblog.dev/feed/ 已 stopped（最新 2026-10-20）。打开 https://sankalp.bearblog.dev/blog/ ，窗口 2026-12-04 至 2026-12-10内无新文（页面最新日期 2026-10-20）。与上一期连续主源失败，建议换源。"
+    },
+    {
+      "path": "articles/feeds.json#goose",
+      "reason": "主源 goose-docs.ai/blog/rss.xml 已 stopped（最新 2026-10-28）。列表页 https://goose-docs.ai/blog/ 已打开，窗口 2026-12-04 至 2026-12-10内无新文（页面最新日期 2026-10-28）。与上一期连续主源失败，建议换源。"
+    }
+  ]
+}
