@@ -1,0 +1,16 @@
+{
+  "id": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+  "source": "cleaned/articles/aws-amazon-com-blogs-machine-learning-agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay.json",
+  "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+  "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+  "lede": "Amazon Bedrock AgentCore payments 扩展到智能体电商，购物 Agent 可以在对话内完成结账，首批支持 Stripe、PayPal 和 <mark class=\"note-card-hl\">Amazon Pay</mark>。",
+  "category": "产品",
+  "company": "AWS",
+  "sections": {
+    "解决什么问题": "多数购物 Agent 推荐完商品后要把买家送到单独的支付页面，结账正是流失最多的环节；让 Agent 收款又涉及买家是否真正同意、凭证安全和超额消费等难题。",
+    "如何解决": "买家审阅并批准确切的购物车，在支付方自己的安全表单里付款，卡信息不经过 Agent 和商家系统；商家可选择即时扣款、发货时扣款或在预批准额度内稍后扣款，平台保证总额不超过买家批准的金额；还可用 AgentCore policy 对工具调用加规则。",
+    "效果怎样": "文章引用 Baymard Institute 数据称约 <mark class=\"note-card-hl\">70%</mark> 的在线购物车在购买前被放弃；没有给出该功能上线后的转化数据。",
+    "洞察与启发": "Agent 能否真正“办成事”，越来越取决于支付、身份这类基础设施能否把人的授权和 Agent 的执行分开。",
+    "相关工作": "与 Anthropic 的 Workload Authorization Grant 一样，都在为 Agent 设计可控、可追溯的授权机制。"
+  }
+}

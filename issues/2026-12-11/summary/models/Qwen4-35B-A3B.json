@@ -1,0 +1,37 @@
+{
+  "id": "Qwen4-35B-A3B",
+  "source": "cleaned/models/Qwen4-35B-A3B.json",
+  "title": "阿里开源 Qwen4-35B-A3B",
+  "link": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513003&idx=1&sn=5646713f6266e8c7ab0f45302c80c17e",
+  "lede": "阿里开源 Qwen4 系列首款中小尺寸模型 <mark class=\"note-card-hl\">Qwen4-35B-A3B</mark>，MoE 架构总参数 350 亿、激活 30 亿，量化后单卡可跑。",
+  "price": {
+    "text": "输入 <mark class=\"note-card-hl\">0.06</mark> 美元、输出 0.36 美元每百万 token（OpenRouter 官方提供商 Alibaba 端点）。",
+    "rank": 15
+  },
+  "speed": {
+    "text": "OpenRouter 官方标准档延迟 <mark class=\"note-card-hl\">0.735 秒</mark>，吞吐 96 token/s。",
+    "rank": 5
+  },
+  "effect": {
+    "text": "25",
+    "rank": 109
+  },
+  "points": [
+    {
+      "label": "上线",
+      "text": "2026-12-04，阿里技术公众号宣布开源，已在魔搭与 Hugging Face 上架，协议 Apache 2.0。"
+    },
+    {
+      "label": "定位",
+      "text": "Qwen4 系列首款中小尺寸开源模型，原生多模态理解与<mark class=\"note-card-hl\">百万</mark>上下文，面向长文档分析、企业知识库、私有化与端侧部署。"
+    },
+    {
+      "label": "成绩",
+      "text": "官方称在 12 项核心基准中有 10 项超过 Qwen3.8-27B；本期 Artificial Analysis 免费接口中智力指数为 <mark class=\"note-card-hl\">25</mark>，在 176 个有分数的模型中排第 109。"
+    },
+    {
+      "label": "可用",
+      "text": "官方原文未写 API 单价；按 Artificial Analysis 混合价排第 15（共 160），OpenRouter 官方标准档延迟排第 <mark class=\"note-card-hl\">5</mark>（共 46）。"
+    }
+  ]
+}

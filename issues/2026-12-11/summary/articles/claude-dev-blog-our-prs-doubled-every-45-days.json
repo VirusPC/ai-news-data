@@ -1,0 +1,16 @@
+{
+  "id": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+  "source": "cleaned/articles/claude-dev-blog-our-prs-doubled-every-45-days.json",
+  "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+  "link": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+  "lede": "Claude Code 与 Claude 应用的 PR 大约每 45 天翻一倍，Anthropic 用 <mark class=\"note-card-hl\">Claude Approvals</mark> 决定哪些改动需要人看、哪些可以自动放行。",
+  "category": "实践",
+  "company": "Anthropic",
+  "sections": {
+    "解决什么问题": "提交 PR 的速度远超人工审查能力：有的团队互相盖章放行，有的团队积压数周；只加 AI 审查但仍要求人批准每个改动，人还是瓶颈。",
+    "如何解决": "Claude Approvals 是确定性的策略系统，对每个改动跑一组检查并决定由谁批准；用分类器识别具体改动类型，再叠加细粒度策略，并能判断 PR 意图是否变化到需要重新批准，各团队可自写策略。",
+    "效果怎样": "到 9 月底，Code Review 能在内部评测中抓到近 80% 的真实事故；到 11 月初，网页、桌面、移动和 CLI 仓库中 <mark class=\"note-card-hl\">96%</mark> 的改动最多只需一人审，约三分之一在策略允许时无人审查合入。",
+    "洞察与启发": "审查策略本身也要按结果调参，把“哪些改动必须有人看”变成可度量、可演进的工程问题。",
+    "相关工作": "CodeRabbit 同周发布 v2 审查 Harness，两者分别从审查质量和审批分流两端应对 Agent 带来的 PR 洪峰。"
+  }
+}

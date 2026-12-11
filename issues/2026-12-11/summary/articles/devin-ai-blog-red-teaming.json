@@ -1,0 +1,16 @@
+{
+  "id": "https://devin.ai/blog/red-teaming",
+  "source": "cleaned/articles/devin-ai-blog-red-teaming.json",
+  "title": "Introducing Devin Red Teaming: Attack Yourself First",
+  "link": "https://devin.ai/blog/red-teaming",
+  "lede": "Cognition 推出 Devin Red Teaming，用一组 Agent 像攻击者一样测试线上系统，并把漏洞关联回代码库、直接产出<mark class=\"note-card-hl\">可合并的修复</mark>。",
+  "category": "产品",
+  "company": "Cognition",
+  "sections": {
+    "解决什么问题": "监管机构警告攻击者正用 Agent 框架更快地执行老手法，几分钟内就能从发现走到利用，防守方需要同样的速度。",
+    "如何解决": "红队由 Claude Mythos、SWE-2.1 Cyber 等前沿安全模型驱动，覆盖整个攻击面；给 Devin 一个内网立足点，例如 IoT 设备或新员工笔记本，它也能从内部测试网络边界。",
+    "效果怎样": "官方称构建过程中向漏洞赏金和披露计划提交了数百个高危漏洞；早期客户称看到的发现全部有效、<mark class=\"note-card-hl\">没有误报</mark>。",
+    "洞察与启发": "把攻击测试和修复放在同一个编码 Agent 平台里，安全发现不再停留在报告，而能直接进入修复流程。",
+    "相关工作": "同期 Devin Security 还推出 Security Bot 帮团队清理历史漏洞积压；到 2027 年 1 月每个组织可获一次免费全面测试。"
+  }
+}

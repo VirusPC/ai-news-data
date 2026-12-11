@@ -1,0 +1,16 @@
+{
+  "id": "https://blog.qoder.com/qbot-launch",
+  "source": "cleaned/articles/blog-qoder-com-qbot-launch.json",
+  "title": "Introducing Qoder Bot: An AI Team That Keeps Your Next Task Moving",
+  "link": "https://blog.qoder.com/qbot-launch",
+  "lede": "Qoder Bot 是一支全天在线的云端 AI 团队，接下目标后自行拆分工作，只在需要授权或决策时<mark class=\"note-card-hl\">找人确认</mark>。",
+  "category": "产品",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "编码 Agent 让单个任务更快，但工程师同时推进五六个任务时，注意力被授权请求、上下文重建和结果传递拉扯，人的注意力成了新瓶颈。",
+    "如何解决": "用户像对同事一样说明目标和要求，Qoder Bot 在云端持续工作，按需分工，把结果带回来审阅；也可以设定要关注什么、多久检查一次、何时通知，到点主动开始工作并汇总变化。",
+    "效果怎样": "官方用对比表说明主动型 Agent 由 Agent 自己发起、<mark class=\"note-card-hl\">全天候</mark>运行，人负责设定方向；文章没有给出量化数据。",
+    "洞察与启发": "从“人发指令”到“Agent 自己跟进”，产品形态的变化本质上是在为人的注意力做调度。",
+    "相关工作": "与 Claude Duet、LangSmith Managed Agents 一样，属于本周集中出现的常驻型 Agent。"
+  }
+}

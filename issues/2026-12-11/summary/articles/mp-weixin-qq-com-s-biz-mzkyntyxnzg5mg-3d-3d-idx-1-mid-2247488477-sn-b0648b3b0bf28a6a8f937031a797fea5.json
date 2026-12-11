@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488477&idx=1&sn=b0648b3b0bf28a6a8f937031a797fea5",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzkyntyxnzg5mg-3d-3d-idx-1-mid-2247488477-sn-b0648b3b0bf28a6a8f937031a797fea5.json",
+  "title": "今天起，让 Step 5 帮你搞定金融投研",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488477&idx=1&sn=b0648b3b0bf28a6a8f937031a797fea5",
+  "lede": "阶跃把旗舰模型 Step 5 专项调向金融投研，从多源检索、交叉核验到生成网站、PDF、PPT 等交付物，强调每个结论<mark class=\"note-card-hl\">有据可查</mark>。",
+  "category": "产品",
+  "company": "StepFun",
+  "sections": {
+    "解决什么问题": "金融研究链条长、专业性强，研究员大量时间花在找全、读透、核准信息上，数据口径不一致和出处不清会直接影响结论可靠性。",
+    "如何解决": "模型围绕研究需求自主搜集公告、研报和行业数据，交叉验证关键数字并追溯出处，区分事实、市场预期和推演；再把分析直接组织成 HTML 网站、PDF 报告、汇报 PPT 或 Excel。",
+    "效果怎样": "官方案例里，模型阅读近 3500 页资料做出可逐页溯源的宠物市场研究网站；在讯兔科技 IRAB 投研评测中，Step 5（MAX）综合得分 <mark class=\"note-card-hl\">0.674</mark>，研究覆盖度 0.924 位列全球第一。",
+    "洞察与启发": "垂直场景的竞争点从“会不会答”转向“结论能否复核”，引用到页面级的溯源是让专业用户放心的关键设计。",
+    "相关工作": "上一期 Step 5 正式发布；目前可在阶跃开放平台以及 Qoder、TRAE、OpenCode 等平台使用。"
+  }
+}

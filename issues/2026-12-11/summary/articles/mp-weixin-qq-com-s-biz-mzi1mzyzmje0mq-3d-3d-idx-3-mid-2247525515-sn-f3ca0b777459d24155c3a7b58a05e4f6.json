@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525515&idx=3&sn=f3ca0b777459d24155c3a7b58a05e4f6",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzi1mzyzmje0mq-3d-3d-idx-3-mid-2247525515-sn-f3ca0b777459d24155c3a7b58a05e4f6.json",
+  "title": "EFS Agentic Workspace，面向 AI Agent 的高性能文件工作区",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525515&idx=3&sn=f3ca0b777459d24155c3a7b58a05e4f6",
+  "lede": "火山引擎弹性文件存储推出面向 Agent 的 <mark class=\"note-card-hl\">Agentic Workspace</mark>，把存储供给单位从文件系统上移到可批量复制的目录空间。",
+  "category": "架构",
+  "company": "字节",
+  "sections": {
+    "解决什么问题": "Agent 从回答问题走向交付任务后，需要换沙箱、跨会话时保留中间结果，多 Agent 共享文件，还要随用户规模按需供给；传统文件存储要逐实例配置网络、权限和配额，运维负担很重。",
+    "如何解决": "Workspace 按模板自动交付海量 Filespace 目录空间，维护预热池并与沙箱亲和调度；沙箱走 FSX 客户端挂载，用户和上下游系统走 S3 API；提供完整 POSIX 语义、文件锁、目录级配额与 QoS、双重鉴权和加密。",
+    "效果怎样": "官方称单个 Filespace 最高支持 100 PiB 容量、万亿文件数，可被<mark class=\"note-card-hl\">万级沙箱</mark>并发挂载，挂载毫秒级；豆包工作已在生产中为每位用户提供专属 Filespace。",
+    "洞察与启发": "Agent 的“工作现场”需要独立于计算的生命周期，存储层要按 Agent 的运行方式重新设计，而不是让业务自己拼装。",
+    "相关工作": "同一周火山方舟的 Agent Plan × CUA 也在云桌面上并行推进任务，二者分别补上 Agent 的文件和桌面环境。"
+  }
+}

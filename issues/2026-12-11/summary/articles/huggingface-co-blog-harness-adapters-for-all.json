@@ -1,0 +1,16 @@
+{
+  "id": "https://huggingface.co/blog/harness-adapters-for-all",
+  "source": "cleaned/articles/huggingface-co-blog-harness-adapters-for-all.json",
+  "title": "Harness Adapters for All, Now!",
+  "link": "https://huggingface.co/blog/harness-adapters-for-all",
+  "lede": "Hugging Face 分享为开源模型训练 <mark class=\"note-card-hl\">Harness Adapter</mark> 的配方：给模型加一小组 LoRA 权重，让它更会用某个特定 Harness。",
+  "category": "开源",
+  "company": "Hugging Face",
+  "sections": {
+    "解决什么问题": "同一个开源模型在 Pi 和 Codex CLI 里表现可能差很多，模型对陌生 Harness 的工具不熟，会花大量步骤试错。",
+    "如何解决": "保持 Harness 循环不变、冻结基座权重，只训练 LoRA；训练时 Harness 在沙箱里跑任务，代理记录模型生成的 token，验证器检查结果，再用 TRL 的异步 GRPO 学习多次尝试。推理时可挂载适配器，也可合并权重部署。",
+    "效果怎样": "在 Terminal-Bench 2.1 上，Inkling 2 Mini 的 Pi 适配器在三次尝试内解决了 89 个任务中的 70.8%，基座模型为 <mark class=\"note-card-hl\">56.2%</mark>；Hub 上已有约 200 个公开训练记录。",
+    "洞察与启发": "模型与 Harness 的适配可以像微调领域知识一样单独训练，开源模型因此不必等厂商为每个工具专门优化。",
+    "相关工作": "与 Anthropic 本周反思 Harness 反模式相对照：一边减掉多余结构，一边让模型学会特定结构。"
+  }
+}

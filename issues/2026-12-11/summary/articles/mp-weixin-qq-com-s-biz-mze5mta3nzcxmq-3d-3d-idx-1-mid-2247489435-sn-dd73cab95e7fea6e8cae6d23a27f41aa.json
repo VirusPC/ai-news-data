@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489435&idx=1&sn=dd73cab95e7fea6e8cae6d23a27f41aa",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mze5mta3nzcxmq-3d-3d-idx-1-mid-2247489435-sn-dd73cab95e7fea6e8cae6d23a27f41aa.json",
+  "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489435&idx=1&sn=dd73cab95e7fea6e8cae6d23a27f41aa",
+  "lede": "MiniMax 开源 M4 依赖的加速组件 <mark class=\"note-card-hl\">MFlashKV</mark>，让加速器直接从远端 NVMe SSD 异步读写 KV 块，把长上下文推理对 HBM 的依赖降下来。",
+  "category": "开源",
+  "company": "MiniMax",
+  "sections": {
+    "解决什么问题": "稀疏注意力让 KV Cache 有了冷热之分，但全显存方案容量有限，高并发 Agentic 对话场景里每个请求占用的 HBM 限制了 Decoding 节点的吞吐上限。",
+    "如何解决": "在 PD 分离架构上，MFlashKV 在 Decoding 侧基于 SSD 动态加载 KV：利用 MSA2 <mark class=\"note-card-hl\">提前两层</mark>选出的 KV 块，在模型继续计算的同时由加速器从 SSD 池批量取回数据。",
+    "效果怎样": "官方称在 MiniMax M4 实验中 SSD 方案和全显存方案的每输出 token 耗时已一致，全国产 SSD 方案可降低约 <mark class=\"note-card-hl\">99.4%</mark> 的成本（按 2026 年 11 月均价计算）。",
+    "洞察与启发": "更高的智能不一定要靠更多昂贵硬件，模型架构与存储基础设施协同设计仍有很大空间。",
+    "相关工作": "已适配华为昇腾 950DT，开源实现支持昇腾 AIV 通过 UDMA 直接发起 NVMe SSD 批量读写；论文与代码在 GitHub 公开。"
+  }
+}

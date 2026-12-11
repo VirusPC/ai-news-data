@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607933&idx=1&sn=4dca1215bc0bc98f6044c27b841f3c3c",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzg5mju0nti5oq-3d-3d-idx-1-mid-2247607933-sn-4dca1215bc0bc98f6044c27b841f3c3c.json",
+  "title": "基于多智能体 RSI 自进化的百度垂类搜索智能诊断系统实践",
+  "link": "https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607933&idx=1&sn=4dca1215bc0bc98f6044c27b841f3c3c",
+  "lede": "百度用一个主控 Agent 调度 10+ 个专家 Agent 排查垂搜问题，上线后月均诊断 500+ 次，分发准确率 <mark class=\"note-card-hl\">98%</mark>。",
+  "category": "实践",
+  "company": "百度",
+  "sections": {
+    "解决什么问题": "垂搜是高扇出微服务系统，每天上百次代码变更、上千次配置变更；一张资源卡不展现，值班同学要在多个系统间取证，排查按天计，三成以上是重复问题。",
+    "如何解决": "架构从规则系统、单 Agent、Host-Handoff 演进到 Supervisor 调度专家 Agent 分头取证；模型何时停、出错怎么办由确定性 Harness 保证；每次诊断自动打分，提炼出的经验经 A/B 验证后写回系统。",
+    "效果怎样": "问题解决率 <mark class=\"note-card-hl\">80%</mark> 以上，民生、影视等垂类专家接近 100%；知识问答走 LLM Wiki 调 3 次工具即可给出包含 SLA 的完整答案。",
+    "洞察与启发": "模型主导推理之后，Harness 的作用反而更突出：用确定性机制约束行为，诊断才可收敛、可验证。",
+    "相关工作": "与阿里本周关于可扩展 Verifier 的长文思路一致，都把评估闭环当作自进化的前提。"
+  }
+}

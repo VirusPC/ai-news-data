@@ -1,0 +1,16 @@
+{
+  "id": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+  "source": "cleaned/articles/claude-com-resources-articles-claude-duet-waitlist-lifted.json",
+  "title": "Work has a new rhythm with Claude Duet",
+  "link": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+  "lede": "Claude Duet 结束研究预览、取消候补，面向 150 多个国家的 Pro、Max、Ultra 和 Team 用户开放，定位是会<mark class=\"note-card-hl\">主动接活</mark>的工作 Agent。",
+  "category": "产品",
+  "company": "Anthropic",
+  "sections": {
+    "解决什么问题": "日常工作大量时间花在跟进进展、更新文档和跨应用沟通上，高管有助理分担，多数人只能自己处理。",
+    "如何解决": "Duet 是独立应用，在云端有自己的电脑和浏览器，白天查看已连接的邮件、日历等工具，主动起草、做幻灯片或按会议纪要做原型，每天早上发简报；默认运行在 Claude Opus 5.5 上，发出内容仍由用户把关。",
+    "效果怎样": "官方总结研究预览后的四点改进：做完更多工作、<mark class=\"note-card-hl\">更少打扰</mark>、与其他 Claude 产品集成更深、展示更多过程；文中只有客户评价，没有量化指标。",
+    "洞察与启发": "主动型 Agent 的难点不在执行，而在判断何时请示、何时算完成，这需要真实用户长期打磨“分寸感”。",
+    "相关工作": "同一周 Claude Tag 在 Slack 正式可用，两者都把 Claude 放进日常协作入口。"
+  }
+}

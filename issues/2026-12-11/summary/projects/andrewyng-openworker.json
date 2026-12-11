@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/andrewyng/openworker",
+  "source": "cleaned/projects/andrewyng-openworker.json",
+  "title": "openworker",
+  "link": "https://github.com/andrewyng/openworker",
+  "lede": "andrewyng 名下的 OpenWorker 提供日常工作的桌面 Agent 应用和一套 <mark class=\"note-card-hl\">harness SDK</mark>，本周周榜排在第 4。",
+  "category": "开源",
+  "company": "andrewyng",
+  "purpose": "一个在本机运行的 AI 同事应用，以及帮助开发者构建自己 Agent 应用的 Harness SDK。",
+  "change": "本周周榜第四；窗口内没有新 Release，最近一次在 2026-11-07。",
+  "sections": {
+    "解决什么问题": "想让 AI 在日常工具里完成调研、写作、代码审查等任务，又希望控制它能访问什么、哪些动作需要人批准；开发者自己搭 Agent 循环、工具调用和审批流程也很费事。",
+    "如何解决": "桌面应用可接入云端模型密钥或通过 Ollama 本地运行，用户选择允许访问的集成，命令可在 NVIDIA OpenShell 沙箱中执行；SDK 提供 TypeScript 包和可嵌入的 Rust 引擎，负责 Agent 循环、工具调用、审批、流式输出和持久会话。",
+    "效果怎样": "桌面应用处于公开测试阶段。清洗时核验到 <mark class=\"note-card-hl\">22921</mark> stars，许可证 MIT；窗口结束日及之前最近的 Release 是 2026-11-07 发布的版本。",
+    "洞察与启发": "把“审批与安全”作为默认设计，而不是事后补丁，是桌面 Agent 能进入真实工作的前提。",
+    "相关工作": "与 Claude Duet、Qoder Bot 等本周的常驻型工作 Agent 方向相近，但 OpenWorker 运行在本机并开源。"
+  },
+  "stars": 22921,
+  "license": "MIT"
+}

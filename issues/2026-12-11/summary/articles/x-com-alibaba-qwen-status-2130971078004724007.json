@@ -1,0 +1,16 @@
+{
+  "id": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+  "source": "cleaned/articles/x-com-alibaba-qwen-status-2130971078004724007.json",
+  "title": "Introducing Qwen-SVG",
+  "link": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+  "lede": "千问发布 <mark class=\"note-card-hl\">Qwen-SVG</mark>，尝试把视觉、语言和音频生成统一写成纯代码：图形是路径，文字是文本，运动是变换，声音是余弦系数。",
+  "category": "模型",
+  "company": "千问",
+  "sections": {
+    "解决什么问题": "多模态对齐难，像素和波形是隐式表示，不好读也不好改，生成过程像黑箱采样。",
+    "如何解决": "模型把图像、视频和语音都输出为可读、可编辑、可执行的 SVG 代码，音频也编码成系数并在浏览器里解码播放，三类模态共用一种表示。",
+    "效果怎样": "官方称这是从“感知真实”走向“语义统一”、从黑箱采样走向可控创作的<mark class=\"note-card-hl\">起点</mark>；推文未给出评测数字，论文和代码已在 GitHub 公开。",
+    "洞察与启发": "把生成结果变成代码，意味着 Agent 可以像改程序一样逐处修改多媒体产物，而不必整张重画。",
+    "相关工作": "同一周千问还开源了 Qwen4-35B-A3B，本期模型卡单列。"
+  }
+}

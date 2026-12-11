@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/VoltAgent/awesome-design-md",
+  "source": "cleaned/projects/voltagent-awesome-design-md.json",
+  "title": "awesome-design-md",
+  "link": "https://github.com/VoltAgent/awesome-design-md",
+  "lede": "awesome-design-md 收集从知名网站提炼的 <mark class=\"note-card-hl\">DESIGN.md</mark> 设计规范文件，放进项目就能让编码 Agent 生成风格一致的界面，本周周榜排在第 5。",
+  "category": "开源",
+  "company": "VoltAgent",
+  "purpose": "为 AI 编码 Agent 和 Google Stitch 提供可直接使用的纯文本设计系统文档。",
+  "change": "本周周榜第五；仓库没有发布 Release。",
+  "sections": {
+    "解决什么问题": "让 Agent 照着某种风格做界面时，只给截图或一句描述，生成结果往往停留在表面相似，难以保持一致的设计语言。",
+    "如何解决": "每个 DESIGN.md 从真实网站中提炼配色、排版、组件等模式、token 和规则，用 Markdown 写成；AGENTS.md 告诉编码 Agent 如何构建项目，DESIGN.md 则告诉设计 Agent 项目该长什么样。",
+    "效果怎样": "仓库按 AI 平台等类别收录 Anthropic、Claude、DeepSeek、Hugging Face 等品牌的设计规范。清洗时核验到 <mark class=\"note-card-hl\">138711</mark> stars，许可证 MIT；仓库没有发布 Release。",
+    "洞察与启发": "用纯文本记录设计规范，让设计知识也能像代码规范一样被 Agent 读取和复用。",
+    "相关工作": "同周上榜的 figma/mcp-server-guide 走的是从 Figma 读取设计的路线；OpenUI 则约束运行时的界面输出。"
+  },
+  "stars": 138711,
+  "license": "MIT"
+}

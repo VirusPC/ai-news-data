@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810004&idx=1&sn=b35ba02a3ba02c7204c12a483b58e9a8",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mjm5odywmji2ma-3d-3d-idx-1-mid-2649810004-sn-b35ba02a3ba02c7204c12a483b58e9a8.json",
+  "title": "最高提速4.2倍！腾讯混元开源新一代草稿模型DFly2",
+  "link": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810004&idx=1&sn=b35ba02a3ba02c7204c12a483b58e9a8",
+  "lede": "腾讯混元开源草稿模型 DFly2，挂在 Hy4 flash 旁做投机采样，在不改权重、不改输出的前提下最高提速 <mark class=\"note-card-hl\">4.2</mark> 倍。",
+  "category": "开源",
+  "company": "腾讯",
+  "sections": {
+    "解决什么问题": "百万上下文让长文档、代码库和多轮 Agent 轨迹能一次读入，但自回归生成越长越慢；现有草稿模型在全局视野和计算、显存开销之间只能取舍。",
+    "如何解决": "DFly2 直接复用目标模型稀疏注意力层的 KV cache 和 indexer 选出的至多 2048 个位置，再注入末层隐状态修正预测；训练上提出免 rollout 的在线蒸馏 DFly-OPD，并在 AngelSpec 上完成。",
+    "效果怎样": "19 个公开评测集上整体优于 DFlash 与 DSpark，平均加速比较 DSpark 在长文和 Agentic 上分别高约 12% 与 30%；Agentic 接收长度最高提升 <mark class=\"note-card-hl\">68.5%</mark>。",
+    "洞察与启发": "草稿模型尽量复用目标模型已经算好的东西，长上下文推理的加速才能做到算存双省、对部署无侵入。",
+    "相关工作": "与 MiniMax 本周开源的 MFlashKV 一样，都在为稀疏注意力长上下文推理降成本。"
+  }
+}

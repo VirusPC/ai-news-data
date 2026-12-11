@@ -1,0 +1,16 @@
+{
+  "id": "https://antigravity.google/blog/nano-banana-3",
+  "source": "cleaned/articles/antigravity-google-blog-nano-banana-3.json",
+  "title": "Nano Banana 3 in Google Antigravity",
+  "link": "https://antigravity.google/blog/nano-banana-3",
+  "lede": "Google 把最新图像模型 Nano Banana 3 接入 Antigravity，Agent 在写代码时通过内置的<mark class=\"note-card-hl\">图像生成子代理</mark>直接产出素材。",
+  "category": "产品",
+  "company": "Google",
+  "sections": {
+    "解决什么问题": "开发应用时需要的图标、插画、徽章等素材往往要另开工具制作、手动抠图，再导入项目，打断开发流程。",
+    "如何解决": "Antigravity 的 Agent 在构建过程中调用 Nano Banana 3，可生成透明背景的图标和精灵图，也能从已有图片中抠出主体；用户可以传入截图、品牌素材、十六进制色值和字体名，让生成结果符合设计系统，产物直接写入项目目录。",
+    "效果怎样": "官方称画质更丰富、生成更快、文字渲染更清晰、多轮修改时主体<mark class=\"note-card-hl\">一致性</mark>更强；文中没有量化数据。",
+    "洞察与启发": "图像模型以子代理形式嵌进编码 Agent，说明多模态能力正在变成开发工作流里的一个工具调用。",
+    "相关工作": "同日 Google 也把 Nano Banana 3 用到搜索里的图片创建与编辑；面向个人 Google 账号用户推送。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "https://blog.qoder.com/qoder-forge",
+  "source": "cleaned/articles/blog-qoder-com-qoder-forge.json",
+  "title": "Qoder Forge: From Requirements to a Deliverable You Can Verify",
+  "link": "https://blog.qoder.com/qoder-forge",
+  "lede": "Qoder 推出 Forge 模式，把开发目标拆成子任务，从需求、实现到测试修复一路推进，交付时附上<mark class=\"note-card-hl\">验证证据</mark>。",
+  "category": "产品",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "AI 写代码越来越快，但需求是否理解对、改动是否符合架构、关键流程是否还正常，这些问题并不会因为写得快而自动解决；人仍要一步步提示和串联。",
+    "如何解决": "Forge 先根据目标和项目上下文澄清需求和验收标准，过大的需求建议拆成迭代；再拆分任务、协调执行，代码写完后继续验证和修复，最后把结果和证据一起交给人验收。",
+    "效果怎样": "官方把这称为从 agentic coding 走向 <mark class=\"note-card-hl\">agentic delivery</mark>；文章没有给出量化效果。",
+    "洞察与启发": "实现时间缩短后，瓶颈移到前端的需求澄清和后端的验证，Agent 的价值在于把这两端也接起来。",
+    "相关工作": "同日 Qoder 还发布了全天候云端运行的 Qoder Bot，以及合并编码与通用模式的 0.6.1 版本。"
+  }
+}

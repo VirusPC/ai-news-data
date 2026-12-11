@@ -1,0 +1,16 @@
+{
+  "id": "https://claude.com/resources/articles/async-tools",
+  "source": "cleaned/articles/claude-com-resources-articles-async-tools.json",
+  "title": "Keep agents working while they wait for tools",
+  "link": "https://claude.com/resources/articles/async-tools",
+  "lede": "Messages API 正式支持<mark class=\"note-card-hl\">异步工具</mark>，Claude 可以在等测试或构建结果时先去做别的事。",
+  "category": "产品",
+  "company": "Anthropic",
+  "sections": {
+    "解决什么问题": "以前 Claude 必须等每个工具调用返回才能继续，一个 20 分钟的测试套件就会把整个任务卡住。",
+    "如何解决": "应用可以告诉 Claude 某个结果稍后返回，Claude 转去处理其他工作；结果到达后再继续分析失败。已有工具定义无需改动，可逐次调用决定哪些结果延后；在 Claude Managed Agents 里创建会话时开启即可，子代理也能并行工作。",
+    "效果怎样": "适用于跑测试、分析大数据集、跨文档检索等场景；支持 <mark class=\"note-card-hl\">Claude Opus 4.8</mark> 及更新模型，官方未给出时延收益数字。",
+    "洞察与启发": "长任务 Agent 的瓶颈常常在等待而不是推理，把“等”从协议层拆出来，比在提示词里要求并行更可靠。",
+    "相关工作": "同周 Anthropic 发布的 Unhobbling agent harnesses 也在讨论如何减少 Harness 对模型的束缚。"
+  }
+}
