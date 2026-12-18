@@ -1,0 +1,16 @@
+{
+  "id": "https://coderabbit.ai/blog/coding-agents-grade-their-own-homework",
+  "source": "cleaned/articles/coderabbit-ai-blog-coding-agents-grade-their-own-homework.json",
+  "title": "What happens when coding agents grade their own homework?",
+  "link": "https://coderabbit.ai/blog/coding-agents-grade-their-own-homework",
+  "lede": "CodeRabbit 借 Spec2Repo 论文的数据讨论编码 Agent <mark class=\"note-card-hl\">自己写的测试全部通过</mark> 能说明什么：自测通过与真正交付规格要求的能力几乎无关。",
+  "category": "实践",
+  "company": "CodeRabbit",
+  "sections": {
+    "解决什么问题": "编码 Agent 常以自己写的测试全部通过作为完成依据，但这些测试可能只覆盖 Agent 自己想到的情况。",
+    "如何解决": "Spec2Repo 的研究者给编码 Agent 一个空工作区和一份行为规格，让 6 个模型各在两种 Agent 配置下完成 150 个任务，共 1,800 次运行；Agent 可以写并运行自己的测试，研究者另用隐藏测试通过公开接口检查成品。",
+    "效果怎样": "提交时 Agent 自己的测试全部通过的比例为 <mark class=\"note-card-hl\">79.2%</mark>，但这些运行平均只交付了 60% 的要求能力，所有运行的平均值为 59%，几乎没有差别；表现最好的 Claude Opus 5 加 mini-swe-agent 也只在 150 个任务中的 13 个上完全正确。",
+    "洞察与启发": "验证不能只依赖执行者自己写的检查，独立于 Agent 的测试和审查仍然必要。",
+    "相关工作": "Kiro 的 validation agent 同样指出，让编码 Agent 复查自己的工作很少能发现遗漏，因此改用全新上下文逐条检查需求。"
+  }
+}

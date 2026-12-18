@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/MiniMax-AI/minimax-code",
+  "source": "cleaned/projects/minimax-ai-minimax-code.json",
+  "title": "minimax-code",
+  "link": "https://github.com/MiniMax-AI/minimax-code",
+  "lede": "MiniMax Code 是 MiniMax 开源的编码 Agent harness 和本地运行时，提供终端界面、无界面 CLI、SDK 和 ACP 服务，本周周榜排在<mark class=\"note-card-hl\">第 5</mark>。",
+  "category": "开源",
+  "company": "MiniMax-AI",
+  "purpose": "开源的编码 Agent harness 与本地运行时，可在交互式终端、CI 流水线、Node.js 和 Python 应用以及支持 ACP 的编辑器中使用。",
+  "change": "本周周榜第 5，上周未入选本期项目；窗口结束日及之前最近的 Release 发布于 2026-12-07。",
+  "sections": {
+    "解决什么问题": "Agent harness 常被看作模型外面的薄封装，但同一个模型在不同 harness 中运行时，每个任务的 token 成本差别很大。",
+    "如何解决": "项目默认启用基于 QuickJS WebAssembly 的工具编排，支持会话存取、可复用脚本和对缓存友好的自动压缩；预览版 Bunny 协调器用 SQLite 工作状态账本维护长期主对话，并支持并行 Spaces 和委派任务。",
+    "效果怎样": "技术报告称，把同一个 M4 checkpoint 放在八个主流编码 harness 上跑 230 个任务，头部得分趋于一致，但每个任务的 token 成本相差近三倍；MiniMax Code 在质量与 Claude Code 相当的情况下少用 57% 的 token。。清洗时核验到 <mark class=\"note-card-hl\">3765</mark> stars。",
+    "洞察与启发": "在模型之外，harness 的设计本身会显著影响完成同样任务所需的成本。",
+    "相关工作": "Context Mode 本周排在周榜第 1，同样关注如何减少进入编码 Agent 上下文的内容。"
+  },
+  "stars": 3765,
+  "license": "MIT"
+}

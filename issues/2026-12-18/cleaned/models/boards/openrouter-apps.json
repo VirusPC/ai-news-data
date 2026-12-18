@@ -1,0 +1,70 @@
+{
+  "id": "OpenRouter 应用用量",
+  "source": "raw/models/openrouter-app-rankings.json",
+  "publisher": "OpenRouter",
+  "category": "模型榜单",
+  "url": "https://openrouter.ai/rankings",
+  "publish_date": null,
+  "items": [
+    {
+      "name": "Claude Code",
+      "value": 18.91
+    },
+    {
+      "name": "Hermes Agent",
+      "value": 13.75
+    },
+    {
+      "name": "pi",
+      "value": 11.56
+    },
+    {
+      "name": "Kilo Code",
+      "value": 7.32
+    },
+    {
+      "name": "Codex",
+      "value": 5.08
+    },
+    {
+      "name": "Strix",
+      "value": 4.74
+    },
+    {
+      "name": "DeepSeek Harness",
+      "value": 3.3
+    },
+    {
+      "name": "omp",
+      "value": 3.06
+    },
+    {
+      "name": "Portkey AI",
+      "value": 2.02
+    },
+    {
+      "name": "OpenClaw",
+      "value": 1.82
+    },
+    {
+      "name": "OpenHands",
+      "value": 1.27
+    },
+    {
+      "name": "ISEKAI ZERO",
+      "value": 0.98
+    },
+    {
+      "name": "goose",
+      "value": 0.9
+    },
+    {
+      "name": "HighLevel",
+      "value": 0.88
+    },
+    {
+      "name": "Toloka MLHub Reasoning Test",
+      "value": 0.67
+    }
+  ]
+}

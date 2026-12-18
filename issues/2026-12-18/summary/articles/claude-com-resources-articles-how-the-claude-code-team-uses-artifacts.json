@@ -1,0 +1,16 @@
+{
+  "id": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+  "source": "cleaned/articles/claude-com-resources-articles-how-the-claude-code-team-uses-artifacts.json",
+  "title": "How the Claude Code team uses Artifacts",
+  "link": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+  "lede": "Claude Code 团队分享如何区分短期使用的临时 artifact 和团队长期依赖的<mark class=\"note-card-hl\">常驻 artifact</mark>，以及怎样让后者保持更新。",
+  "category": "实践",
+  "company": "Anthropic",
+  "sections": {
+    "解决什么问题": "Claude 生成的文档、看板、原型等 artifact 越来越多，有的用过即弃，有的成为团队反复查看的工具，两者需要不同的维护方式。",
+    "如何解决": "团队在生成前先问这个 artifact 会保持多久的价值。常驻 artifact 需要负责人，并通过定时运行的 routine 或实时数据保持更新；临时 artifact 在丢弃前保存提示词或布局以便复用。",
+    "效果怎样": "文中以 10 月创建的项目跟踪 artifact 为例：同一天生成的会议简报此后再未打开，而项目跟踪表一直在更新，成为团队的事实来源。没有给出量化数据。",
+    "洞察与启发": "Agent 生成的中间产物也需要生命周期管理，区分一次性输出和需要维护的资产。",
+    "相关工作": "与本期关于长时间运行 Agent 的实践文章一样，关注点从生成内容转向维护和协作。"
+  }
+}

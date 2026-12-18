@@ -1,0 +1,10 @@
+{
+  "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "date": "2026-12-17",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Hugging Face",
+  "category": "博客",
+  "url": "https://huggingface.co/blog",
+  "text": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+}

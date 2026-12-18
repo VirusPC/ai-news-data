@@ -1,0 +1,104 @@
+{
+  "skill": {
+    "name": "weekly-ai-blogs-digest",
+    "version": "0.0.12"
+  },
+  "themes": [
+    {
+      "kind": "model",
+      "tag": "长时间自主执行",
+      "text": "本周的模型更新把重点放在让模型更久、更独立地完成工作。GPT-6.3 Astra 首次能直接感知声音和视频中的动作，并推出 persistent mode，可以在单个请求上连续工作数小时乃至一天以上；它在 Artificial Analysis 智力指数上为 64 分，排第 2。DeepSeek V4.1 Flash 1214 着重强化自主使用电脑执行长程复杂任务的 CUA 能力，并借助并行工具调用缩短端到端耗时，权重已经开源。两者都在把更多执行环节交给模型。",
+      "refs": [
+        {
+          "id": "GPT-6.3 Astra",
+          "label": "GPT-6.3 Astra"
+        },
+        {
+          "id": "DeepSeek V4.1 Flash 1214",
+          "label": "DeepSeek V4.1 Flash 1214"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "验证与信任",
+      "text": "Agent 写得越多，确认它是否做完、做对就越成为焦点。Kiro 的 validation agent 用全新上下文把请求拆成主张逐条检查；CodeRabbit 借 Spec2Repo 的数据指出，Agent 自己的测试全部通过时，平均也只交付了 60% 的要求能力。Engineering for Autonomous Shipping 认为能给 Agent 多少自主权取决于系统验证其工作的能力。评估也更便宜：raven-1 专门评估 Agent 轨迹，成本低到可以检查每一次运行；Kiro memory evals 把离线基准和真实会话指标串成证据链。",
+      "refs": [
+        {
+          "id": "https://kiro.dev/blog/validation-agent",
+          "label": "validation agent"
+        },
+        {
+          "id": "https://coderabbit.ai/blog/coding-agents-grade-their-own-homework",
+          "label": "Spec2Repo"
+        },
+        {
+          "id": "https://coderabbit.ai/blog/engineering-for-autonomous-shipping",
+          "label": "Engineering for Autonomous Shipping"
+        },
+        {
+          "id": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+          "label": "raven-1"
+        },
+        {
+          "id": "https://kiro.dev/blog/memory-evals",
+          "label": "Kiro memory evals"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "常驻 Agent 工程",
+      "text": "让 Agent 在用户离开后继续工作，需要运行时、状态和审批上的工程设计。Qoder Bot 的工程文章介绍了三层架构、持久检查点、上下文预算和分级审批；LangChain 把 LangSmith Chat 改造成围绕目标持续工作的常驻 Agent。Devin Bots 的 Outcomes and Budgets 把任务单位从工单换成带指标和预算的长期目标。运行环境也在按需伸缩：Qoder 的 Serverless Sandbox 空闲时暂停，计算成本约为常驻容器的 1%；阿里用 CRIU 保存模型初始化后的运行状态，加快零副本状态下的响应。",
+      "refs": [
+        {
+          "id": "https://blog.qoder.com/qoder-bot-engineering",
+          "label": "Qoder Bot"
+        },
+        {
+          "id": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+          "label": "LangSmith Chat"
+        },
+        {
+          "id": "https://devin.ai/blog/outcomes-and-budgets",
+          "label": "Outcomes and Budgets"
+        },
+        {
+          "id": "https://blog.qoder.com/qoder-cloud-agents-serverless-sandbox",
+          "label": "Serverless Sandbox"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513122&idx=1&sn=f01df2579975e6d8e7222a7e8df93758",
+          "label": "CRIU"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "上下文与配置治理",
+      "text": "上下文和配置正在成为 Agent 效果的主要调节对象。周榜第一的 context-mode 在工具结果进入上下文之前拦截大块输出；周榜第五的 minimax-code 的技术报告称，同一个模型放在八个编码 harness 中，每个任务的 token 成本相差近三倍。Rethinking Claude Code best practices 指出，最佳实践已从提示词转向长时间运行会话的配置。团队层面，OpenViking 让每个成员的 Agent 共享同一份上下文，腾讯分析了业务口径缺失如何让 Agent 答错数。",
+      "refs": [
+        {
+          "id": "https://github.com/mksglu/context-mode",
+          "label": "context-mode"
+        },
+        {
+          "id": "https://github.com/MiniMax-AI/minimax-code",
+          "label": "minimax-code"
+        },
+        {
+          "id": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+          "label": "Rethinking Claude Code best practices"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525800&idx=2&sn=536c0ddc6d3a9daad2b15b60016f00f4",
+          "label": "OpenViking"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812203&idx=1&sn=2fbb49798d509f56c8b169787ce5d02d",
+          "label": "答错数"
+        }
+      ]
+    }
+  ]
+}

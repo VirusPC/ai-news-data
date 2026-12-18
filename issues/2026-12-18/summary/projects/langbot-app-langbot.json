@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/langbot-app/LangBot",
+  "source": "cleaned/projects/langbot-app-langbot.json",
+  "title": "LangBot",
+  "link": "https://github.com/langbot-app/LangBot",
+  "lede": "LangBot 让 AI Agent 在 Slack、Discord、Telegram、微信、QQ、飞书等<mark class=\"note-card-hl\">聊天应用</mark>里工作，可以自行托管，也可以在线使用，本周周榜排在第 4。",
+  "category": "开源",
+  "company": "langbot-app",
+  "purpose": "开源的聊天机器人与 Agent 平台，把 AI 助手接入多种聊天应用，用于社区管理、团队协作、例行任务和客服问答。",
+  "change": "本周周榜第 4，上周未入选本期项目；窗口结束日及之前最近的 Release 发布于 2026-12-15。",
+  "sections": {
+    "解决什么问题": "团队和社区的沟通分散在多个聊天应用中，要让 AI 助手在这些渠道里回答问题、处理例行工作，需要分别对接各个平台。",
+    "如何解决": "LangBot 连接多种聊天平台，可以引用社区文档回答新成员的问题，接入 Slack、飞书、钉钉或企业微信供团队检索内部文档，也可以用定时或平台事件触发的工作流处理提醒和报名，并把产品资料放进知识库回答客服问题。",
+    "效果怎样": "上手分为三步：选择聊天应用、选择 AI、发送测试消息；云端版本的免费档包含 LangBot Models，不需要自备 API key。。清洗时核验到 <mark class=\"note-card-hl\">25593</mark> stars。",
+    "洞察与启发": "聊天应用仍是 Agent 触达用户的重要入口，统一接入多个平台可以减少重复开发。",
+    "相关工作": "LangChain 本期介绍了把 LangSmith Engine 带进 Slack 的做法，团队协作 Agent 正在进入聊天工具。"
+  },
+  "stars": 25593,
+  "license": "Apache-2.0"
+}

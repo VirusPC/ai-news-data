@@ -1,0 +1,16 @@
+{
+  "id": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+  "source": "cleaned/articles/aws-amazon-com-blogs-machine-learning-harness-engineering-in-practice-moving-deep-insight-from-development-to-production.json",
+  "title": "Harness engineering in practice: moving Deep Insight from development to production",
+  "link": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+  "lede": "AWS 以数据分析 Agent 系统 Deep Insight 为例，介绍把 Agent 从本地开发搬到生产时在并发、状态和访问控制上的<mark class=\"note-card-hl\">harness</mark>设计取舍。",
+  "category": "架构",
+  "company": "AWS",
+  "sections": {
+    "解决什么问题": "Agent 从本地开发进入生产后，需要处理并发请求、跨步骤保留中间结果和分层的访问控制；早期自托管版本在并发请求下，Agent 推理和代码执行争抢同一运行环境的资源，只有一个请求成功。",
+    "如何解决": "Deep Insight 把 Agent 编排和代码生成留在 AgentCore runtime，把生成的分析代码放到 AWS Fargate 执行，并用应用负载均衡器的粘性会话让文件和已加载的数据在多次执行间保留；笔记和中间产物存放在 Amazon S3，安全上使用私有子网、VPC endpoint、安全组和 IAM 角色。",
+    "效果怎样": "文章说明 Fargate 可以按分析需要长时间运行任务，并通过 Dockerfile 固定字体、语言包和依赖，让每个任务以相同环境启动。没有给出量化效果数据。",
+    "洞察与启发": "Agent 的推理和它生成的代码执行在资源和隔离要求上不同，生产化时把两者分开可以各自扩展和保护。",
+    "相关工作": "Qoder Cloud Agents 的 Serverless Sandbox 文章也围绕 Agent 执行环境的隔离和成本展开。"
+  }
+}

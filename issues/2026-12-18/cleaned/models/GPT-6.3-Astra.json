@@ -1,0 +1,71 @@
+{
+  "id": "GPT-6.3 Astra",
+  "name": "GPT-6.3 Astra",
+  "release_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "openrouter_slug": "openai/gpt-6.3-astra",
+  "released": "2026-12-11",
+  "price": {
+    "input": 8,
+    "output": 40,
+    "unit": "USD per million tokens",
+    "source": "release_article",
+    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source_quote": "In the API, prices per million tokens are unchanged from GPT-6.2 Astra ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens).",
+    "rank": 147,
+    "rank_of": 172,
+    "rank_metric": "blended_input_plus_3_output_over_4",
+    "rank_source": "artificial_analysis",
+    "rank_value": 32,
+    "rank_variant": "GPT-6.3 Astra (Max)"
+  },
+  "speed": {
+    "latency_s": 2.655,
+    "throughput_tps": 38,
+    "source": "openrouter_official_standard",
+    "note": "速度取自本期 OpenRouter 官方标准档端点 openai/gpt-6.3-astra。",
+    "rank": 37,
+    "rank_of": 48,
+    "rank_metric": "latency_p50_s",
+    "rank_source": "openrouter_official_standard"
+  },
+  "aa": {
+    "intelligence_index": 64,
+    "rank": 2,
+    "rank_of": 191,
+    "variant": "GPT-6.3 Astra (Max)",
+    "aa_slug": "gpt-6-3-astra",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 804,
+    "scored_models": 191,
+    "intelligence_index_version": 5,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-18T09:25:47+08:00",
+    "coding_index": null
+  },
+  "best_for": {
+    "text": "OpenAI 新一代旗舰模型，面向最难的工作，在编程、视觉设计与专业工作上推进前沿；首次能直接感知声音与视频中的动作，并在 Codex 与 Responses API 推出 persistent mode，可连续工作数小时乃至一天以上。",
+    "source": "release_article",
+    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source_quote": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
+  "source": "raw/articles/feeds.json",
+  "publisher": "OpenAI",
+  "category": "博客",
+  "url": "https://openai.com/news/",
+  "intelligence": {
+    "intelligence_index": 64,
+    "rank": 2,
+    "rank_of": 191,
+    "variant": "GPT-6.3 Astra (Max)",
+    "aa_slug": "gpt-6-3-astra",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 804,
+    "scored_models": 191,
+    "intelligence_index_version": 5,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-18T09:25:47+08:00",
+    "coding_index": null
+  }
+}

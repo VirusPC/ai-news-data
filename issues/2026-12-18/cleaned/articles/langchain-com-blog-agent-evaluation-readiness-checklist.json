@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
+  "title": "Agent Evaluation Readiness Checklist",
+  "date": "2026-12-14",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "A practical checklist for agent evaluation: error analysis, dataset construction, grader design, offline & online evals, and production readiness."
+}

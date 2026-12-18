@@ -1,0 +1,16 @@
+{
+  "id": "https://www.warp.dev/blog/package-management-for-factory-components",
+  "source": "cleaned/articles/warp-dev-blog-package-management-for-factory-components.json",
+  "title": "Package management for factory components",
+  "link": "https://www.warp.dev/blog/package-management-for-factory-components",
+  "lede": "Warp 为 Open Factory Spec 增加 <mark class=\"note-card-hl\">Factory Components</mark>，让软件工厂像管理软件依赖一样引用可复用、带版本的蓝图和 worker。",
+  "category": "开源",
+  "company": "Warp",
+  "sections": {
+    "解决什么问题": "过去创建工厂时得到的是默认配置的独立副本，之后默认蓝图和 worker 的改进无法被已有工厂继承；如果每个工厂各自保存一份配置，每次改进都会变成一次迁移。",
+    "如何解决": "工厂可以引用共享的、带版本的定义，并选择跟随最新版本、跟随某个主版本或固定到特定版本；团队也可以覆盖模型选择和部分 worker 提示词等字段，同时继续继承更新，或断开连接自行维护。",
+    "效果怎样": "文章称 Warp 中新建的工厂会基于持续维护的组件，这些组件包含 Warp 在模型选择、提示词和工作流架构上的最新经验。没有给出量化数据。",
+    "洞察与启发": "构建软件的系统本身也需要依赖管理和版本控制，才能把工程实践的改进分发到各个团队。",
+    "相关工作": "上一期 Warp 发布了 Open Factory Spec，本期在此基础上加入组件化能力。"
+  }
+}

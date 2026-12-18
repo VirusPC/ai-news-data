@@ -1,0 +1,16 @@
+{
+  "id": "https://kiro.dev/blog/balancing-safety-autonomy",
+  "source": "cleaned/articles/kiro-dev-blog-balancing-safety-autonomy.json",
+  "title": "Approve for me: balancing safety and autonomy",
+  "link": "https://kiro.dev/blog/balancing-safety-autonomy",
+  "lede": "Kiro 的 <mark class=\"note-card-hl\">approve for me</mark> 权限策略在原有规则之后加入安全分类器，由 LLM 判断每个动作是放行、拦截还是交回用户决定。",
+  "category": "架构",
+  "company": "Kiro",
+  "sections": {
+    "解决什么问题": "权限提示拖慢了用户：允许列表之外的每条命令和文件写入都会停下等待点击，多次之后许多用户要么习惯性点同意，要么直接信任所有工具，一次性去掉了全部保护。",
+    "如何解决": "每个动作先经过 Kiro 的权限规则，规则可以拒绝、询问或允许；新增的 evaluate 效果把动作交给分类器。分类器分两阶段判断：第一阶段只给一个词的结论，判定安全就执行；不安全或无法判断时进入第二阶段，先给理由再给结论，无法判断、超时或出错时询问用户。",
+    "效果怎样": "分类器看到的内容中，最多 40% 来自用户消息，40% 来自 Agent 之前的工具调用，20% 留给当前动作，当前动作本身不会被截断。文章没有给出误判率数据。",
+    "洞察与启发": "在安全和自主之间，与其让用户在每次确认和完全放开之间二选一，不如让模型承担大部分判断，把拿不准的少数情况交回给人。",
+    "相关工作": "Anthropic 的 Claude Code 最佳实践一文也建议让 auto mode 审批命令，并对不可撤销的操作设置 deny 规则。"
+  }
+}

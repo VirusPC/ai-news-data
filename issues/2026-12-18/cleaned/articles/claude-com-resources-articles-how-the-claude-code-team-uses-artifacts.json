@@ -1,0 +1,10 @@
+{
+  "id": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+  "title": "How the Claude Code team uses Artifacts",
+  "date": "2026-12-16",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://claude.com/resources/articles",
+  "text": "Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date."
+}

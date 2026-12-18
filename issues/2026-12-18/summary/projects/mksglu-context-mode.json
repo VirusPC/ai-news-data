@@ -1,0 +1,19 @@
+{
+  "id": "https://github.com/mksglu/context-mode",
+  "source": "cleaned/projects/mksglu-context-mode.json",
+  "title": "context-mode",
+  "link": "https://github.com/mksglu/context-mode",
+  "lede": "Context Mode 是一个免费、本地运行的编码 Agent 插件，把工具输出挡在 Agent 的上下文窗口之外，并把使用数据留在本机，本周周榜排在<mark class=\"note-card-hl\">第 1</mark>.",
+  "category": "开源",
+  "company": "mksglu",
+  "purpose": "为 11 种编码 Agent 提供本地插件，在本地沙箱中执行工具调用，把完整输出存进本机 SQLite 索引，只把 Agent 需要的部分交给它。",
+  "change": "本周周榜第 1，上周未入选本期项目；窗口结束日及之前最近的 Release 发布于 2026-12-16。",
+  "sections": {
+    "解决什么问题": "编码 Agent 读文件、运行命令和抓取网页时，每个结果都会进入上下文窗口，大量原始输出会迅速占满上下文。",
+    "如何解决": "插件通过 hook 在工具运行前检查调用，匹配时拦截并提示改用对应的 ctx 工具；工具在本地沙箱中运行，完整输出保存在 ~/.context-mode 下每个项目一个的数据库里。Code Mode 让 Agent 写一段短脚本处理数据，只有脚本打印的内容进入上下文。",
+    "效果怎样": "官方称在 36 条原始输出不少于 10 KB 的基准记录上，插件回复的中位数比原始输出小 99.4%，插件不收集遥测。。清洗时核验到 <mark class=\"note-card-hl\">42142</mark> stars。",
+    "洞察与启发": "上下文管理可以从压缩历史，前移到在工具结果进入上下文之前就加以控制。",
+    "相关工作": "MiniMax Code 同样把减少上下文重复读取作为 token 效率的一部分，本周排在周榜第 5。"
+  },
+  "stars": 42142
+}

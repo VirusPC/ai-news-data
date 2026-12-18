@@ -1,0 +1,10 @@
+{
+  "id": "https://openai.com/index/dynamic-weird-machine-programming",
+  "title": "Dynamic Weird Machine Programming",
+  "date": "2026-12-15",
+  "source": "raw/articles/feeds.json",
+  "publisher": "OpenAI",
+  "category": "博客",
+  "url": "https://openai.com/news/",
+  "text": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+  "title": "Don't let infrastructure slow down your agent build",
+  "date": "2026-12-14",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://claude.com/resources/articles",
+  "text": "Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure."
+}

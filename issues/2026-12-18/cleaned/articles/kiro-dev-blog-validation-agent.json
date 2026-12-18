@@ -1,0 +1,10 @@
+{
+  "id": "https://kiro.dev/blog/validation-agent",
+  "title": "Introducing the validation agent in Kiro",
+  "date": "2026-12-17",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Kiro",
+  "category": "博客",
+  "url": "https://kiro.dev/blog/",
+  "text": "Kiro now includes a validation agent that checks the coding agent’s work against everything you asked for. Coding agents are good at writing code that runs, but the harder part is making sure the agent properly captures all aspects of your request. When a request has several parts, coding agents often get most of them right but might drop or half-finish the rest."
+}

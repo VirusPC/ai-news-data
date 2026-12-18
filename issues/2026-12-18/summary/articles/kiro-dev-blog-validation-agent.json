@@ -1,0 +1,16 @@
+{
+  "id": "https://kiro.dev/blog/validation-agent",
+  "source": "cleaned/articles/kiro-dev-blog-validation-agent.json",
+  "title": "Introducing the validation agent in Kiro",
+  "link": "https://kiro.dev/blog/validation-agent",
+  "lede": "Kiro 新增 <mark class=\"note-card-hl\">validation agent</mark>，在编码 Agent 完成改动后，用全新的上下文把用户请求拆成若干条主张，逐条检查是否都已完成。",
+  "category": "产品",
+  "company": "Kiro",
+  "sections": {
+    "解决什么问题": "编码 Agent 擅长写出能运行的代码，但请求包含多个部分时，常常完成大部分却漏掉或只做了一半其余部分；让它复查自己的工作很少能发现这些缺口，因为它沿用了导致遗漏的同样假设。",
+    "如何解决": "验证 Agent 采用 Functional Task Alignment 方法，拿到原始请求、编码 Agent 对改动的简短说明和已运行的测试列表，把说明当作提示并自己打开改动的文件；每条主张都需要各自的证据，未通过的主张会在结果交给用户前获得一轮修复。",
+    "效果怎样": "文章说明验证 Agent 重点检查最可能失败的主张，没有给出量化效果数据。",
+    "洞察与启发": "完成的标准应该是满足请求中的每一项要求，而不只是能构建并通过测试。",
+    "相关工作": "CodeRabbit 关于 Agent 自己批改作业的文章也指出，执行者自己的测试全部通过，并不能说明规格中的能力都已交付。"
+  }
+}

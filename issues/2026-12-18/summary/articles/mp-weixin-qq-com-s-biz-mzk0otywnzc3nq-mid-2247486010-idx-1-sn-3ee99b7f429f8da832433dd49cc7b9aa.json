@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&mid=2247486010&idx=1&sn=3ee99b7f429f8da832433dd49cc7b9aa",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzk0otywnzc3nq-mid-2247486010-idx-1-sn-3ee99b7f429f8da832433dd49cc7b9aa.json",
+  "title": "DeepSeek V4.1 Flash 进阶更新：自主执行，一步到位",
+  "link": "https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&mid=2247486010&idx=1&sn=3ee99b7f429f8da832433dd49cc7b9aa",
+  "lede": "DeepSeek 发布 V4.1 Flash 的进阶版本 <mark class=\"note-card-hl\">V4.1-Flash-1214</mark>，重点强化自主操作电脑完成长程复杂任务的 CUA 能力，权重已开源。",
+  "category": "模型",
+  "company": "DeepSeek",
+  "sections": {
+    "解决什么问题": "前代模型在 Agent 任务中等待工具返回的次数多、端到端耗时长，也还不能稳定地替用户操作电脑完成复杂任务。",
+    "如何解决": "新版本借助并行工具调用压缩等待次数，并强化 CUA 能力：用户给出权限和明确指令后，模型可以在后台使用电脑、读取屏幕并完成一系列操作，支持 DeepSeek Harness、Codex、Claude Code 和 OpenCode 等框架。",
+    "效果怎样": "官方称整体性能已媲美参数规模为其数倍的其他开源模型，但仍与海外顶尖模型存在差距；在 Coding 任务 DeepSWE v1.1 和长程任务 Terminal-Bench 4.1 上，性能与耗时的<mark class=\"note-card-hl\">帕累托前沿</mark>明显改善。权重已发布到 Hugging Face 和 ModelScope。",
+    "洞察与启发": "开源 Flash 模型的竞争点正在从单点基准分数，转向完成真实电脑操作任务所需的时间和自主程度。",
+    "相关工作": "MiniMax 同日完成 1214 的自部署并上线；本期 OpenRouter 本周用量榜上，DeepSeek V4.1 Flash 1214 新进并排在第 2。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "source": "cleaned/articles/openai-com-index-introducing-gpt-6-3-astra.json",
+  "title": "Introducing GPT-6.3 Astra",
+  "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "lede": "OpenAI 发布新一代旗舰模型 <mark class=\"note-card-hl\">GPT-6.3 Astra</mark>，首次能直接感知声音和视频中的动作，并在 Codex 与 Responses API 中推出可长时间独立工作的 persistent mode。",
+  "category": "模型",
+  "company": "OpenAI",
+  "sections": {
+    "解决什么问题": "最难的编程、视觉设计和专业工作仍需要更强的模型，而以往模型只能借助转写或抽帧工具间接处理音频和视频，容易漏掉语气、背景声和细微动作。",
+    "如何解决": "GPT-6.3 Astra 把声音像文本和图像一样直接作为 token 处理，并能把多帧视频一起编码以节省 token，必要时回头细看几秒画面；persistent mode 让模型在单个请求上工作更久，甚至超过一天，不断质疑假设并改进下一次尝试。",
+    "效果怎样": "官方称它在 Terminal-Bench 4.1 上高于 Gemini 4 Neon 和 Claude Fable 5.2，单任务成本只有 Fable 的十分之一；persistent mode 在一组数学研究难题上从 max effort 的 67.3% 提升到 <mark class=\"note-card-hl\">78.5%</mark>。API 价格与 GPT-6.2 Astra 相同，输入 8 美元、输出 40 美元每百万 token。",
+    "洞察与启发": "模型竞争正从单次回答的分数，扩展到能连续工作多久、能直接理解哪些模态。",
+    "相关工作": "本期 Artificial Analysis 智力指数 Top 15 中，GPT-6.3 Astra (Max) 以 64 分排第 2；CodeRabbit 也评测了它在代码审查中的表现。"
+  }
+}

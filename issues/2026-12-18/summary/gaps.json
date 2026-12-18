@@ -1,0 +1,36 @@
+{
+  "gaps": [
+    {
+      "path": "summary/articles/langchain-com-blog-polly-langsmith-ga.json",
+      "reason": "LangChain 订阅源把 Polly 的两篇文章标为 2026-12-15，但官方页面显示日期为 December 10, 2025，日期冲突时以原文为准，落在窗口 2026-12-11 至 2026-12-17 之外，本期不出卡片。"
+    },
+    {
+      "path": "summary/models/Mistral-5-Flash.json",
+      "reason": "Mistral 5 Flash 与 Mistral 5 Nano 于 2026-12-17 发布，但清洗阶段没有对应的模型条目（Mistral 不在订阅 OPML 中，raw/ 没有官方发布原文），本期不出模型卡。"
+    },
+    {
+      "path": "summary/models/DeepSeek-V4.1-Flash-1214.json#price",
+      "reason": "DeepSeek 官方发布原文未写 API 单价，价格行采用清洗结果中的 OpenRouter 官方提供商 DeepSeek 端点单价（0.3/1.2 USD 每百万 token），不是官方发布价。"
+    },
+    {
+      "path": "summary/models/DeepSeek-V4.1-Flash-1214.json#speed",
+      "reason": "清洗结果中 DeepSeek V4.1 Flash 1214 没有 OpenRouter 官方标准档延迟与吞吐，速度行写「暂无」。"
+    },
+    {
+      "path": "summary/projects/mksglu-context-mode.json#license",
+      "reason": "mksglu/context-mode 的清洗结果没有可识别的许可证，卡片省略 license 字段。"
+    },
+    {
+      "path": "summary/projects/twobirdsfly-hentai-park.json",
+      "reason": "GitHub Trending 每周总榜第 3 是成人内容聚合客户端 Hentai-Park，与 AI 无关；按规则取榜单前 5 且顺序不变，仍写入项目卡，只做中性描述。"
+    },
+    {
+      "path": "summary/models/boards/openrouter-programming.json",
+      "reason": "OpenRouter 编程用量榜本期采用的完整周是 2026-12-07 至 2026-12-13，2026-12-14 开始的一周尚未完整，因此 12-14 发布的 DeepSeek V4.1 Flash 1214 不在这张榜上。"
+    },
+    {
+      "path": "summary/articles",
+      "reason": "Meta AI、Cursor、DeepSeek Harness、CodeBuddy、DataCamp、Roo Code、jxnl、宝玉、Sankalp、goose 等来源本期订阅源停更或列表页无法读取（见 raw/gaps.json），这些来源在窗口内若有文章本期可能未能覆盖。"
+    }
+  ]
+}

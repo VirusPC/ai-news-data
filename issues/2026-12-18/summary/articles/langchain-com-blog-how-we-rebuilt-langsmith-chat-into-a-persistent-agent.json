@@ -1,0 +1,16 @@
+{
+  "id": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+  "source": "cleaned/articles/langchain-com-blog-how-we-rebuilt-langsmith-chat-into-a-persistent-agent.json",
+  "title": "How we rebuilt LangSmith Chat into a persistent agent",
+  "link": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+  "lede": "LangChain 把 LangSmith Chat 与 LangSmith Engine 合并，让用户在聊天界面里使用一个会围绕目标持续工作的<mark class=\"note-card-hl\">常驻 Agent</mark>，并分享了改造过程中的四个工程模式。",
+  "category": "架构",
+  "company": "LangChain",
+  "sections": {
+    "解决什么问题": "LangSmith Chat 原本是回答 trace 问题的聊天机器人，适合一次性请求，却难以处理“帮我们的客服 Agent 自己解决更多工单”这类长期、面向目标的分析。",
+    "如何解决": "Engine 可以设定目标并持续扫描生产 trace、推荐相应的 Agent 改动，也能主动做持续分析、设置提醒和看板，并进入 Slack 让整个团队一起使用；改造包括从 TypeScript 到 Python 的整体重写，起点是一个 5 万行的 PR。",
+    "效果怎样": "团队用 61 个来自真实使用的任务建立评测集，每次尝试都在从固定快照恢复的独立 Harbor 沙箱中运行；文章称借助评测，这些改动在不到一个月内完成，没有对用户产生负面影响。Engine 通过 MCP Server 获得工具，因此可以删掉约 <mark class=\"note-card-hl\">24,700 行</mark> 手写工具代码。",
+    "洞察与启发": "常驻 Agent 的难点不只在模型，还在于能放心修改的评测、按会话隔离的沙箱和以用户身份调用的工具。",
+    "相关工作": "Qoder Bot 的工程文章同样讨论了 Agent 在用户离开后持续工作需要的检查点和审批机制。"
+  }
+}

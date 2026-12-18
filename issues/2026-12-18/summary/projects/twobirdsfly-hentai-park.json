@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/twobirdsfly/Hentai-Park",
+  "source": "cleaned/projects/twobirdsfly-hentai-park.json",
+  "title": "Hentai-Park",
+  "link": "https://github.com/twobirdsfly/Hentai-Park",
+  "lede": "Hentai-Park 是一个跨平台的<mark class=\"note-card-hl\">成人内容</mark>聚合客户端，用于检索、阅读、观看和收藏来自第三方站点的内容，仅限成年人使用，本周周榜排在第 3。",
+  "category": "开源",
+  "company": "twobirdsfly",
+  "purpose": "面向成年人的跨平台内容聚合客户端，支持跨站检索、阅读与播放、收藏追更、离线下载和隐私保护。",
+  "change": "本周周榜第 3，上周未入选本期项目；窗口结束日及之前最近的 Release 发布于 2026-12-17。",
+  "sections": {
+    "解决什么问题": "相关内容分散在多个第三方站点，用户需要分别检索、阅读和跟踪更新。",
+    "如何解决": "客户端提供跨站检索、阅读与播放、收藏与追更、离线下载与导出等功能；内容来自第三方站点，HentaiPark 不托管原站内容。目前唯一推荐日常使用的是 Android 手机版，其他平台仍处于原型验证或开发阶段。",
+    "效果怎样": "仓库 README 标注稳定版为 v0.15.6，体验版为 v0.17.2。。清洗时核验到 <mark class=\"note-card-hl\">19268</mark> stars。",
+    "洞察与启发": "这个仓库与 AI Agent 无关，说明 GitHub Trending 周榜前五也会出现非 AI 项目，阅读榜单时需要结合项目本身判断。",
+    "相关工作": "本周周榜前五中的其余四个项目都与 AI Agent 或编码 Agent 相关。"
+  },
+  "stars": 19268,
+  "license": "AGPL-3.0"
+}

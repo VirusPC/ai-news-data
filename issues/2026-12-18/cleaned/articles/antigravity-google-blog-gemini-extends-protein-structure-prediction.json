@@ -1,0 +1,10 @@
+{
+  "id": "https://antigravity.google/blog/gemini-extends-protein-structure-prediction",
+  "title": "Gemini extends the reach of protein structure prediction",
+  "date": "2026-12-15",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Google",
+  "category": "博客",
+  "url": "https://antigravity.google/blog",
+  "text": "Models such as AlphaFold 3 (AF3) have transformed 3D structure prediction of proteins and biomolecular complexes."
+}

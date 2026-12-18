@@ -1,0 +1,10 @@
+{
+  "id": "https://www.warp.dev/blog/package-management-for-factory-components",
+  "title": "Package management for factory components",
+  "date": "2026-12-16",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Warp",
+  "category": "博客",
+  "url": "https://www.warp.dev/blog",
+  "text": "Factory Components extend the Open Factory Spec with package management for reusable, shareable, and versioned blueprints and workers. Build on shared definitions, automatically inherit improvements, and customize your software factory without sacrificing control."
+}

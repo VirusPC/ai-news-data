@@ -1,0 +1,16 @@
+{
+  "id": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+  "source": "cleaned/articles/langchain-com-blog-raven-1-evaluating-agent-trajectories.json",
+  "title": "raven-1: a model for evaluating agent trajectories",
+  "link": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+  "lede": "LangChain 发布专门评估 Agent 轨迹的模型 <mark class=\"note-card-hl\">raven-1</mark>，成本低到可以检查每一次生产环境中的 Agent 运行。",
+  "category": "模型",
+  "company": "LangChain",
+  "sections": {
+    "解决什么问题": "长时间运行的 Agent 产生的轨迹常常超过几十万 token，用前沿大模型评估每一条轨迹成本太高、耗时太长，多数团队只能抽查一小部分；通用决策模型把轨迹当作扁平文本，截断后可能丢掉关键部分。",
+    "如何解决": "raven-1 被称为 Trajectory Model，可以分析跨越数百万 token 的轨迹，一次回答多个评估问题，并返回证据片段，让人直接跳到支撑结论的消息和工具调用。",
+    "效果怎样": "官方称它在相近价格下比最新的决策模型更准确，并以低 <mark class=\"note-card-hl\">450 倍</mark> 的成本达到 Opus 5.5 准确率的 90%；价格为每次请求 0.00075 美元加每百万输入 token 0.0025 美元。发布时在 LangSmith Online Evaluators 和 OpenRouter 上免费可用。",
+    "洞察与启发": "当评估成本降到足够低，对生产 Agent 的检查可以从抽样变成全量。",
+    "相关工作": "Cognition 在 Neon vs Opus 一文中也用 LLM judge 对每个会话自动评分，说明轨迹评估正在成为衡量 Agent 质量的常用手段。"
+  }
+}

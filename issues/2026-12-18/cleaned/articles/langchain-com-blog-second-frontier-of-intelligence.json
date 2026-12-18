@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+  "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+  "date": "2026-12-12",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "How we used LangSmith to cut our agent’s costs by 42% without sacrificing quality."
+}

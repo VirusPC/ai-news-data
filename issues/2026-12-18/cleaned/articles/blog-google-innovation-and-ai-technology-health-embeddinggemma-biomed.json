@@ -1,0 +1,10 @@
+{
+  "id": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "date": "2026-12-17",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Google",
+  "category": "博客",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/",
+  "text": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
+}

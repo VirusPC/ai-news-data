@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525800&idx=2&sn=536c0ddc6d3a9daad2b15b60016f00f4",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzi1mzyzmje0mq-mid-2247525800-idx-2-sn-536c0ddc6d3a9daad2b15b60016f00f4.json",
+  "title": "OpenViking 团队协作：让团队里的每个 Agent 共享同一份上下文",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525800&idx=2&sn=536c0ddc6d3a9daad2b15b60016f00f4",
+  "lede": "火山引擎介绍 <mark class=\"note-card-hl\">OpenViking</mark> 团队协作：把团队上下文放进同一个目录，让每个人使用的不同 Agent 都能拿到同一份上下文。",
+  "category": "产品",
+  "company": "字节",
+  "sections": {
+    "解决什么问题": "团队成员各自使用 Agent 后，交接要靠人转述，换一个 Agent 就要重新讲背景，了解进展只能互相询问，踩过的坑也只留在个人会话里。",
+    "如何解决": "OpenViking 的理念是 Context, not Control，不编排流程。目录分为个人区、按读、写、管理三级授权的共享区，以及全员共用的 Agent 资源；支持 45 种格式，Agent 装上插件后对话前自动召回记忆、结束后自动存档，还可以定期把目录里的资料编译成带来源的项目 Wiki。",
+    "效果怎样": "文章称在 LoCoMo 长对话记忆评测里，Claude Code 接入后从 57.2 分提到 <mark class=\"note-card-hl\">80.3</mark> 分，总输入 Token 减少 63.2%。OpenViking 已在 GitHub 开源。",
+    "洞察与启发": "团队协作的上下文不应由人在各个 Agent 之间搬运，而应成为所有 Agent 共享的基础设施。",
+    "相关工作": "大淘宝的本地个人助理实践也围绕以个人为中心汇总分散的上下文展开。"
+  }
+}

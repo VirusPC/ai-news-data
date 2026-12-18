@@ -1,0 +1,16 @@
+{
+  "id": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+  "source": "cleaned/articles/aws-amazon-com-blogs-machine-learning-introducing-claude-managed-agents-for-amazon-bedrock-preview.json",
+  "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+  "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+  "lede": "Amazon Bedrock 客户可以通过预览版的 <mark class=\"note-card-hl\">Claude Managed Agents</mark> 构建和运行长时间自主 Agent，由 AWS 运营服务并处理数据。",
+  "category": "产品",
+  "company": "AWS",
+  "sections": {
+    "解决什么问题": "构建 Agent 的团队要自己编写和运行 Agent 循环、沙箱基础设施和会话状态管理，这些代码与业务无关，却需要随着模型和工具变化持续维护。",
+    "如何解决": "服务把 Agent 循环和基础设施作为 AWS 上的托管服务提供，保存每个会话的状态，支持在运行中引导或打断 Agent，并内置提示缓存；工具运行在用户控制的环境中，例如 Amazon Bedrock AgentCore runtime。协调者最多可以调用 20 个 Agent，也可以用跨会话的记忆存储保存信息。",
+    "效果怎样": "文章说明 12 月 1 日宣布了预览，并介绍了设置第一个 Agent 的步骤，没有给出量化数据。",
+    "洞察与启发": "Agent 的通用运行层正在变成云厂商提供的托管能力，团队可以把精力放在工具和业务逻辑上。",
+    "相关工作": "AWS 同期还发表了 Deep Insight 在 Amazon Bedrock AgentCore 上的 harness 工程实践。"
+  }
+}

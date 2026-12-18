@@ -1,0 +1,10 @@
+{
+  "id": "https://huggingface.co/blog/smolswarm",
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "date": "2026-12-17",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Hugging Face",
+  "category": "博客",
+  "url": "https://huggingface.co/blog",
+  "text": "SmolSwarm: learning to collaborate through self-distillation"
+}
