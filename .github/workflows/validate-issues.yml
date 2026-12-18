@@ -31,3 +31,38 @@ jobs:
             python3 "$script" "${dir%/}"
           done
           test "$found" = 1
+
+  # main 有更新并且校验通过后，请求站点仓重建 GitHub Pages。
+  # 站点构建读取本仓 main，但本仓的 push 本身不会触发站点仓的 pages-site.yml。
+  # 需要仓库 secret PAGES_DISPATCH_TOKEN：Fine-grained PAT，只授权 VirusPC/edges-brain-viruspc，
+  # 权限为 Actions: Read and write。pull_request 事件不触发这一步。
+  dispatch-pages:
+    name: Dispatch Pages site rebuild
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Trigger VirusPC/edges-brain-viruspc pages-site.yml
+        env:
+          DISPATCH_TOKEN: ${{ secrets.PAGES_DISPATCH_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${DISPATCH_TOKEN}" ]; then
+            echo "::error::未配置仓库 secret PAGES_DISPATCH_TOKEN，无法自动触发站点重建。请在 VirusPC/ai-news-data 的 Settings → Secrets and variables → Actions 添加 PAGES_DISPATCH_TOKEN：使用 Fine-grained PAT，只授权仓库 VirusPC/edges-brain-viruspc，权限为 Actions: Read and write。"
+            exit 1
+          fi
+          body="$(mktemp)"
+          http_code="$(curl -sS -o "$body" -w '%{http_code}' \
+            -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${DISPATCH_TOKEN}" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            https://api.github.com/repos/VirusPC/edges-brain-viruspc/actions/workflows/pages-site.yml/dispatches \
+            -d '{"ref":"main"}')"
+          if [ "$http_code" != "204" ]; then
+            echo "::error::触发 VirusPC/edges-brain-viruspc 的 pages-site.yml 失败，HTTP ${http_code}。请确认 PAGES_DISPATCH_TOKEN 未过期，且对 VirusPC/edges-brain-viruspc 有 Actions: Read and write 权限。"
+            cat "$body" || true
+            exit 1
+          fi
+          echo "已请求 VirusPC/edges-brain-viruspc 在 main 上运行 pages-site.yml。"
