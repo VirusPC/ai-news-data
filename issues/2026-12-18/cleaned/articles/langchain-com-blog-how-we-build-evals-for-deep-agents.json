@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/how-we-build-evals-for-deep-agents",
+  "title": "How we build evals for Deep Agents",
+  "date": "2026-12-14",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "Build targeted evals for Deep Agents that measure real behaviors. Discover data curation, metrics, and testing strategies to improve agent accuracy."
+}

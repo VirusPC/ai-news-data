@@ -1,0 +1,16 @@
+{
+  "id": "https://coderabbit.ai/blog/gpt-6-3-astra-code-review",
+  "source": "cleaned/articles/coderabbit-ai-blog-gpt-6-3-astra-code-review.json",
+  "title": "GPT-6.3 Astra for code review: Should you switch?",
+  "link": "https://coderabbit.ai/blog/gpt-6-3-astra-code-review",
+  "lede": "CodeRabbit 用自己的代码审查评测比较 GPT-6.2 Astra 与 <mark class=\"note-card-hl\">GPT-6.3 Astra</mark>：新版本的评论更精准，但发现已知 bug 的覆盖率基本持平。",
+  "category": "实践",
+  "company": "CodeRabbit",
+  "sections": {
+    "解决什么问题": "模型升级后，团队需要判断是否应该在代码审查中切换，以及新版本的改进体现在哪里。",
+    "如何解决": "评测使用已知的开源 bug、需要跨文件追踪的问题和人工整理的审查集，把 Astra 换进审查流程，比较评论与已知 bug 的匹配情况和评论数量。",
+    "效果怎样": "GPT-6.2 Astra 的基准精确率为 12.2%，GPT-6.3 Astra 平均为 <mark class=\"note-card-hl\">31.5%</mark>，相差 19.3 个百分点；bug 覆盖率分别为 69.9% 和 68.8%，相差约一个百分点。6.2 留下了 589 条可执行评论，而 6.3 两次回放在验证和过滤后分别报告 177 条和 165 条评论。",
+    "洞察与启发": "审查模型的价值不仅在于找到多少问题，也在于开发者要读多少条评论才能判断哪些必须在合并前修复。",
+    "相关工作": "OpenAI 发布页称 GPT-6.3 Astra 更严格地遵循指令，也更清楚地解释自己的工作。"
+  }
+}

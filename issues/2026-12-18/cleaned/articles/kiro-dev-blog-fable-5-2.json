@@ -1,0 +1,10 @@
+{
+  "id": "https://kiro.dev/blog/fable-5-2",
+  "title": "Claude Fable 5.2 now available in Kiro",
+  "date": "2026-12-17",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Kiro",
+  "category": "博客",
+  "url": "https://kiro.dev/blog/",
+  "text": "Providing flagship model choice is a core part of how we build Kiro, and Claude Fable 5.2 is now available in Kiro. It’s Anthropic’s most capable generally available model for technical work, built for long, ambiguous, multi-step agentic sessions where it checks its own work along the way. That makes it a natural complement to Kiro’s spec-driven workflow."
+}

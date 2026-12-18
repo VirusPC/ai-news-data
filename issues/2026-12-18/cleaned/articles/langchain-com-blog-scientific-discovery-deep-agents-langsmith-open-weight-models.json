@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+  "title": "Protein binder design with Deep Agents and open-weight models",
+  "date": "2026-12-16",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "Deep Agents running Kimi K3 and GLM-5.3 designed protein binders for five disease targets, often matching frontier closed models on the small targets."
+}

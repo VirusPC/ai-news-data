@@ -1,0 +1,16 @@
+{
+  "id": "https://antigravity.google/blog/agent-view-in-antigravity-cli",
+  "source": "cleaned/articles/antigravity-google-blog-agent-view-in-antigravity-cli.json",
+  "title": "Introducing Agent View in Antigravity CLI",
+  "link": "https://antigravity.google/blog/agent-view-in-antigravity-cli",
+  "lede": "Antigravity CLI 1.6.0 推出 <mark class=\"note-card-hl\">Agent View</mark>，在终端里用一个键盘操作的分屏工作区集中查看和管理多个并行 Agent 会话。",
+  "category": "产品",
+  "company": "Google",
+  "sections": {
+    "解决什么问题": "开发者常在多个仓库、分支和 SSH 主机上并行运行 Agent，难点在于跟踪它们：要在终端标签和 tmux 窗格间切换，才能找到哪个 Agent 在等权限确认，终端关闭或 SSH 断开还可能丢失进行中的工作。",
+    "如何解决": "Agent View 由共享的本地 CLI server 支撑，会话列表按需要关注的程度自动排序为 Pinned、Needs you、Working 等分组；按 Space 预览需要输入的会话，按 1 直接批准待执行命令，分离界面不会中断后台工作。",
+    "效果怎样": "官方说明它把 Antigravity App 的多 Agent 可见性带进终端，没有给出量化数据。",
+    "洞察与启发": "并行 Agent 增多后，人的注意力分配成为新瓶颈，工具开始提供统一的待办视图。",
+    "相关工作": "Claude Code 最佳实践一文也提到团队同时运行许多会话，包括在云端运行数小时的会话。"
+  }
+}

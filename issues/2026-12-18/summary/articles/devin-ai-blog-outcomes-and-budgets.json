@@ -1,0 +1,16 @@
+{
+  "id": "https://devin.ai/blog/outcomes-and-budgets",
+  "source": "cleaned/articles/devin-ai-blog-outcomes-and-budgets.json",
+  "title": "Outcomes and Budgets",
+  "link": "https://devin.ai/blog/outcomes-and-budgets",
+  "lede": "Devin Bots 新增 <mark class=\"note-card-hl\">Outcomes</mark> 和 Budgets：用户把一个可衡量的目标和一份预算交给 Bot，由它自己决定从哪里开始、尝试不同方案并衡量每次改动的效果。",
+  "category": "产品",
+  "company": "Cognition",
+  "sections": {
+    "解决什么问题": "按工单逐条给 Agent 下指令，人仍然要拆任务、判断下一步；团队希望 Agent 能对一个业务层面的结果负责。",
+    "如何解决": "Bot 拿到目标后会启动多个 Devin 会话尝试不同做法，并衡量每次改动的影响来决定下一步做什么，预算用 ACU 计算；界面按目标展示进度、剩余预算和趋势。",
+    "效果怎样": "Cognition 内部让一个 Bot 负责降低云成本，预算 450 ACU，同一天就找出了 Datadog 账单上约 <mark class=\"note-card-hl\">800 万美元</mark> 的潜在年度节省，并开始和基础设施团队提交 PR；另一个 Bot 负责降低每个会话的算力消耗，对 Devin 做 A/B 测试并上线改动，每个任务的算力减少 28%。",
+    "洞察与启发": "给 Agent 的任务单位正在从一条工单，变成一个带指标和预算的长期目标。",
+    "相关工作": "Kiro 的 validation agent 和 Claude Code 最佳实践也在讨论如何让 Agent 自己验证结果，而由人保留对目标和风险的判断。"
+  }
+}

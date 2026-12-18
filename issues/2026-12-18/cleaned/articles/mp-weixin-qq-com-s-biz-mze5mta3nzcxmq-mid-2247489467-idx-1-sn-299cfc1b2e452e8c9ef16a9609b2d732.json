@@ -1,0 +1,10 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489467&idx=1&sn=299cfc1b2e452e8c9ef16a9609b2d732",
+  "title": "探索前沿智能：MiniMax 内部模型（MIM）开启小范围内测",
+  "date": "2026-12-11",
+  "source": "raw/articles/feeds.json",
+  "publisher": "MiniMax",
+  "category": "博客",
+  "url": "https://www.minimax.io/blog",
+  "text": "原创 MiniMax 2026-12-11 11:46 上海 在研发 MiniMax M4 的过程中，我们发现模型在一些前沿研究里面出现了超出内部预期的能力，比如之前披露的密码学相关研究。 我们希望用务实、负责任的方式发展 AI：当模型的前沿能力超出我们自己理解的时候，我们必须做好分析和防护；但同时，这些先进的能力不应该被简单地封存，应该交给专业的科研机构，帮助他们做有意义的前沿研究。 为此，我们采取分级发布策略： 在公开的 M4 正式版中，我们限制了部分前沿能力，从源头防止技术被滥用； 在内部模型（MiniMax Internal Model，简称 MIM）中，我们保留了部分领域最前沿能力。从今天起，MIM 向受信任的机构、企业和研究人员开放小范围内测。内测期间，我们将持续迭代模型并完善防护措施。 申请方式： 国内企业申请：https://platform.minimax.cn/activity/MIM_Companies_Institutions 国内个人申请：https://platform.minimax.cn/activity/MIM_Individual Intelligence with Everyone. 跳转微信打开"
+}

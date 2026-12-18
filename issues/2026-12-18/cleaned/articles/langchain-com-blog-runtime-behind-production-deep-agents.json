@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/runtime-behind-production-deep-agents",
+  "title": "The Runtime Behind Production Deep Agents",
+  "date": "2026-12-14",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "Deploying long horizon agents in production requires purpose-built infrastructure. This guide covers durable execution, memory, HITL, observability, and how deepagents deploy ships it all to production."
+}

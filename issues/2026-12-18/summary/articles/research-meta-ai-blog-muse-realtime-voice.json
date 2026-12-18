@@ -1,0 +1,16 @@
+{
+  "id": "https://research.meta.ai/blog/muse-realtime-voice",
+  "source": "cleaned/articles/research-meta-ai-blog-muse-realtime-voice.json",
+  "title": "Introducing Muse Realtime Voice",
+  "link": "https://research.meta.ai/blog/muse-realtime-voice",
+  "lede": "Meta 发布语音到语音模型 <mark class=\"note-card-hl\">Muse Realtime Voice</mark>，让 AI Agent 能进行流畅、有表现力的实时对话，并已通过 Meta Model API 向开发者开放。",
+  "category": "模型",
+  "company": "Meta",
+  "sections": {
+    "解决什么问题": "语音 Agent 既要快速自然地回应，又要在后台执行任务，两者容易互相打断；开发者也难以控制模型何时回应、如何表达。",
+    "如何解决": "模型支持异步委派：对话继续进行，Muse 文本模型或开发者自己的 Agent 在后台完成工作。开发者可以指定哪些查询被委派、用户停止说话后多久回应，以及性格、说话风格、措辞和音色。",
+    "效果怎样": "官方称它在 Agent 语音任务上以更低成本达到第一梯队表现，评测使用 EVA-Bench、τ-Voice 2.0 和 Artificial Analysis Speech-to-Speech Index；页面图表标注其成本为每小时输入音频 <mark class=\"note-card-hl\">1.41 美元</mark>、指数 87。",
+    "洞察与启发": "语音交互正在成为 Agent 的一个执行入口，前台对话和后台任务的分工会被更多产品采用。",
+    "相关工作": "同一周 Meta 还发布了 Muse Video 2 和 Muse Image 2；GPT-6.3 Astra 也把原生音频和视频理解作为重点。"
+  }
+}

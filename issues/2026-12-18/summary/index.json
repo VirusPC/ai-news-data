@@ -1,0 +1,359 @@
+{
+  "skill": {
+    "name": "weekly-ai-blogs-digest",
+    "version": "0.0.12"
+  },
+  "routine": {
+    "repo": "VirusPC/edges-brain-viruspc",
+    "commit": "a780d7e2d850d4d642f9e1cc72ba403a647ea413",
+    "path": ".edges/routines/weekly-ai-blogs-digest/INDEX.md"
+  },
+  "articles_coverage": {
+    "raw": 179,
+    "selected": 31
+  },
+  "window": {
+    "issue": "2026-12-18",
+    "since": "2026-12-11",
+    "until": "2026-12-17"
+  },
+  "sources": {
+    "categories": [
+      {
+        "title": "模型榜单",
+        "count": 869,
+        "publishers": [
+          {
+            "name": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/leaderboards/models",
+            "count": 804
+          },
+          {
+            "name": "LLM Arena",
+            "url": "https://arena.ai/",
+            "count": 20
+          },
+          {
+            "name": "OpenRouter",
+            "url": "https://openrouter.ai/rankings",
+            "count": 45
+          }
+        ]
+      },
+      {
+        "title": "GitHub Trending",
+        "count": 18,
+        "publishers": [
+          {
+            "name": "GitHub",
+            "url": "https://github.com/trending?since=weekly",
+            "count": 18
+          }
+        ]
+      },
+      {
+        "title": "博客",
+        "count": 158,
+        "publishers": [
+          {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/news",
+            "count": 21
+          },
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/news/",
+            "count": 17
+          },
+          {
+            "name": "Google",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/",
+            "count": 12
+          },
+          {
+            "name": "Meta",
+            "url": "https://ai.meta.com/blog/",
+            "count": 7
+          },
+          {
+            "name": "xAI",
+            "url": "https://x.ai/news",
+            "count": 0
+          },
+          {
+            "name": "Manus",
+            "url": "https://manus.im/blog",
+            "count": 10
+          },
+          {
+            "name": "Cursor",
+            "url": "https://cursor.com/blog",
+            "count": 0
+          },
+          {
+            "name": "Cognition",
+            "url": "https://cognition.com/blog",
+            "count": 16
+          },
+          {
+            "name": "DeepSeek",
+            "url": "https://www.deepseek.com/",
+            "count": 1
+          },
+          {
+            "name": "LangChain",
+            "url": "https://www.langchain.com/blog",
+            "count": 16
+          },
+          {
+            "name": "千问",
+            "url": "https://qwen.ai/",
+            "count": 0
+          },
+          {
+            "name": "Hugging Face",
+            "url": "https://huggingface.co/blog",
+            "count": 13
+          },
+          {
+            "name": "AWS",
+            "url": "https://aws.amazon.com/blogs/machine-learning/",
+            "count": 18
+          },
+          {
+            "name": "sankalp",
+            "url": "https://sankalp.bearblog.dev/",
+            "count": 0
+          },
+          {
+            "name": "Amp",
+            "url": "https://ampcode.com/chronicle",
+            "count": 0
+          },
+          {
+            "name": "Lovable",
+            "url": "https://lovable.dev/blog",
+            "count": 4
+          },
+          {
+            "name": "Kiro",
+            "url": "https://kiro.dev/blog/",
+            "count": 6
+          },
+          {
+            "name": "philschmid",
+            "url": "https://www.philschmid.de/",
+            "count": 0
+          },
+          {
+            "name": "goose",
+            "url": "https://goose-docs.ai/blog/",
+            "count": 0
+          },
+          {
+            "name": "Zed",
+            "url": "https://zed.dev/blog",
+            "count": 1
+          },
+          {
+            "name": "CodeRabbit",
+            "url": "https://www.coderabbit.ai/blog",
+            "count": 5
+          },
+          {
+            "name": "Warp",
+            "url": "https://www.warp.dev/blog",
+            "count": 1
+          },
+          {
+            "name": "月之暗面",
+            "url": "https://www.kimi.com/blog/",
+            "count": 0
+          },
+          {
+            "name": "智谱",
+            "url": "https://www.zhipuai.cn/zh/research",
+            "count": 0
+          },
+          {
+            "name": "StepFun",
+            "url": "https://www.stepfun.com/news",
+            "count": 1
+          },
+          {
+            "name": "Massively Parallel Procrastination",
+            "url": "https://blog.fsck.com/",
+            "count": 1
+          },
+          {
+            "name": "宝玉",
+            "url": "https://baoyu.io/",
+            "count": 0
+          },
+          {
+            "name": "Jason Liu",
+            "url": "https://jxnl.co/writing/",
+            "count": 0
+          },
+          {
+            "name": "Armin Ronacher",
+            "url": "https://lucumr.pocoo.org/",
+            "count": 2
+          },
+          {
+            "name": "MiniMax",
+            "url": "https://www.minimax.io/blog",
+            "count": 4
+          },
+          {
+            "name": "Qoder",
+            "url": "https://qoder.com/blog",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "title": "国内互联网",
+        "count": 21,
+        "publishers": [
+          {
+            "name": "字节跳动",
+            "url": "https://www.bytedance.com/",
+            "count": 5
+          },
+          {
+            "name": "百度",
+            "url": "https://cloud.baidu.com/",
+            "count": 2
+          },
+          {
+            "name": "大淘宝",
+            "url": "https://developer.alibaba.com/",
+            "count": 3
+          },
+          {
+            "name": "快手",
+            "url": "https://developer.kuaishou.com/",
+            "count": 2
+          },
+          {
+            "name": "支付宝",
+            "url": "https://open.alipay.com/",
+            "count": 0
+          },
+          {
+            "name": "美团",
+            "url": "https://tech.meituan.com/",
+            "count": 0
+          },
+          {
+            "name": "千问",
+            "url": "https://qwen.ai/",
+            "count": 2
+          },
+          {
+            "name": "腾讯",
+            "url": "https://cloud.tencent.com/developer",
+            "count": 5
+          },
+          {
+            "name": "阿里",
+            "url": "https://developer.aliyun.com/",
+            "count": 2
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "本周概览"
+    },
+    {
+      "title": "模型进展",
+      "boards": [
+        "Artificial Analysis",
+        "LLM Arena",
+        "OpenRouter 应用用量",
+        "OpenRouter 编程用量",
+        "OpenRouter 本周用量"
+      ],
+      "cards": [
+        "GPT-6.3 Astra",
+        "DeepSeek V4.1 Flash 1214"
+      ]
+    },
+    {
+      "title": "项目开源",
+      "cards": [
+        "https://github.com/mksglu/context-mode",
+        "https://github.com/BitterSecurity/Decepticon",
+        "https://github.com/twobirdsfly/Hentai-Park",
+        "https://github.com/langbot-app/LangBot",
+        "https://github.com/MiniMax-AI/minimax-code"
+      ]
+    },
+    {
+      "title": "精选文章",
+      "groups": [
+        {
+          "title": "国内模型厂",
+          "cards": [
+            "https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&mid=2247486010&idx=1&sn=3ee99b7f429f8da832433dd49cc7b9aa"
+          ]
+        },
+        {
+          "title": "国外模型厂",
+          "cards": [
+            "https://claude.com/resources/articles/auto-model-router",
+            "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+            "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+            "https://openai.com/index/introducing-gpt-6-3-astra",
+            "https://antigravity.google/blog/agent-view-in-antigravity-cli",
+            "https://research.meta.ai/blog/muse-realtime-voice"
+          ]
+        },
+        {
+          "title": "国内非模型厂",
+          "cards": [
+            "https://blog.qoder.com/qoder-bot-engineering",
+            "https://blog.qoder.com/qoder-cloud-agents-serverless-sandbox",
+            "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547420&idx=1&sn=10bd1fc1dd839915d3a6d0bdbef5768c",
+            "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547496&idx=1&sn=47f2f41ebbc8c3d4630e9c8449c2d5f4",
+            "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513100&idx=1&sn=aa328f15757365ee6fee2d285fa52ca2",
+            "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513122&idx=1&sn=f01df2579975e6d8e7222a7e8df93758",
+            "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810914&idx=1&sn=96c511faf3048a85d0636c221519ad63",
+            "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812203&idx=1&sn=2fbb49798d509f56c8b169787ce5d02d",
+            "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525800&idx=1&sn=9731a7d405366681edb38dddaeee59ac",
+            "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525800&idx=2&sn=536c0ddc6d3a9daad2b15b60016f00f4",
+            "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDM0MQ==&mid=2247501833&idx=1&sn=62b93203816d8b95029652f344375624"
+          ]
+        },
+        {
+          "title": "国外非模型厂",
+          "cards": [
+            "https://devin.ai/blog/neon-vs-opus",
+            "https://devin.ai/blog/outcomes-and-budgets",
+            "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+            "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+            "https://www.warp.dev/blog/package-management-for-factory-components",
+            "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+            "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+            "https://coderabbit.ai/blog/coding-agents-grade-their-own-homework",
+            "https://coderabbit.ai/blog/engineering-for-autonomous-shipping",
+            "https://coderabbit.ai/blog/gpt-6-3-astra-code-review",
+            "https://kiro.dev/blog/balancing-safety-autonomy",
+            "https://kiro.dev/blog/memory-evals",
+            "https://kiro.dev/blog/validation-agent"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "精选推文"
+    },
+    {
+      "title": "精选播客"
+    }
+  ]
+}

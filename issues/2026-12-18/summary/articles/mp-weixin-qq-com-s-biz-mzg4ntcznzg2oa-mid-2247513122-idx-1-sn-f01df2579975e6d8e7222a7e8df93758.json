@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513122&idx=1&sn=f01df2579975e6d8e7222a7e8df93758",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzg4ntcznzg2oa-mid-2247513122-idx-1-sn-f01df2579975e6d8e7222a7e8df93758.json",
+  "title": "技术总结：从 12 秒到 6 秒，用 CRIU 再次压缩一半模型启动时间",
+  "link": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513122&idx=1&sn=f01df2579975e6d8e7222a7e8df93758",
+  "lede": "阿里介绍用 <mark class=\"note-card-hl\">CRIU</mark> 保存模型完成加载和预热后的运行状态，下次直接恢复，避免每次从头初始化。",
+  "category": "架构",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "在缩容到零的场景里，没有请求时希望把 GPU 还回去，请求来了又希望模型马上可用，同一个版本的模型会反复经历初始化；上一轮优化已经把启动压到十秒左右，继续沿原流程抠时间越来越难。",
+    "如何解决": "团队在模型完成加载和预热、没有业务请求时制作一份可重复使用的基线，用 CRIU 保存 Linux 进程树的内存、线程和文件描述符，并处理 GPU 状态；恢复出的每个实例都从这份基线开始接新请求。",
+    "效果怎样": "在已验证的样本里，单张 A10 上的 Qwen2.5-7B 在零副本状态下接到请求后，<mark class=\"note-card-hl\">5.50 秒</mark>返回完整回答，其中权重重载仍用了约 1.70 秒；文章说明这是最佳样本，不是均值。",
+    "洞察与启发": "优化启动速度的思路可以从更快地完成初始化，转向不再重复初始化，把已经准备好的运行现场保存下来复用。",
+    "相关工作": "Qoder Cloud Agents 的 Serverless Sandbox 同样通过暂停和恢复会话状态，在保留环境的同时降低空闲成本。"
+  }
+}

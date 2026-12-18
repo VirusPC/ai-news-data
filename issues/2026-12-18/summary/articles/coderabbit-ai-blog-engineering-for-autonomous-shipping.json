@@ -1,0 +1,16 @@
+{
+  "id": "https://coderabbit.ai/blog/engineering-for-autonomous-shipping",
+  "source": "cleaned/articles/coderabbit-ai-blog-engineering-for-autonomous-shipping.json",
+  "title": "Engineering for Autonomous Shipping",
+  "link": "https://coderabbit.ai/blog/engineering-for-autonomous-shipping",
+  "lede": "CodeRabbit 分享如何走向自主交付：把对代码的信任从逐个工程师的评审，转移到能验证 Agent 工作的<mark class=\"note-card-hl\">工程系统</mark>本身。",
+  "category": "实践",
+  "company": "CodeRabbit",
+  "sections": {
+    "解决什么问题": "编码 Agent 能以机器速度生成代码，但如果每个改动仍需工程师评审、处理和批准，增加更多 Agent 的收益会递减，人成了瓶颈。",
+    "如何解决": "文章主张逐步把人从关键路径上移开，同时保持人的控制：由人负责工程意图和可接受的风险，由系统负责验证 Agent 的工作，能给 Agent 多少自主权取决于系统验证能力有多强。",
+    "效果怎样": "文章称 CodeRabbit 自身的代码改动吞吐量提高、验证中的人工参与减少、PR 周期缩短，同时缺陷率更低；并提到行业交付速度的中位数每季度只增长 19%。没有给出 CodeRabbit 自身的具体数字。",
+    "洞察与启发": "验证能力决定了团队能放心交给 Agent 多少工作，这比单纯提高代码生成速度更关键。",
+    "相关工作": "Anthropic 的 Claude Code 最佳实践一文同样提出，人退出审批和检查环节后，要由模型、harness 或运行环境接管这些职责。"
+  }
+}

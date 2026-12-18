@@ -1,0 +1,16 @@
+{
+  "id": "https://blog.qoder.com/qoder-cloud-agents-serverless-sandbox",
+  "source": "cleaned/articles/blog-qoder-com-qoder-cloud-agents-serverless-sandbox.json",
+  "title": "Serverless Sandboxes: How Qoder Cloud Agents Scale to 10 Million Sessions",
+  "link": "https://blog.qoder.com/qoder-cloud-agents-serverless-sandbox",
+  "lede": "Qoder 介绍 Qoder Cloud Agents 的 <mark class=\"note-card-hl\">Serverless Sandbox</mark> 架构：沙箱空闲时暂停、不再消耗用户额度，几秒内即可恢复。",
+  "category": "架构",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "为每个会话常驻一个容器响应快、能保留环境，但 Agent 大部分时间在等待模型推理或人工确认，常驻会浪费算力，也难以在等待期间停止计费；每次执行新开实例再删除虽然解决了隔离和空闲成本，却会丢失依赖和中间结果，并让用户每次等待冷启动。",
+    "如何解决": "沙箱在会话空闲时暂停并保存状态，恢复时在几秒内继续原来的工作环境，从而兼顾隔离、状态保留和空闲成本。",
+    "效果怎样": "文章称 QCA 在生产环境每天处理数千万个会话、同时活跃的实例有数万个，如果每个会话都常驻容器需要数百万个；采用暂停恢复后，计算成本约为常驻容器方案的 <mark class=\"note-card-hl\">1%</mark>。",
+    "洞察与启发": "Agent 的执行环境需要像无服务器函数一样按使用计费，同时又要保留会话状态，暂停和恢复成为关键机制。",
+    "相关工作": "阿里本期还介绍了用 CRIU 保存模型初始化后的运行状态，把模型启动时间从 12 秒压到 6 秒，两者都在复用已经准备好的运行现场。"
+  }
+}

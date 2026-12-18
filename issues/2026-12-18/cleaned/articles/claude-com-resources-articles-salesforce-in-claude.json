@@ -1,0 +1,10 @@
+{
+  "id": "https://claude.com/resources/articles/salesforce-in-claude",
+  "title": "Bringing Salesforce into Claude",
+  "date": "2026-12-15",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://claude.com/resources/articles",
+  "text": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin."
+}

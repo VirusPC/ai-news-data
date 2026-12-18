@@ -1,0 +1,10 @@
+{
+  "id": "https://lovable.dev/blog/databricks-partnership",
+  "title": "Lovable + Databricks: From governed data to a working app, inside Databricks",
+  "date": "2026-12-14",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Lovable",
+  "category": "博客",
+  "url": "https://lovable.dev/blog",
+  "text": "Lovable now works with Databricks so the apps your team builds run inside your Databricks workspace, under your Unity Catalog permissions."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "DeepSeek V4.1 Flash 1214",
+  "source": "cleaned/models/DeepSeek-V4.1-Flash-1214.json",
+  "title": "DeepSeek V4.1 Flash 进阶更新：自主执行，一步到位",
+  "link": "https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&mid=2247486010&idx=1&sn=3ee99b7f429f8da832433dd49cc7b9aa",
+  "lede": "DeepSeek 发布 V4.1 Flash 的进阶版本 <mark class=\"note-card-hl\">V4.1-Flash-1214</mark>，重点强化自主使用电脑执行长程复杂任务的 CUA 能力，权重已开源。",
+  "price": {
+    "text": "官方发布原文未写 API 单价；OpenRouter 官方提供商 DeepSeek 端点为输入 <mark class=\"note-card-hl\">0.3</mark> 美元、输出 1.2 美元每百万 token。",
+    "rank": 48
+  },
+  "speed": {
+    "text": "暂无"
+  },
+  "effect": {
+    "text": "41",
+    "rank": 63
+  },
+  "points": [
+    {
+      "label": "上线",
+      "text": "2026-12-14 发布，官方网页端、APP 与 API 模型已同步变更为新模型，API 调用方式保持不变，权重已发布到 Hugging Face 和 ModelScope。"
+    },
+    {
+      "label": "定位",
+      "text": "在 Agent 能力全面提升的基础上强化 CUA 能力，借助并行工具调用缩短端到端任务耗时，并增强算子编写、框架设计等模型自我训练所需的能力。"
+    },
+    {
+      "label": "成绩",
+      "text": "官方称整体性能已媲美参数规模为其数倍的其他开源模型，但仍与海外顶尖模型存在差距；在 DeepSWE v1.1 和 Terminal-Bench 4.1 上，性能与耗时的帕累托前沿明显改善。"
+    },
+    {
+      "label": "实测",
+      "text": "本期 Artificial Analysis 智力指数为 <mark class=\"note-card-hl\">41</mark>，在 191 个有分数的模型中排第 63；按混合价在 172 个模型中排第 48，速度暂无。"
+    }
+  ]
+}

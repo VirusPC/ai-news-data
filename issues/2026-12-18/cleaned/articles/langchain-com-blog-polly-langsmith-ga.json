@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/polly-langsmith-ga",
+  "title": "Polly is generally available everywhere you work in LangSmith",
+  "date": "2026-12-15",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments, and get insights instantly."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "https://lovable.dev/blog/the-app-is-the-benchmark",
+  "title": "The app is the benchmark",
+  "date": "2026-12-11",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Lovable",
+  "category": "博客",
+  "url": "https://lovable.dev/blog",
+  "text": "How Lovable uses LovaBench to build apps, test them in a browser, and compare model scores with real user feedback."
+}

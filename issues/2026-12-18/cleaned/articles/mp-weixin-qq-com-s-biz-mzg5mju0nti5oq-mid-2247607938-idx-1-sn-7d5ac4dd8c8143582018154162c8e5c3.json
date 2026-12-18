@@ -1,0 +1,10 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607938&idx=1&sn=7d5ac4dd8c8143582018154162c8e5c3",
+  "title": "百度 Unlimited SVG 模型上线千帆，图片秒变矢量图仅需1分钱！",
+  "date": "2026-12-11",
+  "source": "raw/articles/feeds.json",
+  "publisher": "百度",
+  "category": "国内互联网",
+  "url": "https://cloud.baidu.com/",
+  "text": "百度Geek说 2026-12-11 18:00 上海 在设计与内容生产中，得到一张图片，往往只是工作的开始。品牌素材需要适配不同渠道，科研图表需要重新排版，工程图纸需要整理复用，AI 生成的创意图还要进入后续制作流程......当手中只有图片、没有源文件时，一次局部调整，也可能需要整张图片重新绘制。 对于 Logo、图标等简单图形，已有工具能够完成一定程度的矢量化转换。但当画面包含密集线条、文字标注和多层遮挡时，从图片中恢复可编辑的图形结构往往需要耗费大量的人力，甚至需要从头重绘。而使用通用多模态模型生成 SVG 时，又会遇到另一难题：图像越复杂，输出代码越长，推理成本也会越高，影响实际应用。 为解决上述难题，百度智能云推出图像转矢量图多模态模型 Unlimited SVG 。模型采用“高压缩视觉编码 + MoE”架构，总参数规模约 3B，每生成一个 token 仅激活约 0.5B 参数，支持将任意图像逐笔重绘为结构化、可编辑的 SVG 矢量图，让更多图片素材真正进入可编辑、可复用的生产流程。 Unlimited SVG 模型已上线百度千帆模型广场，欢迎大家前来体验！ 模型广场： https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-091decb0a021 Unlimited SVG：从图片到可编辑 SVG 逐笔重绘，实现真正可编辑 Unlimited SVG 模型不只是简单的像素描摹，而是直接输出 path、circle、text 等真实 SVG 元素。模型输出的结果自带精准坐标、分组结构与独立图层，能够区分、推理画面前后的遮挡关系。您可以在绘图软件工具中直接编辑需要调整的部分，省去二次描图的时间。 支持复杂图像高效生成 针对复杂图像，Unlimited SVG 模型也能高效生成。依托 DeepEncoder 高压缩视觉编码，模型将 2048×2048 整图压缩为 1024 个视觉 token，保留小字、细线及空间位置信息。相较于通用大模型兼顾多任务的实现方式，Unlimited SVG 更专注于图像理解和可编辑矢量结构的还原。因此，Unlimited SVG 的输出效果更加完整，输入成本更低，推理速度也更快。 同时，基于 MoE 架构按需激活计算，每生成一个 token 仅激活约 0.5B 参数，即便面对 CAD 图纸、复杂版式这类上万 token 的长输出任务，模型仍支持流式实时生成。 此外，模型权重以 MIT 协议开放，千帆提供免部署的 v2/chat/completions 调用。 千帆接口文档：https://cloud.baidu.com/doc/qianfan-api/s/6mxcqrj4i 覆盖多种业务场景，轻松实现素材高效复用 Unlimited SVG 支持风景照片、场景图片、人物角色、书法文字、科研图表、CAD 工程图等多种图像类型，通过将图片转换为结构化、可编辑、支持无损缩放的 SVG 矢量图，让原本难以编辑和复用的图像素材，灵活适配不同的业务场景。 不止 Unlimited SVG ，欢迎体验 Unlimited-OCR-2 此外，欢迎大家来千帆模型广场体验 Unlimited SVG 的姊妹 Unlimited-OCR-2，1000 页文件高质量解析仅需 5 元！支持跨页表格合并、跨页段落合并和跨页文本合并。 模型广场： https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-d8690d7269c2 目前，Unlimited SVG 已通过千帆提供 API 服务。点击下方阅读原文，即可前往体验。 阅读原文 跳转微信打开"
+}

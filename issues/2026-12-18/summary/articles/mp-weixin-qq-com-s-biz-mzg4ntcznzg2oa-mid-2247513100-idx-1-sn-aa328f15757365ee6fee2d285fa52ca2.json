@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513100&idx=1&sn=aa328f15757365ee6fee2d285fa52ca2",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzg4ntcznzg2oa-mid-2247513100-idx-1-sn-aa328f15757365ee6fee2d285fa52ca2.json",
+  "title": "Qwen-SVG：统一代码表征，码出万形万声",
+  "link": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513100&idx=1&sn=aa328f15757365ee6fee2d285fa52ca2",
+  "lede": "阿里提出 <mark class=\"note-card-hl\">Qwen-SVG</mark>，用同一份 SVG 代码统一表征并生成图像、视频、文字和音频。",
+  "category": "模型",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "视觉和音频通常要映射到隐空间提取语义，表征往往隐式、难以解释，模态之间存在语义鸿沟。",
+    "如何解决": "Qwen-SVG 以代码作为显式表征：用路径、渐变和变换动画描述图像与视频，用文本元素或路径排版文字和书法，用余弦系数和频段参数描述语音、音效和音乐，再由浏览器渲染、用 JavaScript 解码出声音。",
+    "效果怎样": "官方展示了同一份 SVG 代码生成的喝茶对白，包含角色动作、字幕与声音；一个音频样例由 <mark class=\"note-card-hl\">107 行</mark>代码重建出 73,168 个采样点。文中没有给出基准分数。",
+    "洞察与启发": "把多模态内容写成可读、可编辑的代码，让生成结果可以按结构定位和修改，而不只是看像素是否逼真。",
+    "相关工作": "上一期千问已介绍过 Qwen-SVG；百度同期也把 Unlimited SVG 模型上线千帆。"
+  }
+}

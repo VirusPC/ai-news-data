@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547496&idx=1&sn=47f2f41ebbc8c3d4630e9c8449c2d5f4",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzaxndewnjk5oq-mid-2650547496-idx-1-sn-47f2f41ebbc8c3d4630e9c8449c2d5f4.json",
+  "title": "我的本地个人助理实践：Super-Agent 从理论到落地",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547496&idx=1&sn=47f2f41ebbc8c3d4630e9c8449c2d5f4",
+  "lede": "大淘宝一位工程师记录本地个人助理 <mark class=\"note-card-hl\">Super-Agent</mark> 的落地过程，把助理 Bot 概括为提示词、定时任务和知识库三部分，以自己为中心横向汇总全局上下文。",
+  "category": "实践",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "日常大部分沟通在钉钉群聊、待办和会议里，对云端 Agent 几乎是黑盒；很多杂事落不到研发项目管理平台的需求维度；同时推进三四个以上需求后，人要在多个会话间切换，成为瓶颈。",
+    "如何解决": "系统采用 Router/Worker 双层架构和两级过滤，计划从年度 OKR 拆到每日最关键的几件事；多源信息先由脚本做确定性过滤，再由模型做语义判断；知识库坚持使用纯 Markdown 加库外索引，并按任务特征对模型分层路由。",
+    "效果怎样": "作者称这套助理在 2026 年 10 月底到 11 月稳定进入真实日常，覆盖计划拆解、多源信息去噪推送、任务管理、日终沉淀和周五自动复盘。没有给出整体量化效果；文中一次实测里，模型默认写了 6,400 多字符的汇报，加入对齐提示词后压回 640 字符。",
+    "洞察与启发": "写代码变快之后，人的负担转移到在多个 Agent 之间传递信息和审核结果，个人助理的价值在于替人收拢上下文。",
+    "相关工作": "字节跳动的 OpenViking 团队协作文章也在解决 Agent 之间上下文分散、需要人工转述的问题。"
+  }
+}

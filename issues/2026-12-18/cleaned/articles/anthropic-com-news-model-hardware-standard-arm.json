@@ -1,0 +1,10 @@
+{
+  "id": "https://www.anthropic.com/news/model-hardware-standard-arm",
+  "title": "Advancing the Model Hardware Standard with Arm",
+  "date": "2026-12-16",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://www.anthropic.com/news",
+  "text": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
+}

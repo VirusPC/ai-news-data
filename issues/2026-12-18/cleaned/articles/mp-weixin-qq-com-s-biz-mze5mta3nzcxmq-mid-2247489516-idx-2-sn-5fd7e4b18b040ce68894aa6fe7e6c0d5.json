@@ -1,0 +1,10 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489516&idx=2&sn=5fd7e4b18b040ce68894aa6fe7e6c0d5",
+  "title": "MiniMax 自部署 DeepSeek V4.1 Flash 1214 正式上线",
+  "date": "2026-12-14",
+  "source": "raw/articles/feeds.json",
+  "publisher": "MiniMax",
+  "category": "博客",
+  "url": "https://www.minimax.io/blog",
+  "text": "MiniMax 2026-12-15 07:04 上海 DeepSeek-V4.1-Flash-1214 发布当日，MiniMax 已于 Day 0 第一时间完成自建集群自部署，并面向全量用户正式上线；即日起，除 MiniMax 官方订阅全档位外，开放平台按量付费（Pay-as-you-go）API 调用也同步正式开放。 在 DeepInfer 开源推理引擎基础上，我们针对 DeepSeek Flash 模型的 Agent 真实负载，对细粒度动态验证（Dynamic Verify）、底层算子和运行时开销均进行了深度优化。 同卡同负载下 Prefill 吞吐提升 5%、Decode 吞吐提升 15%，在 1214 版本大幅增强的并行工具调用（Parallel Tool Calls）、终端编码与 Computer Use 场景下，提供高并发、低延迟的稳定推理体验。 全量实例均采用 1214 满血原版权重部署，投机解码与算子优化严格保持数值与输出分布无损，评测表现与官方基线对齐。 使用方式： MiniMax 官方订阅：全订阅档位开放，额外提供数倍用量倍率 MiniMax Code：https://code.minimax.cn M Plan：https://www.minimax.cn/m-plan MiniMax 开放平台：对齐 DeepSeek 官方刊例价，闲时享五折 API：https://platform.minimax.cn/docs/guides/models-intro Intelligence with Everyone. 跳转微信打开"
+}

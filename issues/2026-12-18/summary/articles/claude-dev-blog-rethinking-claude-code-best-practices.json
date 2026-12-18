@@ -1,0 +1,16 @@
+{
+  "id": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+  "source": "cleaned/articles/claude-dev-blog-rethinking-claude-code-best-practices.json",
+  "title": "Rethinking Claude Code best practices",
+  "link": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+  "lede": "Anthropic 总结 Claude Code 最佳实践的变化：重点从怎么写提示词，转向如何配置<mark class=\"note-card-hl\">长时间运行会话</mark>的引导、审批、检查和编排。",
+  "category": "实践",
+  "company": "Anthropic",
+  "sections": {
+    "解决什么问题": "模型已经能连续工作数小时，开发者同时运行很多会话，过去靠人逐步批准命令、检查输出的做法不再可行。",
+    "如何解决": "文章分引导、审批、检查、编排四部分：删掉 CLAUDE.md 里过时或过度强调的指令，可用 /doctor prompt-audit 找出；让 auto mode 审批命令，对不可撤销的操作设置 deny 规则并在沙箱中运行；把必须通过的检查放进 hook 和 CI；让一个会话启动其他会话。",
+    "效果怎样": "文章给出了可直接复制的示例提示词和一个一键完成全部配置的提示词，没有给出量化效果数据。",
+    "洞察与启发": "人退出执行环节后，引导、审批和检查必须交给模型、harness 或运行环境，配置本身成了新的提示词。",
+    "相关工作": "Kiro 的 Approve for me 和 validation agent 也在处理审批与验证如何交给系统的问题。"
+  }
+}

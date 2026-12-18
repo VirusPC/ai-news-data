@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525800&idx=1&sn=9731a7d405366681edb38dddaeee59ac",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzi1mzyzmje0mq-mid-2247525800-idx-1-sn-9731a7d405366681edb38dddaeee59ac.json",
+  "title": "Seed for Seed 背后的 Agent 底座：字节跳动机器学习平台的 Agentic 重构实践",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525800&idx=1&sn=9731a7d405366681edb38dddaeee59ac",
+  "lede": "字节跳动介绍把机器学习平台重构为面向 Agent 的基础设施，以平台内原生智能体 <mark class=\"note-card-hl\">Mojo</mark> 为核心，支撑 Seed for Seed 的模型研发闭环。",
+  "category": "架构",
+  "company": "字节",
+  "sections": {
+    "解决什么问题": "通用 Agent 从空白对话框开始，需要用户自己贴背景和报错；盯一个持续十几个小时的训练任务时，靠模型定时轮询会让上下文被无效查询填满，也容易提前退出。",
+    "如何解决": "平台把用户在控制台上的操作抽象为资源信号注入事件总线，让 Mojo 承接现场；用事件驱动架构按外部信号唤醒 Agent；把平台能力收敛为统一 CLI 和领域 Skills，让 Agent 在沙箱里用管道组合命令；并把线上真实问题连同平台状态冻结为离线快照，由无人值守流水线构题并校验。",
+    "效果怎样": "文章说明只有经自动化测试确认环境可复现、答案可验证、难度有区分度的题目才会入库，用于评测和训练。没有给出整体量化效果数据。",
+    "洞察与启发": "平台面向 Agent 改造的重点，是让 Agent 知道何时醒来、能可靠地操作平台，并把真实问题沉淀成可复现的评测环境。",
+    "相关工作": "LangChain 改造常驻 Agent 的文章也使用 Harbor 沙箱从固定快照恢复环境来做评测。"
+  }
+}

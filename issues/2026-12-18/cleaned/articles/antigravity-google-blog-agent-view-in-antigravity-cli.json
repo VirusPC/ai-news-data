@@ -1,0 +1,10 @@
+{
+  "id": "https://antigravity.google/blog/agent-view-in-antigravity-cli",
+  "title": "Introducing Agent View in Antigravity CLI",
+  "date": "2026-12-17",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Google",
+  "category": "博客",
+  "url": "https://antigravity.google/blog",
+  "text": "If you use the Antigravity CLI (agy) every day, you probably run multiple agents in parallel across repositories, branches, and SSH hosts."
+}

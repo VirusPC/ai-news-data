@@ -1,0 +1,10 @@
+{
+  "id": "https://openai.com/index/meet-skydive",
+  "title": "Meet Skydive",
+  "date": "2026-12-14",
+  "source": "raw/articles/feeds.json",
+  "publisher": "OpenAI",
+  "category": "博客",
+  "url": "https://openai.com/news/",
+  "text": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+}

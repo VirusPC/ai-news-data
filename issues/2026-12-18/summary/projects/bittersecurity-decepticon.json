@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/BitterSecurity/Decepticon",
+  "source": "cleaned/projects/bittersecurity-decepticon.json",
+  "title": "Decepticon",
+  "link": "https://github.com/BitterSecurity/Decepticon",
+  "lede": "Decepticon 是开源的<mark class=\"note-card-hl\">自动化红队</mark> Agent，读取作战计划后自主推进目标，本周周榜排在第 2。",
+  "category": "开源",
+  "company": "BitterSecurity",
+  "purpose": "面向红队的自主攻击 Agent，通过终端 CLI 和 Docker Compose 部署，在隔离的 Kali Linux 沙箱中运行命令。",
+  "change": "本周周榜第 2，上周未入选本期项目；窗口结束日及之前最近的 Release 发布于 2026-10-28。",
+  "sections": {
+    "解决什么问题": "许多 AI 安全工具只做勾选式扫描，难以操作真实的交互式攻击工具，也缺少把攻击过程与管理环境隔开的机制。",
+    "如何解决": "Decepticon 读取 OPPLAN 并沿可行路径推进目标；每条命令都在持久的 tmux 会话中运行并自动检测提示符，因此工具进入交互式提示后 Agent 可以继续发送命令。所有命令在专用网络上的 Kali Linux 沙箱中运行，与管理平面分开，由 LangGraph 通过 Docker socket 驱动。",
+    "效果怎样": "项目计划中的 Offensive Vaccine 循环将通过攻击、防御、验证的周期，把发现转化为防御改进。。清洗时核验到 <mark class=\"note-card-hl\">19203</mark> stars。",
+    "洞察与启发": "让 Agent 做攻防测试时，能否操作交互式工具和隔离执行环境，比单次扫描能力更关键。",
+    "相关工作": "本周 Anthropic 发布了关于在 AI 转型中让防御方获得优势的文章，攻防自动化是同期受到关注的方向。"
+  },
+  "stars": 19203,
+  "license": "Apache-2.0"
+}

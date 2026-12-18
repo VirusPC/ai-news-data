@@ -1,0 +1,72 @@
+{
+  "id": "DeepSeek V4.1 Flash 1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "release_url": "https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&mid=2247486010&idx=1&sn=3ee99b7f429f8da832433dd49cc7b9aa",
+  "openrouter_slug": "deepseek/deepseek-v4.1-flash-1214",
+  "released": "2026-12-14",
+  "price": {
+    "input": 0.3,
+    "output": 1.2,
+    "unit": "USD per million tokens",
+    "source": "openrouter_official_provider",
+    "source_url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
+    "provider": "DeepSeek",
+    "source_quote": "DeepSeek 官方发布原文未写 API 单价；OpenRouter 官方提供商 DeepSeek（tag deepseek）端点 pricing：prompt 0.0000003、completion 0.0000012 USD/token（2026-12-18 09:31 Asia/Shanghai 读取）。",
+    "rank": 48,
+    "rank_of": 172,
+    "rank_metric": "blended_input_plus_3_output_over_4",
+    "rank_source": "artificial_analysis",
+    "rank_value": 0.975,
+    "rank_variant": "DeepSeek V4.1 Flash 1214 (Max)"
+  },
+  "speed": {
+    "latency_s": null,
+    "throughput_tps": null,
+    "source": "openrouter_official_standard",
+    "note": "本期 OpenRouter 官方端点目录中 deepseek/deepseek-v4.1-flash-1214 没有官方标准档延迟与吞吐，速度暂无。",
+    "rank": null,
+    "rank_of": null,
+    "rank_metric": "latency_p50_s",
+    "rank_source": "openrouter_official_standard"
+  },
+  "aa": {
+    "intelligence_index": 41,
+    "rank": 63,
+    "rank_of": 191,
+    "variant": "DeepSeek V4.1 Flash 1214 (Max)",
+    "aa_slug": "deepseek-v4-1-flash",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 804,
+    "scored_models": 191,
+    "intelligence_index_version": 5,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-18T09:25:47+08:00",
+    "coding_index": null
+  },
+  "best_for": {
+    "text": "DeepSeek V4.1 Flash 的进阶更新版本，强化自主使用电脑执行长程复杂任务的 CUA 能力，借助并行工具调用缩短端到端任务耗时，权重已在 Hugging Face 与 ModelScope 开源。",
+    "source": "release_article",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&mid=2247486010&idx=1&sn=3ee99b7f429f8da832433dd49cc7b9aa",
+    "source_quote": "V4.1-Flash-1214 在 Agent 能力全面提升的基础上，着重强化了模型自主使用电脑执行长程复杂任务的 CUA（Computer Use Agent）能力。"
+  },
+  "source": "raw/articles/feeds.json",
+  "publisher": "DeepSeek",
+  "category": "博客",
+  "url": "https://www.deepseek.com/",
+  "intelligence": {
+    "intelligence_index": 41,
+    "rank": 63,
+    "rank_of": 191,
+    "variant": "DeepSeek V4.1 Flash 1214 (Max)",
+    "aa_slug": "deepseek-v4-1-flash",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 804,
+    "scored_models": 191,
+    "intelligence_index_version": 5,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-18T09:25:47+08:00",
+    "coding_index": null
+  }
+}

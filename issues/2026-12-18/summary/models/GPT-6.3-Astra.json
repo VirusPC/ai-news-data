@@ -1,0 +1,37 @@
+{
+  "id": "GPT-6.3 Astra",
+  "source": "cleaned/models/GPT-6.3-Astra.json",
+  "title": "OpenAI 发布 GPT-6.3 Astra",
+  "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "lede": "OpenAI 发布新一代旗舰模型 <mark class=\"note-card-hl\">GPT-6.3 Astra</mark>，首次能直接感知声音和视频中的动作，并推出可长时间独立工作的 persistent mode。",
+  "price": {
+    "text": "API 价格与 GPT-6.2 Astra 相同，输入 <mark class=\"note-card-hl\">8</mark> 美元、输出 40 美元每百万 token。",
+    "rank": 147
+  },
+  "speed": {
+    "text": "OpenRouter 官方标准档延迟 <mark class=\"note-card-hl\">2.655 秒</mark>，吞吐 38 token/s。",
+    "rank": 37
+  },
+  "effect": {
+    "text": "64",
+    "rank": 2
+  },
+  "points": [
+    {
+      "label": "上线",
+      "text": "2026-12-11 发布，面向 ChatGPT Plus、Pro、Business、Edu 和 Enterprise 用户以及 API 推出，API 模型名为 gpt-6.3-astra。"
+    },
+    {
+      "label": "定位",
+      "text": "面向最难的编程、视觉设计和专业工作；音频和视频理解先在 ChatGPT 和 Codex 中推出，开发者也可以通过 Responses API 和 Agents API 使用。"
+    },
+    {
+      "label": "成绩",
+      "text": "官方称在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，单任务成本为 Fable 的十分之一；persistent mode 在一组数学研究难题上得分 <mark class=\"note-card-hl\">78.5%</mark>，max effort 为 67.3%。"
+    },
+    {
+      "label": "实测",
+      "text": "本期 Artificial Analysis 智力指数为 64，在 191 个有分数的模型中排第 <mark class=\"note-card-hl\">2</mark>；按混合价在 172 个模型中排第 147，OpenRouter 官方标准档延迟在 48 个模型中排第 37。"
+    }
+  ]
+}

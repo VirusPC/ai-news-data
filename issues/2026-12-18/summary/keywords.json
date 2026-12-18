@@ -1,0 +1,93 @@
+{
+  "keywords": [
+    {
+      "name": "一步到位",
+      "weight": 2.2,
+      "targets": [
+        "https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&mid=2247486010&idx=1&sn=3ee99b7f429f8da832433dd49cc7b9aa",
+        "DeepSeek V4.1 Flash 1214"
+      ],
+      "theme": true
+    },
+    {
+      "name": "常驻 Agent 工程",
+      "weight": 5,
+      "targets": [
+        "https://blog.qoder.com/qoder-bot-engineering",
+        "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+        "https://devin.ai/blog/outcomes-and-budgets",
+        "https://blog.qoder.com/qoder-cloud-agents-serverless-sandbox",
+        "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513122&idx=1&sn=f01df2579975e6d8e7222a7e8df93758"
+      ]
+    },
+    {
+      "name": "上下文与配置治理",
+      "weight": 5,
+      "targets": [
+        "https://github.com/mksglu/context-mode",
+        "https://github.com/MiniMax-AI/minimax-code",
+        "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+        "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525800&idx=2&sn=536c0ddc6d3a9daad2b15b60016f00f4",
+        "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812203&idx=1&sn=2fbb49798d509f56c8b169787ce5d02d"
+      ]
+    },
+    {
+      "name": "验证与信任",
+      "weight": 5,
+      "targets": [
+        "https://kiro.dev/blog/validation-agent",
+        "https://coderabbit.ai/blog/coding-agents-grade-their-own-homework",
+        "https://coderabbit.ai/blog/engineering-for-autonomous-shipping",
+        "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+        "https://kiro.dev/blog/memory-evals"
+      ]
+    },
+    {
+      "name": "长时间自主执行",
+      "weight": 5,
+      "targets": [
+        "GPT-6.3 Astra",
+        "DeepSeek V4.1 Flash 1214"
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astra",
+      "weight": 5,
+      "targets": [
+        "https://coderabbit.ai/blog/gpt-6-3-astra-code-review",
+        "https://openai.com/index/introducing-gpt-6-3-astra",
+        "https://research.meta.ai/blog/muse-realtime-voice",
+        "GPT-6.3 Astra",
+        "Artificial Analysis GPT-6.3 Astra (Max)",
+        "Artificial Analysis GPT-6.3 Astra (Persistent)",
+        "Artificial Analysis GPT-6.3 Astra (Xhigh)",
+        "Artificial Analysis GPT-6.3 Astra (High)",
+        "LLM Arena GPT-6.3 Astra (Max)"
+      ]
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "weight": 3,
+      "targets": [
+        "https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&mid=2247486010&idx=1&sn=3ee99b7f429f8da832433dd49cc7b9aa",
+        "DeepSeek V4.1 Flash 1214",
+        "OpenRouter 本周用量 DeepSeek V4.1 Flash 1214"
+      ]
+    },
+    {
+      "name": "自主执行",
+      "weight": 2.2,
+      "targets": [
+        "https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&mid=2247486010&idx=1&sn=3ee99b7f429f8da832433dd49cc7b9aa",
+        "DeepSeek V4.1 Flash 1214"
+      ]
+    },
+    {
+      "name": "Muse Realtime Voice",
+      "weight": 1.4,
+      "targets": [
+        "https://research.meta.ai/blog/muse-realtime-voice"
+      ]
+    }
+  ]
+}

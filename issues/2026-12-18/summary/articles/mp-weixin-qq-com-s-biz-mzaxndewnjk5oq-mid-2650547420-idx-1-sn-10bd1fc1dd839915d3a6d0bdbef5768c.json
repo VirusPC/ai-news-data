@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547420&idx=1&sn=10bd1fc1dd839915d3a6d0bdbef5768c",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzaxndewnjk5oq-mid-2650547420-idx-1-sn-10bd1fc1dd839915d3a6d0bdbef5768c.json",
+  "title": "Skill 路由优化实战：基于真实业务请求的 description 自进化",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547420&idx=1&sn=10bd1fc1dd839915d3a6d0bdbef5768c",
+  "lede": "大淘宝分享一套优化 Agent <mark class=\"note-card-hl\">Skill 路由</mark> 的闭环方法：先归因分析，再定向改写 Skill 的 description，然后回归验证并沉淀经验。",
+  "category": "实践",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "Agent 选错 Skill 时，常见做法是把错误请求交给模型直接修改 description 再重跑整批任务，这样很难回答为什么改这里、修改是否针对真正的冲突；完整业务执行还会把后续步骤的耗时带进优化。",
+    "如何解决": "作者用本地首路由回放缩短反馈周期：保留消息历史、模型调用和前置工具的循环，观察到第一次 Skill 或子 Agent 调用就停止；比较新旧简介时冻结题目、预期、模型和工具，只修改 description。迭代按归因与优化方向、改写、回归验证、经验沉淀组织，并写清相邻能力的交付目的来区分边界。",
+    "效果怎样": "最终选定的候选在 34 条开发请求上命中 31 条，准确率为 <mark class=\"note-card-hl\">91.18%</mark>；文章说明这是开发集选优结果，尚不能代表未见请求或线上完整任务的成功率。",
+    "洞察与启发": "优化提示词也需要像改代码一样有归因、对照实验和回归验证，否则很难知道一次修改是否真的有效。",
+    "相关工作": "Kiro 的 memory evals 同样强调用对照方式比较改动前后的效果。"
+  }
+}

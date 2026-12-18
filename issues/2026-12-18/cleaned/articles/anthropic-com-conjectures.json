@@ -1,0 +1,10 @@
+{
+  "id": "https://www.anthropic.com/conjectures",
+  "title": "Introducing Claude Conjectures",
+  "date": "2026-12-17",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://www.anthropic.com/news",
+  "text": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them."
+}

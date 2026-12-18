@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
+  "title": "Introducing Polly: Your AI Agent Engineer",
+  "date": "2026-12-15",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "Meet Polly, your AI agent engineer in LangSmith. Debug traces, analyze conversations, and optimize prompts to ship better agents faster."
+}

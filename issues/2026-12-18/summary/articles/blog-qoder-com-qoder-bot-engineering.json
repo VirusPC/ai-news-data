@@ -1,0 +1,16 @@
+{
+  "id": "https://blog.qoder.com/qoder-bot-engineering",
+  "source": "cleaned/articles/blog-qoder-com-qoder-bot-engineering.json",
+  "title": "Not another chatbox: the engineering behind Qoder Bot, an agent that works the night shift",
+  "link": "https://blog.qoder.com/qoder-bot-engineering",
+  "lede": "Qoder 介绍 Qoder Bot 如何在用户离开后继续工作，涉及三层架构、持久检查点、上下文预算和分级审批。",
+  "category": "架构",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "交给 Agent 的工作可能跨越一夜，期间要读代码、跑测试、查看讨论，并在用户睡觉时继续接收消息，这无法放进一次对话，需要有东西持续值班。",
+    "如何解决": "文章把开发者与 AI 的协作分为四个阶段，第四阶段是拥有自己的执行环境和记忆、在用户离开时继续工作的 Agent；交互也从每一步等待确认，变成用户给出目标，Agent 规划、拆分、并行执行，并接受中途纠正。",
+    "效果怎样": "文章用一个登录超时问题作为例子：傍晚交给 Qoder Bot，第二天早上得到超时路径、复现方法、修复内容和一个需要用户决定的问题。没有给出量化数据。",
+    "洞察与启发": "常驻 Agent 的价值在于汇报结果而不是过程，能自己决定的事自己决定，属于用户的决定再以问题的形式交回。",
+    "相关工作": "LangChain 把 LangSmith Chat 改造成常驻 Agent 的文章，也在讨论围绕目标持续工作的 Agent 如何设计。"
+  }
+}

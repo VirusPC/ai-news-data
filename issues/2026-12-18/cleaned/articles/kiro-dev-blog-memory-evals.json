@@ -1,0 +1,10 @@
+{
+  "id": "https://kiro.dev/blog/memory-evals",
+  "title": "Kiro memory evals: improving real-world agent performance while saving tokens",
+  "date": "2026-12-16",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Kiro",
+  "category": "博客",
+  "url": "https://kiro.dev/blog/",
+  "text": "Kiro recently launched memory in the IDE and CLI. With memory synced across clients, Kiro now remembers how you like to work, a repo’s commands and conventions, your corrections, what it learned while debugging, and the approaches you have already ruled out, and it brings that context into later sessions (see the memory docs). Knowing whether memory works is not straightforward, and it matters because a memory shapes every later session it is loaded into. A good memory saves the user from repeating a correction. A wrong or stale one repeats the same mistake until someone notices, and every memory adds cost. Benchmarks for agent memory exist, but they don’t always reflect real user needs and live traffic. In this post, we describe the evaluation framework we built for Kiro memory, and how each eval picks up where the previous one leaves off."
+}

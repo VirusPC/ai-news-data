@@ -1,0 +1,36 @@
+{
+  "gaps": [
+    {
+      "path": "projects/mksglu-context-mode.json#license",
+      "reason": "mksglu/context-mode 的 GitHub 仓库没有可识别的 SPDX 许可，license 留空。"
+    },
+    {
+      "path": "projects/nousresearch-hermes-agent.json#license",
+      "reason": "NousResearch/hermes-agent 的 GitHub 仓库没有可识别的 SPDX 许可，license 留空。"
+    },
+    {
+      "path": "projects/rindig-icm-architect.json#released",
+      "reason": "RinDig/icm-architect 在窗口结束日 2026-12-17 及之前没有可核验的 GitHub Release，released 留空，不把仓库创建日或窗口之后的发布写成当期发布。"
+    },
+    {
+      "path": "projects/openai-plugins.json#released",
+      "reason": "openai/plugins 在窗口结束日 2026-12-17 及之前没有可核验的 GitHub Release，released 留空，不把仓库创建日或窗口之后的发布写成当期发布。"
+    },
+    {
+      "path": "projects/openai-plugins.json#license",
+      "reason": "openai/plugins 的 GitHub 仓库没有可识别的 SPDX 许可，license 留空。"
+    },
+    {
+      "path": "models/DeepSeek-V4.1-Flash-1214.json#price",
+      "reason": "DeepSeek 官方发布原文未写 API 单价，价格按规则改用 OpenRouter 官方提供商 DeepSeek 端点（0.3/1.2 USD 每百万 token），该端点响应不在 raw/ 快照内，来源 URL 记在条目里。"
+    },
+    {
+      "path": "models/DeepSeek-V4.1-Flash-1214.json#speed",
+      "reason": "本期 raw/models/openrouter-official-endpoints.json 中 deepseek/deepseek-v4.1-flash-1214 没有官方标准档延迟与吞吐，速度与速度名次留空。"
+    },
+    {
+      "path": "models/Mistral-5-Flash.json",
+      "reason": "Artificial Analysis 记录 Mistral 5 Flash 与 Mistral 5 Nano 于 2026-12-17 发布，但 Mistral 不在订阅 OPML 中，本期 raw/ 没有官方发布原文；按 Skill 不能手写发布方，本期不出模型条目。"
+    }
+  ]
+}

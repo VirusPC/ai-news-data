@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812203&idx=1&sn=2fbb49798d509f56c8b169787ce5d02d",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mjm5odywmji2ma-mid-2649812203-idx-1-sn-2fbb49798d509f56c8b169787ce5d02d.json",
+  "title": "模型够聪明了，Agent 为什么还在答错数？",
+  "link": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812203&idx=1&sn=2fbb49798d509f56c8b169787ce5d02d",
+  "lede": "腾讯分析业务数据 Agent 答错数的原因，认为问题多在组织知识层，并提出用<mark class=\"note-card-hl\">知识原子</mark>作为最小知识单元来补齐依据。",
+  "category": "架构",
+  "company": "腾讯",
+  "sections": {
+    "解决什么问题": "Agent 答错业务数字，常常不是模型不够聪明，而是记不全、对不齐、连不上、找不准、跟不上：口径没有统一写下，概念和数据表之间缺少连接，知识过期也无人维护。",
+    "如何解决": "文章比较了文档 RAG、更强模型与长上下文、Palantir 本体和 LLM Wiki 等方案，认为组织知识层既要像本体一样结构化、有唯一真源并与数据连通，又要像 wiki 一样轻、由各领域负责人维护，并保留让模型顺着关系联想的空间；承载这三点的最小单元就是知识原子。",
+    "效果怎样": "文章以定性分析为主，说明结构化但固定的本体成本高、会限制模型，而轻量的 wiki 会把互相冲突的说法综合掉。没有给出量化效果数据。",
+    "洞察与启发": "提升业务 Agent 准确性的关键，可能不在换更强的模型，而在把业务口径和数据之间的关系整理成模型可用的知识。",
+    "相关工作": "字节跳动的 OpenViking 也在把团队资料整理成 Agent 可共享、可检索的上下文。"
+  }
+}

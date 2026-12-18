@@ -1,0 +1,16 @@
+{
+  "id": "https://devin.ai/blog/neon-vs-opus",
+  "source": "cleaned/articles/devin-ai-blog-neon-vs-opus.json",
+  "title": "Neon vs Opus: we measured what benchmarks can’t tell you",
+  "link": "https://devin.ai/blog/neon-vs-opus",
+  "lede": "Cognition 把一部分真实 Devin 会话随机路由给 Gemini 4 Neon 和 Opus 5.5，发现两者写代码的能力相近，差异主要来自模型<mark class=\"note-card-hl\">与用户协作的方式</mark>。",
+  "category": "实践",
+  "company": "Cognition",
+  "sections": {
+    "解决什么问题": "Gemini 4 Neon 和 Opus 5.5 在编程基准上分数相近，但很多用户反馈使用 Neon 的体验更好，基准分数解释不了这种差别。",
+    "如何解决": "Cognition 把原本会交给 Opus 的非企业 Devin 会话的一部分随机分给 Neon，并随着信心增加提高比例；每个会话都计算完成度、用户纠正、超出范围、外部阻塞等信号，其中一部分由 LLM judge 自动评分。",
+    "效果怎样": "与 Opus 相比，Neon 会话中明确表达不满的比例下降 9.4%，用户纠正下降 7.5%，超出范围的投诉下降 22.1%，任务完成上升 4.8%，PR 被合并的会话上升 <mark class=\"note-card-hl\">4.4%</mark>；但 PR 打开后的合并率和彻底失败的比例两个模型相同。",
+    "洞察与启发": "基准衡量的是代码写得对不对，用户感受到的差别可能来自模型是否守住范围、能否越过阻塞并持续同步进展。",
+    "相关工作": "Kiro 的 memory evals 也强调离线基准之外还要用真实使用数据评估 Agent。"
+  }
+}

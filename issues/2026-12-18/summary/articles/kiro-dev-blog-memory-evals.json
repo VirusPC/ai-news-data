@@ -1,0 +1,16 @@
+{
+  "id": "https://kiro.dev/blog/memory-evals",
+  "source": "cleaned/articles/kiro-dev-blog-memory-evals.json",
+  "title": "Kiro memory evals: improving real-world agent performance while saving tokens",
+  "link": "https://kiro.dev/blog/memory-evals",
+  "lede": "Kiro 介绍评估 Agent 记忆的六层评测框架，从离线基准逐步过渡到内部用户的真实会话指标，衡量记忆能否让任务完成更多、用户介入更少、总消耗更少。",
+  "category": "实践",
+  "company": "Kiro",
+  "sections": {
+    "解决什么问题": "记忆会影响之后每一个加载它的会话，好的记忆省去用户重复纠正，错误或过时的记忆会反复造成同样的错误，而且每条记忆都有成本；现有记忆基准不一定反映真实需求和线上流量。",
+    "如何解决": "Kiro 依次使用离线基准、内部重度用户审计记忆、用模拟用户跑困难场景的记忆清单、端到端 bug bash、内部用户调查和上线后的线上指标，每一层都比前一层更接近真实使用，并把学到的反馈送回下一轮改进。",
+    "效果怎样": "在 Svelte 仓库 46 个任务的 SWE-Bench-CL 风格序列上，开启记忆后解决 27 个任务，关闭时为 24 个，消耗 212 credits，关闭时为 264，约少 <mark class=\"note-card-hl\">20%</mark>；在 MigrationBench 和 RepoTransBench 上，记忆分别让通过率提高 4 和 9 个百分点。",
+    "洞察与启发": "评估一项会长期影响后续会话的能力，需要把受控实验和真实使用数据串成一条证据链。",
+    "相关工作": "Cognition 的 Neon vs Opus 一文也用真实会话信号补充基准，衡量用户实际感受到的差异。"
+  }
+}

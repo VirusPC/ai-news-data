@@ -1,0 +1,10 @@
+{
+  "id": "https://kiro.dev/blog/kmux-and-themes",
+  "title": "Introducing kmux and themes in Kiro CLI",
+  "date": "2026-12-17",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Kiro",
+  "category": "博客",
+  "url": "https://kiro.dev/blog/",
+  "text": "You start the day with one Kiro CLI session fixing a failing test. By lunch, you have four. One is refactoring a module, one is writing docs, one is reviewing a teammate’s code, and one has been waiting a few minutes for your approval. You only find out when you click on its tab. In most terminals, every tab looks the same whether a session is busy, finished or waiting, so the more sessions you run, the more time you spend checking on them."
+}
