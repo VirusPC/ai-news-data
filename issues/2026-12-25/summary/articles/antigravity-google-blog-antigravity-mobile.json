@@ -1,0 +1,16 @@
+{
+  "id": "https://antigravity.google/blog/antigravity-mobile",
+  "source": "cleaned/articles/antigravity-google-blog-antigravity-mobile.json",
+  "title": "Introducing Google Antigravity on Android and iOS",
+  "link": "https://antigravity.google/blog/antigravity-mobile",
+  "lede": "Google 将 <mark class=\"note-card-hl\">Antigravity</mark> 带到 Android 与 iOS 原生移动端，支持随时监控进度并实时引导远程或本地 Agent。",
+  "category": "产品",
+  "company": "Google",
+  "sections": {
+    "解决什么问题": "长程编程与异步 Agent 任务往往需要数十分钟甚至数小时执行，开发者离开桌面端后难以查看进展或及时介入审批。",
+    "如何解决": "Google 推出 Android 与 iOS 原生应用，把本地与远程构建会话接到手机端，允许开发者<mark class=\"note-card-hl\">实时观察进度</mark>并在关键节点下发指令引导 Agent。",
+    "效果怎样": "已作为原生移动应用登陆双端，订阅摘要未提供具体留存或使用时长数据。",
+    "洞察与启发": "当 Agent 走向异步与云端长程运行，移动端正成为人类监督、审批与轻量调度的自然入口。",
+    "相关工作": "同期 Cognition 也宣布 Devin 登陆 iOS，腾讯 WeClaw 同样支持手机端一句话触发云端长任务。"
+  }
+}

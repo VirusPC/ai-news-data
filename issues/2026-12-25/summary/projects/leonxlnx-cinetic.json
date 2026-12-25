@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/Leonxlnx/cinetic",
+  "source": "cleaned/projects/leonxlnx-cinetic.json",
+  "title": "cinetic",
+  "link": "https://github.com/Leonxlnx/cinetic",
+  "lede": "Cinetic v3 是面向 Coding Agent 的<mark class=\"note-card-hl\">动态设计技能</mark>与工作室，让 Agent 直接用代码生成发布影片与产品演示视频。",
+  "category": "开源",
+  "company": "Leonxlnx",
+  "purpose": "以代码驱动产品发布视频、功能演示与解说动画，向 Coding Agent 提供脚本编写、画面动效、踩点剪辑与导出校验工作流。",
+  "change": "本周 GitHub Trending 周榜第 1，上周未进榜；窗口结束日及之前最近的 Release 发布于 2026-12-16。",
+  "sections": {
+    "解决什么问题": "产品发布视频与动态演示通常依赖人工在非线性剪辑与动效软件中反复调整，开发者难以用代码版本化和复用画面。",
+    "如何解决": "Cinetic v3 以 Agent Skill 形式接入 Claude Code 等编程代理，结合 Remotion 与 Cinetic Studio，让 Agent 根据产品简报写脚本、生成<mark class=\"note-card-hl\">可编辑代码</mark>驱动的动画、按音乐卡点并校验导出成片。",
+    "效果怎样": "官方展示了一段由 Studio 生成的 60 秒 1080p60 发布影片，用户同时拿到成片和后续可改的代码；清洗时核验到 <mark class=\"note-card-hl\">12337</mark> stars。",
+    "洞察与启发": "当视频生成变成代码与技能组合，Coding Agent 就能跨界进入产品宣发和动态设计环节。",
+    "相关工作": "本期阿里技术关于视频 AI 站在 Coding Agent 十字路口的工程实践，同样把编程代理引入视频制作闭环。"
+  },
+  "stars": 12337,
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "https://github.com/0x4m4/hexstrike-ai",
+  "source": "raw/projects/github-trending.json",
+  "publisher": "GitHub",
+  "category": "GitHub Trending",
+  "url": "https://github.com/trending?since=weekly",
+  "released": null,
+  "license": "MIT",
+  "stars": 16724
+}

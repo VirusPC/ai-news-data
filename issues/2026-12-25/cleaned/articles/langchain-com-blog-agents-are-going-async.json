@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/agents-are-going-async",
+  "title": "Agents Are Going Async",
+  "date": "2026-12-20",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents."
+}

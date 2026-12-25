@@ -1,0 +1,10 @@
+{
+  "id": "https://github.com/sickn33/agentic-awesome-skills",
+  "source": "raw/projects/github-trending.json",
+  "publisher": "GitHub",
+  "category": "GitHub Trending",
+  "url": "https://github.com/trending?since=weekly",
+  "released": "2026-12-24",
+  "license": "MIT",
+  "stars": 54919
+}

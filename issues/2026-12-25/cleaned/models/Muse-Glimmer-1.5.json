@@ -1,0 +1,71 @@
+{
+  "id": "Muse Glimmer 1.5",
+  "name": "Muse Glimmer 1.5",
+  "release_url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "openrouter_slug": "meta/muse-glimmer-1.5",
+  "released": "2026-12-18",
+  "price": {
+    "input": 0.3,
+    "output": 1.2,
+    "unit": "USD per million tokens",
+    "source": "artificial_analysis",
+    "source_url": "https://artificialanalysis.ai/leaderboards/models",
+    "source_quote": "Meta 官方发布为本地开源权重（无官方 API 报价），美元参考单价取自本期 raw/models/aa-language-models.json（0.3/1.2 USD 每百万 token）。",
+    "rank": 32,
+    "rank_of": 110,
+    "rank_metric": "blended_input_plus_3_output_over_4",
+    "rank_source": "artificial_analysis",
+    "rank_value": 0.975,
+    "rank_variant": "Muse Glimmer 1.5 (Xhigh)"
+  },
+  "speed": {
+    "latency_s": null,
+    "throughput_tps": null,
+    "source": "openrouter_official_standard",
+    "note": "本期 OpenRouter 官方端点目录中 meta/muse-glimmer-1.5 没有官方标准档延迟与吞吐，速度暂无。",
+    "rank": null,
+    "rank_of": null,
+    "rank_metric": "latency_p50_s",
+    "rank_source": "openrouter_official_standard"
+  },
+  "aa": {
+    "intelligence_index": 31,
+    "rank": 75,
+    "rank_of": 111,
+    "variant": "Muse Glimmer 1.5 (Xhigh)",
+    "aa_slug": "muse-glimmer-1-5",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 827,
+    "scored_models": 111,
+    "intelligence_index_version": 5.1,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-25T09:26:26+08:00",
+    "coding_index": null
+  },
+  "best_for": {
+    "text": "Meta 开源的 300 亿参数稠密多模态本地 Agent 模型，可在单张消费级 GPU 的 Mac 或 PC 上运行，提供全精度与量化版本、DFlash-2 drafter 及开源 muse-inference 推理包。",
+    "source": "release_article",
+    "source_url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "source_quote": "a 30-billion-parameter dense multimodal language model that achieves best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU."
+  },
+  "source": "raw/models/aa-language-models.json",
+  "publisher": "Artificial Analysis",
+  "category": "模型榜单",
+  "url": "https://artificialanalysis.ai/leaderboards/models",
+  "intelligence": {
+    "intelligence_index": 31,
+    "rank": 75,
+    "rank_of": 111,
+    "variant": "Muse Glimmer 1.5 (Xhigh)",
+    "aa_slug": "muse-glimmer-1-5",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 827,
+    "scored_models": 111,
+    "intelligence_index_version": 5.1,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-25T09:26:26+08:00",
+    "coding_index": null
+  }
+}

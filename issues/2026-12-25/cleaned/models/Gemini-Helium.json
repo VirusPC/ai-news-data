@@ -1,0 +1,71 @@
+{
+  "id": "Gemini Helium",
+  "name": "Gemini Helium",
+  "release_url": "https://antigravity.google/blog/gemini-helium-in-google-antigravity",
+  "openrouter_slug": "google/gemini-helium",
+  "released": "2026-12-18",
+  "price": {
+    "input": 1.5,
+    "output": 7.5,
+    "unit": "USD per million tokens",
+    "source": "artificial_analysis",
+    "source_url": "https://artificialanalysis.ai/leaderboards/models",
+    "source_quote": "Antigravity 博客未列 API 单价，价格取自本期 raw/models/aa-language-models.json（1.5/7.5 USD 每百万 token）。",
+    "rank": 56,
+    "rank_of": 110,
+    "rank_metric": "blended_input_plus_3_output_over_4",
+    "rank_source": "artificial_analysis",
+    "rank_value": 6,
+    "rank_variant": "Gemini Helium (Xhigh)"
+  },
+  "speed": {
+    "latency_s": 2.27725,
+    "throughput_tps": 130.5,
+    "source": "openrouter_official_standard",
+    "note": "速度取自本期 OpenRouter 官方标准档端点 google/gemini-helium。",
+    "rank": 20,
+    "rank_of": 28,
+    "rank_metric": "latency_p50_s",
+    "rank_source": "openrouter_official_standard"
+  },
+  "aa": {
+    "intelligence_index": 55,
+    "rank": 17,
+    "rank_of": 111,
+    "variant": "Gemini Helium (Xhigh)",
+    "aa_slug": "gemini-helium",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 827,
+    "scored_models": 111,
+    "intelligence_index_version": 5.1,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-25T09:26:26+08:00",
+    "coding_index": null
+  },
+  "best_for": {
+    "text": "Google 高效率推理与编码模型，主打高频迭代、并行子 Agent 与 Orchestrator 执行器角色，提供 Low/Medium/High/Extra High 四档思考强度。",
+    "source": "release_article",
+    "source_url": "https://antigravity.google/blog/gemini-helium-in-google-antigravity",
+    "source_quote": "bringing best-in-class intelligence with speed and efficiency for high-frequency workflows and parallel subagent tasks."
+  },
+  "source": "raw/articles/feeds.json",
+  "publisher": "Google",
+  "category": "博客",
+  "url": "https://antigravity.google/blog",
+  "intelligence": {
+    "intelligence_index": 55,
+    "rank": 17,
+    "rank_of": 111,
+    "variant": "Gemini Helium (Xhigh)",
+    "aa_slug": "gemini-helium",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 827,
+    "scored_models": 111,
+    "intelligence_index_version": 5.1,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-25T09:26:26+08:00",
+    "coding_index": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "https://coderabbit.ai/blog/claude-opus-sonnet-5-6-code-review",
+  "source": "cleaned/articles/coderabbit-ai-blog-claude-opus-sonnet-5-6-code-review.json",
+  "title": "Claude Opus 5.6 and Sonnet 5.6 for code review: Low effort is the new xHigh",
+  "link": "https://coderabbit.ai/blog/claude-opus-sonnet-5-6-code-review",
+  "lede": "CodeRabbit 用自家代码审查基准实测 Claude 5.6 系列：即便设为 <mark class=\"note-card-hl\">Low 推理档位</mark>，缺陷召回率仍超过上代 5.5 的 xHigh。",
+  "category": "实践",
+  "company": "CodeRabbit",
+  "sections": {
+    "解决什么问题": "代码审查工具在 PR 高并发场景下常面临两难：调高推理档位延迟和成本飙升，调低档位又担心漏掉关键缺陷。",
+    "如何解决": "CodeRabbit 在真实 PR 审查 harness 上系统对比了 Claude Opus 5.6、Sonnet 5.6 与上代 5.5 及 OpenAI 模型在<mark class=\"note-card-hl\">不同推理努力档位</mark>下的缺陷召回与评论噪声权衡。",
+    "效果怎样": "两款 5.6 模型在 Low 档即可捕获约八成关键 Bug；Sonnet 5.6 Low 档已知问题召回率达 <mark class=\"note-card-hl\">70.3%</mark>，高于 Sonnet 5.5 xHigh 的 60.8%，但审查评论数量也随之增加。",
+    "洞察与启发": "新一代模型的低思考档位已足以覆盖多数高频代码审查，团队应把评估重心从单纯追高召回转向信噪比与延迟成本比。",
+    "相关工作": "本期模型进展收录了 Claude Opus 5.6 与 Sonnet 5.6 的完整发布与榜单表现。"
+  }
+}

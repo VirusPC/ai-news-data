@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link",
+  "title": "Agents that can pay: building Restock with Stripe's Link and Managed Agents",
+  "date": "2026-12-20",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe's Link over the Machine Payments Protocol."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812289&idx=1&sn=b452590bfc0dc45dcd47720af5193cb9",
+  "title": "从 Prompt 到 Agent Runtime：WeClaw 从零开始做Agent",
+  "link": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812289&idx=1&sn=b452590bfc0dc45dcd47720af5193cb9",
+  "lede": "腾讯复盘 <mark class=\"note-card-hl\">WeClaw</mark> 一年从聊天机器人演进为全天候云端 Agent Runtime 的工程取舍与踩坑实录。",
+  "category": "架构",
+  "company": "腾讯",
+  "sections": {
+    "解决什么问题": "将大模型推理优化等复杂长程工程任务交给 Agent 时，海量工具 Schema 注入、长任务中途崩溃及环境适配容易导致生产环境频频翻车。",
+    "如何解决": "团队在 C++ 体系中逆势采用 Python 加速迭代，放弃全量 Tool Schema 注入转向 <mark class=\"note-card-hl\">MCP 统一执行</mark>，并围绕 Harness 与 Runtime 构建长任务状态无损恢复机制，支持在云端自主完成调研、部署与压测。",
+    "效果怎样": "过去需工程师盯盘数周的推理吞吐优化任务，现可在手机端发一句话交由 WeClaw 在云端持续推进，文章未披露统一线上成功率统计。",
+    "洞察与启发": "业务 Agent 屡屡翻车往往不是模型不够强，而是缺少面向长程执行的 Runtime 状态管理与精简工具面。",
+    "相关工作": "本期字节跳动火山引擎也从存储层探讨了云端 Agent 沙箱回收与状态接续问题。"
+  },
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mjm5odywmji2ma-mid-2649812289-idx-1-sn-b452590bfc0dc45dcd47720af5193cb9.json"
+}

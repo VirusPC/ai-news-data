@@ -1,0 +1,71 @@
+{
+  "id": "Claude Sonnet 5.6",
+  "name": "Claude Sonnet 5.6",
+  "release_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "openrouter_slug": "anthropic/claude-sonnet-5.6",
+  "released": "2026-12-21",
+  "price": {
+    "input": 2,
+    "output": 10,
+    "unit": "USD per million tokens",
+    "source": "release_article",
+    "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "source_quote": "Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens",
+    "rank": 65,
+    "rank_of": 110,
+    "rank_metric": "blended_input_plus_3_output_over_4",
+    "rank_source": "artificial_analysis",
+    "rank_value": 8,
+    "rank_variant": "Claude Sonnet 5.6 (Max, Default Fallback)"
+  },
+  "speed": {
+    "latency_s": 2.253,
+    "throughput_tps": 115,
+    "source": "openrouter_official_standard",
+    "note": "速度取自本期 OpenRouter 官方标准档端点 anthropic/claude-sonnet-5.6。",
+    "rank": 19,
+    "rank_of": 28,
+    "rank_metric": "latency_p50_s",
+    "rank_source": "openrouter_official_standard"
+  },
+  "aa": {
+    "intelligence_index": 59,
+    "rank": 7,
+    "rank_of": 111,
+    "variant": "Claude Sonnet 5.6 (Max, Default Fallback)",
+    "aa_slug": "claude-sonnet-5-6",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 827,
+    "scored_models": 111,
+    "intelligence_index_version": 5.1,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-25T09:26:26+08:00",
+    "coding_index": null
+  },
+  "best_for": {
+    "text": "Anthropic 面向高频日常开发、报告撰写、代码审查与问题修复的主力模型，已设为 claude.ai 免费版默认模型，性价比与日常稳定性显著提升。",
+    "source": "release_article",
+    "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "source_quote": "Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes."
+  },
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://www.anthropic.com/news",
+  "intelligence": {
+    "intelligence_index": 59,
+    "rank": 7,
+    "rank_of": 111,
+    "variant": "Claude Sonnet 5.6 (Max, Default Fallback)",
+    "aa_slug": "claude-sonnet-5-6",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 827,
+    "scored_models": 111,
+    "intelligence_index_version": 5.1,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-25T09:26:26+08:00",
+    "coding_index": null
+  }
+}

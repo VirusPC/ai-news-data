@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+  "title": "Everything You Need to Take an Agent to Production",
+  "date": "2026-12-23",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for."
+}

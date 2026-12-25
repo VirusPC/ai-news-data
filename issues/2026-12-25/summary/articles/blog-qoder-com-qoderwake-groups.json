@@ -1,0 +1,16 @@
+{
+  "id": "https://blog.qoder.com/qoderwake-groups",
+  "source": "cleaned/articles/blog-qoder-com-qoderwake-groups.json",
+  "title": "Stop Being the Go-Between for AI: Human-Agent Teamwork with QoderWake Groups",
+  "link": "https://blog.qoder.com/qoderwake-groups",
+  "lede": "Qoder 推出 <mark class=\"note-card-hl\">QoderWake Groups</mark>，把人与多个数字员工放进同一群聊空间，以角色委派和产物交接取代人工来回传话。",
+  "category": "产品",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "团队成员各自在私聊窗口调用不同 AI 工具时，人被迫沦为在多个 Agent 之间复制上下文与结果的中转站。",
+    "如何解决": "QoderWake Groups 引入基于角色的委派机制、<mark class=\"note-card-hl\">产物驱动交接</mark>与目标完成判定，让人类成员与具备不同职责的数字员工在同一群聊上下文中直接协作推进任务。",
+    "效果怎样": "文章通过三个真实业务协作案例展示了群组化人机协同流程，未给出统一量化提效比例。",
+    "洞察与启发": "多 Agent 产品的下一阶段不是堆砌更多单兵助手，而是把人与 Agent 纳入同一协作面减少上下文搬运。",
+    "相关工作": "同期 Qoder 还发布了 Qoder Fast 用户先建交互界面的实践总结，探索轻量化人机协作形态。"
+  }
+}

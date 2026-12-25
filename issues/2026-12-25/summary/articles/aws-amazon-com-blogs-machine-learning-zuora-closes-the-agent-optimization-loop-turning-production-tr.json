@@ -1,0 +1,16 @@
+{
+  "id": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+  "source": "cleaned/articles/aws-amazon-com-blogs-machine-learning-zuora-closes-the-agent-optimization-loop-turning-production-tr.json",
+  "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+  "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+  "lede": "Zuora 与 AWS 展示如何用生产轨迹搭建可回放仿真环境，结合提示优化与 <mark class=\"note-card-hl\">Agentic RL</mark> 把开源模型 Qwen3.6-27B 推进线上告警分诊。",
+  "category": "实践",
+  "company": "AWS",
+  "sections": {
+    "解决什么问题": "Zuora 线上遥测告警分诊 Agent 原先依赖 Claude Sonnet 4.5，想切换到可定制的开源权重 Qwen3.6-27B，但缺乏人工标注数据且线上遥测库每分钟都在变化。",
+    "如何解决": "团队先基于生产轨迹构建<mark class=\"note-card-hl\">可回放 Mock 环境</mark>消除动态数据库波动，再用 Bedrock AgentCore 优化系统提示词，最后在 SageMaker AI 上对多轮工具调用开展强化学习后训练。",
+    "效果怎样": "跑通了无人工标注条件下从闭源旗舰迁移至可定制开源模型的端到端优化闭环，摘要部分未列出最终召回率数值。",
+    "洞察与启发": "把线上真实 trace 沉淀为可回放仿真环境，是企业用开源模型通过强化学习追平闭源 Agent 效果的关键桥梁。",
+    "相关工作": "本期淘天 SRE Agent 与百度图像 Skill 自进化同样依赖线上轨迹与自动化评测驱动迭代。"
+  }
+}

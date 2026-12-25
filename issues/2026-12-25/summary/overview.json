@@ -1,0 +1,132 @@
+{
+  "skill": {
+    "name": "weekly-ai-blogs-digest",
+    "version": "0.0.12"
+  },
+  "themes": [
+    {
+      "kind": "model",
+      "tag": "旗舰提质与高速分层",
+      "text": "本周模型演进呈现旗舰提质不加价与轻量高速分层并行推进的格局。Claude Opus 5.6 保持与上代相同单价并以 65 分登顶 Artificial Analysis 榜首，强化复杂编码与 3D 空间能力；Claude Sonnet 5.6 成为免费版默认主力。与此同时，面向高频迭代与子代理编排的轻量模型密集落地：Gemini Helium 主打并行执行并新进 Arena 前十五，Kimi K3.2 Flash 提供百万上下文并适配国产芯片，Muse Glimmer 1.5 则以 300 亿参数把开源多模态代理带到单卡本地离线运行。",
+      "refs": [
+        {
+          "id": "Claude Opus 5.6",
+          "label": "Claude Opus 5.6"
+        },
+        {
+          "id": "Claude Sonnet 5.6",
+          "label": "Claude Sonnet 5.6"
+        },
+        {
+          "id": "Gemini Helium",
+          "label": "Gemini Helium"
+        },
+        {
+          "id": "Kimi K3.2 Flash",
+          "label": "Kimi K3.2 Flash"
+        },
+        {
+          "id": "Muse Glimmer 1.5",
+          "label": "Muse Glimmer 1.5"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "运行时与状态底座",
+      "text": "生产级 Agent 的工程重心正全面下沉到模型之外的 Harness、运行时与持久化存储。腾讯拆解 DeepSeek Harness 源码，指出插件化与日志落盘决定了崩溃恢复与可控边界；WeClaw 复盘从提示词走向云端 Agent Runtime 与 MCP 统一执行的取舍。在基础设施层，火山引擎梳理面向在线沙箱接续与离线强化学习的 Agent 存储体系，AWS 推出 Dogwood 策略技能把跨时间治理嵌入网关，开源周榜第五的 3FS 则新增纠删码与专用 KVCache 客户端支撑高吞吐推理。",
+      "refs": [
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812211&idx=1&sn=f7a675689d737f06437d4624c8552cf3",
+          "label": "DeepSeek Harness"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812289&idx=1&sn=b452590bfc0dc45dcd47720af5193cb9",
+          "label": "WeClaw"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525890&idx=1&sn=bffd4f4cb47aa2d7a9b2a34563e4a381",
+          "label": "火山引擎"
+        },
+        {
+          "id": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+          "label": "Dogwood"
+        },
+        {
+          "id": "https://github.com/deepseek-ai/3FS",
+          "label": "3FS"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "自治研发与闭环验证",
+      "text": "越来越多团队用自动评估、风险分级与线上轨迹把研发与运维闭环交给 Agent。CodeRabbit 实测显示 Claude 5.6 低思考档位即可覆盖约八成关键缺陷，其风险分级自动审批更把内部人工审查占比压低至 5.8%。淘天 SRE Agent 实现 75% 应用全托管值班与分钟级回滚，百度在鸿蒙跨端研发用真机对照验收把投入降至原评估的十分之一，并在图像创作验证 Skill 自进化；Zuora 则借可回放生产轨迹完成开源模型强化学习。开源侧，claude-code-best-practice 与 plugins 同步走热。",
+      "refs": [
+        {
+          "id": "https://coderabbit.ai/blog/claude-opus-sonnet-5-6-code-review",
+          "label": "CodeRabbit"
+        },
+        {
+          "id": "https://coderabbit.ai/blog/not-every-pull-request-needs-a-human",
+          "label": "风险分级自动审批"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547548&idx=1&sn=5abd18a15a2e4a0998bef08a2794c37d",
+          "label": "淘天 SRE Agent"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247608000&idx=1&sn=df9934caaae8b6737193977b1ab141db",
+          "label": "鸿蒙跨端研发"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607981&idx=1&sn=8bd53e834756dcceb4ab0f22454e4bb8",
+          "label": "Skill 自进化"
+        },
+        {
+          "id": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+          "label": "Zuora"
+        },
+        {
+          "id": "https://github.com/shanraisshan/claude-code-best-practice",
+          "label": "claude-code-best-practice"
+        },
+        {
+          "id": "https://github.com/openai/plugins",
+          "label": "plugins"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "视频代理与多端协作",
+      "text": "Agent 正加速跨越纯代码边界，一方面向视频创作延伸，另一方面重构多端交互入口。阿里 Qoder 借 FrontierCutBench 指出能闭环操作工具的命令行 Agent 剪辑得分已超过专用应用，快手 Tianmu-Video 用代理与模型协同把电商视频算力成本压至通用方案的 1/155，周榜第一的 cinetic 直接让编程代理用代码出片。产品交互上，OpenAI 公开 ChatGPT Intelligent UI 编译渲染架构，QoderWake Groups 把人与数字员工放进群聊协同，Antigravity 则登陆移动端支持随时调度。",
+      "refs": [
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513184&idx=1&sn=b60ab270c71d7c1c612ed3c06f7bdf61",
+          "label": "FrontierCutBench"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDM0MQ==&mid=2247501893&idx=1&sn=b6245de1343da9f6104b85f3db2a90a6",
+          "label": "Tianmu-Video"
+        },
+        {
+          "id": "https://github.com/Leonxlnx/cinetic",
+          "label": "cinetic"
+        },
+        {
+          "id": "https://openai.com/index/how-we-built-intelligent-ui",
+          "label": "Intelligent UI"
+        },
+        {
+          "id": "https://blog.qoder.com/qoderwake-groups",
+          "label": "QoderWake Groups"
+        },
+        {
+          "id": "https://antigravity.google/blog/antigravity-mobile",
+          "label": "Antigravity"
+        }
+      ]
+    }
+  ]
+}

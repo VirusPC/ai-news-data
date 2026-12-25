@@ -1,0 +1,10 @@
+{
+  "id": "https://openai.com/index/how-we-built-intelligent-ui",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "date": "2026-12-18",
+  "source": "raw/articles/feeds.json",
+  "publisher": "OpenAI",
+  "category": "博客",
+  "url": "https://openai.com/news/",
+  "text": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+}

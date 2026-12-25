@@ -1,0 +1,37 @@
+{
+  "id": "Claude Sonnet 5.6",
+  "source": "cleaned/models/Claude-Sonnet-5.6.json",
+  "title": "Anthropic 发布 Claude Sonnet 5.6",
+  "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "lede": "Anthropic 发布日常主力模型 <mark class=\"note-card-hl\">Claude Sonnet 5.6</mark>，单价与 Sonnet 5.5 持平并成为 claude.ai 免费版默认模型。",
+  "price": {
+    "text": "API 价格与 Sonnet 5.5 相同，输入 <mark class=\"note-card-hl\">2</mark> 美元、输出 10 美元每百万 token。",
+    "rank": 65
+  },
+  "speed": {
+    "text": "OpenRouter 官方标准档延迟 <mark class=\"note-card-hl\">2.253 秒</mark>，吞吐 115 token/s。",
+    "rank": 19
+  },
+  "effect": {
+    "text": "59",
+    "rank": 7
+  },
+  "points": [
+    {
+      "label": "上线",
+      "text": "2026-12-21 发布，登陆 Claude 全平台及 AWS、Google Cloud、Microsoft Foundry，API 模型名为 claude-sonnet-5-6，并成为 claude.ai 免费方案默认模型。"
+    },
+    {
+      "label": "定位",
+      "text": "面向高频日常编码、代码审查、报告撰写与问题修复，在保持与上代同单价的同时显著提升稳定性和输出可读性。"
+    },
+    {
+      "label": "成绩",
+      "text": "FrontierCode 2.0 Main（Xhigh）得分 <mark class=\"note-card-hl\">52.1%</mark>，高于 Sonnet 5.5 的 42.2% 与 GPT-6.3 Astra 的 44.1%；Devin 实测称其以不到十分之一成本超过 Fable 5.2。"
+    },
+    {
+      "label": "实测",
+      "text": "本期 Artificial Analysis 智力指数为 <mark class=\"note-card-hl\">59</mark>（Max 档），在 111 个有分模型中排第 7；混合价排第 65/110，OpenRouter 官方标准档延迟排第 19/28。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "https://coderabbit.ai/blog/not-every-pull-request-needs-a-human",
+  "source": "cleaned/articles/coderabbit-ai-blog-not-every-pull-request-needs-a-human.json",
+  "title": "Not Every Pull Request Needs a Human: Inside Risk-Based Auto-Approvals",
+  "link": "https://coderabbit.ai/blog/not-every-pull-request-needs-a-human",
+  "lede": "CodeRabbit 拆解基于风险分级的 <mark class=\"note-card-hl\">PR 自动审批</mark>机制，将内部单仓人工审查比例一年内从 86.5% 降至 5.8%。",
+  "category": "产品",
+  "company": "CodeRabbit",
+  "sections": {
+    "解决什么问题": "Coding Agent 让 PR 产出暴增后，若每个低风险改动仍等人工逐一审批，代码审查会迅速成为研发交付的最大瓶颈。",
+    "如何解决": "CodeRabbit 推出可独立启用的 Automatic Approvals，按变更风险自动识别低风险 PR 并直接放行，把<mark class=\"note-card-hl\">人类审查精力</mark>集中保留给高风险改动，无需先建整套自治软件工厂。",
+    "效果怎样": "CodeRabbit 内部 monorepo 的人工 PR 审查占比从 2025 年 11 月的 86.5% 降至 2026 年 11 月的 <mark class=\"note-card-hl\">5.8%</mark>，P90 从开启到合并耗时从约 120 小时缩短至约 25 小时。",
+    "洞察与启发": "通往自治研发不必一步到位，先用风险分级把低风险审批自动化是立竿见影的切入点。",
+    "相关工作": "本期百度鸿蒙研发实践与阿里研发体系文章同样在重新划分 Agent 执行与人工把关的边界。"
+  }
+}

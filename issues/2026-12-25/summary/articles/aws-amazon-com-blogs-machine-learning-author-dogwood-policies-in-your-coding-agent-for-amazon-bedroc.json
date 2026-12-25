@@ -1,0 +1,16 @@
+{
+  "id": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+  "source": "cleaned/articles/aws-amazon-com-blogs-machine-learning-author-dogwood-policies-in-your-coding-agent-for-amazon-bedroc.json",
+  "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+  "link": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+  "lede": "AWS 发布 writing-agentcore-policy 技能，让开发者在 Coding Agent 会话内直接用开源语言 <mark class=\"note-card-hl\">Dogwood</mark> 编写并校验跨时间维度的 Agent 治理策略。",
+  "category": "架构",
+  "company": "AWS",
+  "sections": {
+    "解决什么问题": "生产 Agent 的权限控制常涉及频率限制、前置条件与累计上限等跨调用约束，单次静态规则检查难以表达，且策略编写脱离日常开发流。",
+    "如何解决": "AWS 将自然语言到开源治理语言 Dogwood 的转译封装为 <mark class=\"note-card-hl\">Agent Skill</mark>，直接嵌入 Coding Agent 会话，在开发期生成供 Amazon Bedrock AgentCore 网关实时校验的工具调用策略。",
+    "效果怎样": "支持在网关层统一执行单次与跨时间维度的策略拦截，文章以工程方案介绍为主，未披露吞吐或延迟指标。",
+    "洞察与启发": "Agent 安全治理正走向“声明式策略语言 + 开发期 Skill 生成 + 网关运行时强制执行”的三层分工。",
+    "相关工作": "本期 AWS 同周还介绍了在 Bedrock AgentCore 引入第三方护栏与迁移评估器的配套能力。"
+  }
+}

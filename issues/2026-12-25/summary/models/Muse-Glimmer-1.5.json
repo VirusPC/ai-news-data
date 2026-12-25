@@ -1,0 +1,36 @@
+{
+  "id": "Muse Glimmer 1.5",
+  "source": "cleaned/models/Muse-Glimmer-1.5.json",
+  "title": "Meta 发布 Muse Glimmer 1.5",
+  "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "lede": "Meta 以 Apache 2.0 开源 300 亿参数稠密多模态本地 Agent 模型 <mark class=\"note-card-hl\">Muse Glimmer 1.5</mark>，可在单张消费级 GPU 上离线运行。",
+  "price": {
+    "text": "Apache 2.0 开源本地权重；Artificial Analysis 记录参考单价输入 <mark class=\"note-card-hl\">0.3</mark>、输出 1.2 美元每百万 token。",
+    "rank": 32
+  },
+  "speed": {
+    "text": "暂无（本地开源权重，本期 OpenRouter 无官方标准档延迟与吞吐）。"
+  },
+  "effect": {
+    "text": "31",
+    "rank": 75
+  },
+  "points": [
+    {
+      "label": "上线",
+      "text": "2026-12-18 在 dev.meta.ai 与 Hugging Face 开源全精度、INT4、NVFP4 权重及 DFlash-2 drafter，同步开源本地推理包 muse-inference，支持 llama.cpp、ExecuTorch、vLLM 与 SGLang。"
+    },
+    {
+      "label": "定位",
+      "text": "面向单卡消费级 GPU 的 Mac/PC 本地离线部署，支持图像视频输入与 low 到 xhigh 推理档位，兼顾本地编码与多步 Agent 任务。"
+    },
+    {
+      "label": "成绩",
+      "text": "官方评测（xhigh）在 DeepSWE v1.1 达 <mark class=\"note-card-hl\">74.1</mark>（上代 Glimmer 1.0 为 4.4、Qwen4-35B-A3B 为 63.0），OSWorld v2.1 达 32.1，AA-Briefcase v1.1 Elo 达 1,547。"
+    },
+    {
+      "label": "实测",
+      "text": "本期 Artificial Analysis 智力指数为 <mark class=\"note-card-hl\">31</mark>（Xhigh），在 111 个有分模型中排第 75；参考混合价排第 32/110，OpenRouter 官方端点速度暂无。"
+    }
+  ]
+}

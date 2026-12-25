@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDM0MQ==&mid=2247501893&idx=1&sn=b6245de1343da9f6104b85f3db2a90a6",
+  "title": "Tianmu-Video：Agent 与模型协同设计，拓展电商视频生成的质量–成本帕累托前沿",
+  "link": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDM0MQ==&mid=2247501893&idx=1&sn=b6245de1343da9f6104b85f3db2a90a6",
+  "lede": "快手提出电商视频生成框架 <mark class=\"note-card-hl\">Tianmu-Video</mark>，通过 Agent 编排与底层模型领域后训练协同，以约 1/155 算力成本逼近通用 SOTA 可用率。",
+  "category": "架构",
+  "company": "快手",
+  "sections": {
+    "解决什么问题": "电商视频要求商品外观准确还原、演示动作完整且卖点清晰，单纯堆砌 Agent 编排或单独微调模型都难以兼顾高可用率与规模化低成本。",
+    "如何解决": "Agent 按模型能力边界重组任务，底层模型则针对 Agent 实际执行条件开展领域后训练，结合<mark class=\"note-card-hl\">商品级奖励强化学习</mark>、少步蒸馏与全链路推理优化实现协同演进。",
+    "效果怎样": "100 项交叉实验中单独编排或后训练可用率仅从 18% 升至 38% 与 32%，协同后跃升至 90%；500 条真实电商任务人工可用率达 <mark class=\"note-card-hl\">91.8%</mark>，自部署算力成本约为同期通用 SOTA 商业 API 的 1/155。",
+    "洞察与启发": "在强约束垂类生产中，Agent 编排与模型后训练必须联合设计，否则更细的编排反而可能踩中未适配模型的短板。",
+    "相关工作": "本期阿里 Qoder 对视频 Agent 的实践同样聚焦从单镜头生成走向端到端可用交付。"
+  },
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzg2nzu4mdm0mq-mid-2247501893-idx-1-sn-b6245de1343da9f6104b85f3db2a90a6.json"
+}

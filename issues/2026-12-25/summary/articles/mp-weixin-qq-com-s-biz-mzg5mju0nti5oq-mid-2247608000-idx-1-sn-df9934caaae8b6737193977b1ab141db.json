@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247608000&idx=1&sn=df9934caaae8b6737193977b1ab141db",
+  "title": "鸿蒙跨端研发的人机协同实践：Agent 接管执行，人做判断",
+  "link": "https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247608000&idx=1&sn=df9934caaae8b6737193977b1ab141db",
+  "lede": "百度网盘鸿蒙客户端团队通过组件化拆分与闭环验收，让 Agent 接管需求转码、修 Bug 与多仓交付，<mark class=\"note-card-hl\">人类只做关键判断</mark>。",
+  "category": "实践",
+  "company": "百度",
+  "sections": {
+    "解决什么问题": "鸿蒙客户端起步晚但需对齐 Android 与 iOS 进度，跨端支援同学不熟悉鸿蒙专属工程与 API 规范，上手与交付成本高。",
+    "如何解决": "团队先将鸿蒙客户端改造成组件化工程降低上下文边界，再让 Agent 按“执行、评估、反馈、优化、再执行”接管开发与修复，并用<mark class=\"note-card-hl\">可复现用例与真机对照</mark>替代轻信 Agent 自述。",
+    "效果怎样": "两个真实需求的实际人力投入约为原评估的 <mark class=\"note-card-hl\">1/10</mark>，并在真机验收下保证了跨端对齐质量。",
+    "洞察与启发": "让 Agent 高效接管存量端侧研发的前提是先做工程模块化，再把验收标准锚定在可复现真机测试上。",
+    "相关工作": "同期阿里技术分享的淘宝存量系统 AI 原生研发实战，也强调工程底座确定性与契约门禁。"
+  },
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzg5mju0nti5oq-mid-2247608000-idx-1-sn-df9934caaae8b6737193977b1ab141db.json"
+}

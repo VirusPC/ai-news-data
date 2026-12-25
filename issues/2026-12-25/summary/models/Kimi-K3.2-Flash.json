@@ -1,0 +1,36 @@
+{
+  "id": "Kimi K3.2 Flash",
+  "source": "cleaned/models/Kimi-K3.2-Flash.json",
+  "title": "月之暗面发布 Kimi K3.2 Flash",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488137&idx=1&sn=8021f013db0879b300d6638c231338d3",
+  "lede": "月之暗面推出首个 Flash 模型 <mark class=\"note-card-hl\">Kimi K3.2 Flash</mark>，支持 100 万上下文与图文视频输入，主打高速低成本日常工作与并行子 Agent。",
+  "price": {
+    "text": "官方公布人民币 API 价格输入 <mark class=\"note-card-hl\">2 元</mark>、输出 8 元每百万 token（缓存命中 0.04 元；美元同口径 0.3/1.2 美元）。",
+    "rank": 32
+  },
+  "speed": {
+    "text": "暂无（官方 API 将在未来几周上线，本期 OpenRouter 无官方标准档端点）。"
+  },
+  "effect": {
+    "text": "44",
+    "rank": 43
+  },
+  "points": [
+    {
+      "label": "上线",
+      "text": "2026-12-22 陆续上线 Kimi Work、Kimi Code、Kimi.com 与 Kimi App，官方宣布未来几周内开放 API 与模型权重，并已适配华为昇腾 950DT、平头哥真武 M890 等国产芯片。"
+    },
+    {
+      "label": "定位",
+      "text": "面向文档处理、实时助手、科研投研等高频任务，并可由 K3.1 Pro 编排充当并行子 Agent 处理代码库探索、实现与测试。"
+    },
+    {
+      "label": "成绩",
+      "text": "官方演示中，K3.1 Pro 协同 10 个 K3.2 Flash 子 Agent 搭建 72 场景 Blender 工程，耗时从 3.5 小时降至 1.8 小时，token 用量减少约 <mark class=\"note-card-hl\">65%</mark>。"
+    },
+    {
+      "label": "实测",
+      "text": "本期 Artificial Analysis 智力指数为 <mark class=\"note-card-hl\">44</mark>（Max），在 111 个有分模型中排第 43；按美元同口径混合价在 110 个模型中排第 32，OpenRouter 官方端点速度暂无。"
+    }
+  ]
+}

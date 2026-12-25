@@ -1,0 +1,10 @@
+{
+  "id": "https://www.warp.dev/blog/shared-factory-components",
+  "title": "The shared component system for software factories",
+  "date": "2026-12-22",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Warp",
+  "category": "博客",
+  "url": "https://www.warp.dev/blog",
+  "text": "Publish and version Shared Factory Components to share coding agent configurations across teams."
+}

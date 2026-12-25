@@ -1,0 +1,84 @@
+{
+  "id": "OpenRouter 本周用量",
+  "source": "cleaned/models/boards/openrouter-usage.json",
+  "caption": "DeepSeek V4.1 Flash 1214 以 110.28T token 升至第一，超越上一期第一的 DeepSeek V4.1 Flash 1017（33.79T），DeepSeek V4.1 Flash 系列包揽前三；Muse Ember 1.1、Nemotron 3.5 Super VL (free)、Claude Haiku 5.5 与 Gemini 4 Neon 新进 Top 15，MiniMax M3.1 Flash、Claude Sonnet 5.5 与 GLM 5.4 退出前十五。",
+  "highlights": [],
+  "arena_publish_date": null,
+  "items": [
+    {
+      "id": "OpenRouter 本周用量 DeepSeek V4.1 Flash 1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "value": 110.28
+    },
+    {
+      "id": "OpenRouter 本周用量 DeepSeek V4.1 Flash 1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "value": 33.79
+    },
+    {
+      "id": "OpenRouter 本周用量 DeepSeek V4.1 Flash",
+      "name": "DeepSeek V4.1 Flash",
+      "value": 11.18
+    },
+    {
+      "id": "OpenRouter 本周用量 GPT-6 Luna",
+      "name": "GPT-6 Luna",
+      "value": 7.61
+    },
+    {
+      "id": "OpenRouter 本周用量 GLM 5.3 Flash",
+      "name": "GLM 5.3 Flash",
+      "value": 6.85
+    },
+    {
+      "id": "OpenRouter 本周用量 Claude Opus 5.5",
+      "name": "Claude Opus 5.5",
+      "value": 6.76
+    },
+    {
+      "id": "OpenRouter 本周用量 Muse Ember 1.1",
+      "name": "Muse Ember 1.1",
+      "value": 6.31
+    },
+    {
+      "id": "OpenRouter 本周用量 Hy4 flash",
+      "name": "Hy4 flash",
+      "value": 5.84
+    },
+    {
+      "id": "OpenRouter 本周用量 Kimi K3.1 Pro",
+      "name": "Kimi K3.1 Pro",
+      "value": 5.03
+    },
+    {
+      "id": "OpenRouter 本周用量 Solar Mini 4.5",
+      "name": "Solar Mini 4.5",
+      "value": 5.03
+    },
+    {
+      "id": "OpenRouter 本周用量 Nemotron 3.5 Super VL (free)",
+      "name": "Nemotron 3.5 Super VL (free)",
+      "value": 3.99
+    },
+    {
+      "id": "OpenRouter 本周用量 Claude Haiku 5.5",
+      "name": "Claude Haiku 5.5",
+      "value": 3.1
+    },
+    {
+      "id": "OpenRouter 本周用量 typesafe/jev-1.14-20261014",
+      "name": "typesafe/jev-1.14-20261014",
+      "value": 3.07
+    },
+    {
+      "id": "OpenRouter 本周用量 Gemini 4 Neon",
+      "name": "Gemini 4 Neon",
+      "value": 3.01
+    },
+    {
+      "id": "OpenRouter 本周用量 typesafe/jev-1.13-20260917",
+      "name": "typesafe/jev-1.13-20260917",
+      "value": 2.88
+    }
+  ]
+}

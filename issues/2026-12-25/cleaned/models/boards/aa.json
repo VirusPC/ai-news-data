@@ -1,0 +1,70 @@
+{
+  "id": "Artificial Analysis",
+  "source": "raw/models/aa-language-models.json",
+  "publisher": "Artificial Analysis",
+  "category": "模型榜单",
+  "url": "https://artificialanalysis.ai/leaderboards/models",
+  "publish_date": null,
+  "items": [
+    {
+      "name": "Claude Opus 5.6 (Max, Default Fallback)",
+      "value": 65
+    },
+    {
+      "name": "Claude Fable 5.2 (Max, Default Fallback)",
+      "value": 62
+    },
+    {
+      "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+      "value": 62
+    },
+    {
+      "name": "Claude Opus 5.6 (High, Default Fallback)",
+      "value": 61
+    },
+    {
+      "name": "GPT-6.3 Astra (Max)",
+      "value": 61
+    },
+    {
+      "name": "GPT-6.3 Astra (Persistent)",
+      "value": 61
+    },
+    {
+      "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+      "value": 59
+    },
+    {
+      "name": "Claude Opus 5.6 (Low, Default Fallback)",
+      "value": 59
+    },
+    {
+      "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+      "value": 59
+    },
+    {
+      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "value": 59
+    },
+    {
+      "name": "GPT-6.3 Astra (Xhigh)",
+      "value": 59
+    },
+    {
+      "name": "Gemini 4 Neon (Xhigh)",
+      "value": 59
+    },
+    {
+      "name": "Claude Fable 5.2 (High, Default Fallback)",
+      "value": 58
+    },
+    {
+      "name": "GPT-6.3 Astra (High)",
+      "value": 58
+    },
+    {
+      "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+      "value": 57
+    }
+  ]
+}

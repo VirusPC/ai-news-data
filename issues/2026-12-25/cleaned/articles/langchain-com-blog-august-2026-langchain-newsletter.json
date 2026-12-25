@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/august-2026-langchain-newsletter",
+  "title": "August 2026: LangChain Newsletter — Managed Agents, LLM Gateway, and More",
+  "date": "2026-12-20",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "Managed Agents and LLM Gateway hit public beta, plus Deep Agents v0.7, Tuned Evaluators, Bring Your Own Cloud on AWS, and LangSmith Engine upgrades."
+}

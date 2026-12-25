@@ -1,0 +1,10 @@
+{
+  "id": "https://kiro.dev/blog/one-sign-in-mcp-servers",
+  "title": "Sign in once to access multiple MCP servers in Kiro",
+  "date": "2026-12-21",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Kiro",
+  "category": "博客",
+  "url": "https://kiro.dev/blog/",
+  "text": "You’re investigating a failed deployment. You ask Kiro to pull up the incident in your issue tracker, inspect the deployment in your cloud environment, and find the relevant runbook in your team’s knowledge base. Model Context Protocol (MCP) servers connect Kiro to these applications and systems, giving it access to the tools and data you need from your IDE or CLI."
+}
