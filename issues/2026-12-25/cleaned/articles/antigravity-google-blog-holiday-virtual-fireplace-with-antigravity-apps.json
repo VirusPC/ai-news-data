@@ -1,0 +1,10 @@
+{
+  "id": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps",
+  "title": "Build a holiday virtual fireplace with Antigravity Apps",
+  "date": "2026-12-24",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Google",
+  "category": "博客",
+  "url": "https://antigravity.google/blog",
+  "text": "Build, customize, and deploy an interactive holiday virtual fireplace on a live .cloud.run URL."
+}

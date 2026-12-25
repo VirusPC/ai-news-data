@@ -1,0 +1,10 @@
+{
+  "id": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+  "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+  "date": "2026-12-18",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Anthropic",
+  "category": "博客",
+  "url": "https://claude.com/resources/articles",
+  "text": "Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI."
+}

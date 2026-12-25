@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/proactive-agents",
+  "title": "How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Agents",
+  "date": "2026-12-20",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "Most proactive agents run on a simple cron. Learn what scheduled runs unlock, from memory to smart triage, and how to add them to Managed Agents."
+}

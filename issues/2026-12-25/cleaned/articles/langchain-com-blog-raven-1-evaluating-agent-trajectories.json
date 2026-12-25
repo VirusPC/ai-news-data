@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+  "title": "raven-1: a model for evaluating agent trajectories",
+  "date": "2026-12-20",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer."
+}

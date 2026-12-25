@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/shanraisshan/claude-code-best-practice",
+  "source": "cleaned/projects/shanraisshan-claude-code-best-practice.json",
+  "title": "claude-code-best-practice",
+  "link": "https://github.com/shanraisshan/claude-code-best-practice",
+  "lede": "系统整理从 Vibe Coding 走向<mark class=\"note-card-hl\">代理式工程</mark>的 Claude Code 最佳实践，涵盖 Agents、Commands、Skills 与编排工作流。",
+  "category": "开源",
+  "company": "shanraisshan",
+  "purpose": "沉淀 Claude Code 的上下文工程、子代理编排、命令与技能配置范式及可落地的实现示例。",
+  "change": "本周 GitHub Trending 周榜第 3，上周未进榜；仓库持续更新，清洗时无 GitHub Release。",
+  "sections": {
+    "解决什么问题": "开发者使用 Claude Code 时容易停留在即兴对话阶段，缺乏体系化的上下文管理、技能拆分与多步编排方法。",
+    "如何解决": "仓库按 best-practice、implementation 与 orchestration-workflow 三个目录组织，拆解 <mark class=\"note-card-hl\">Agents、Commands 与 Skills</mark> 的协作边界并附带可复用配置。",
+    "效果怎样": "成为社区高星 Claude Code 实践参考库，持续同步官方与社区技巧；清洗时核验到 <mark class=\"note-card-hl\">75688</mark> stars。",
+    "洞察与启发": "编程代理的生产力上限越来越取决于工程化工作流与上下文纪律，而不只是单次提示词技巧。",
+    "相关工作": "本期 Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，社区对 Claude Code 编排实践的关注随之升温。"
+  },
+  "stars": 75688,
+  "license": "MIT"
+}

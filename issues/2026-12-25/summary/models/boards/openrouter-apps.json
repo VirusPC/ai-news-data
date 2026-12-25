@@ -1,0 +1,84 @@
+{
+  "id": "OpenRouter 应用用量",
+  "source": "cleaned/models/boards/openrouter-apps.json",
+  "caption": "Hermes Agent（14.75T）与 pi（13.77T）超过上一期第一的 Claude Code（12.63T）升至前两名，Kilo Code（6.69T）保持第四；Nous Research API 与 HackerAI 新进 Top 15，goose 与 Toloka MLHub Reasoning Test 退出前十五。",
+  "highlights": [],
+  "arena_publish_date": null,
+  "items": [
+    {
+      "id": "OpenRouter 应用用量 Hermes Agent",
+      "name": "Hermes Agent",
+      "value": 14.75
+    },
+    {
+      "id": "OpenRouter 应用用量 pi",
+      "name": "pi",
+      "value": 13.77
+    },
+    {
+      "id": "OpenRouter 应用用量 Claude Code",
+      "name": "Claude Code",
+      "value": 12.63
+    },
+    {
+      "id": "OpenRouter 应用用量 Kilo Code",
+      "name": "Kilo Code",
+      "value": 6.69
+    },
+    {
+      "id": "OpenRouter 应用用量 Strix",
+      "name": "Strix",
+      "value": 4.08
+    },
+    {
+      "id": "OpenRouter 应用用量 Codex",
+      "name": "Codex",
+      "value": 3.89
+    },
+    {
+      "id": "OpenRouter 应用用量 DeepSeek Harness",
+      "name": "DeepSeek Harness",
+      "value": 3.25
+    },
+    {
+      "id": "OpenRouter 应用用量 omp",
+      "name": "omp",
+      "value": 2.55
+    },
+    {
+      "id": "OpenRouter 应用用量 OpenClaw",
+      "name": "OpenClaw",
+      "value": 1.71
+    },
+    {
+      "id": "OpenRouter 应用用量 OpenHands",
+      "name": "OpenHands",
+      "value": 1.35
+    },
+    {
+      "id": "OpenRouter 应用用量 HighLevel",
+      "name": "HighLevel",
+      "value": 0.98
+    },
+    {
+      "id": "OpenRouter 应用用量 ISEKAI ZERO",
+      "name": "ISEKAI ZERO",
+      "value": 0.95
+    },
+    {
+      "id": "OpenRouter 应用用量 Nous Research API",
+      "name": "Nous Research API",
+      "value": 0.65
+    },
+    {
+      "id": "OpenRouter 应用用量 Portkey AI",
+      "name": "Portkey AI",
+      "value": 0.62
+    },
+    {
+      "id": "OpenRouter 应用用量 HackerAI",
+      "name": "HackerAI",
+      "value": 0.62
+    }
+  ]
+}

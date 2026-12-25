@@ -1,0 +1,70 @@
+{
+  "id": "OpenRouter 本周用量",
+  "source": "raw/models/openrouter-rankings-daily.json",
+  "publisher": "OpenRouter",
+  "category": "模型榜单",
+  "url": "https://openrouter.ai/rankings",
+  "publish_date": null,
+  "items": [
+    {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "value": 110.28
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "value": 33.79
+    },
+    {
+      "name": "DeepSeek V4.1 Flash",
+      "value": 11.18
+    },
+    {
+      "name": "GPT-6 Luna",
+      "value": 7.61
+    },
+    {
+      "name": "GLM 5.3 Flash",
+      "value": 6.85
+    },
+    {
+      "name": "Claude Opus 5.5",
+      "value": 6.76
+    },
+    {
+      "name": "Muse Ember 1.1",
+      "value": 6.31
+    },
+    {
+      "name": "Hy4 flash",
+      "value": 5.84
+    },
+    {
+      "name": "Kimi K3.1 Pro",
+      "value": 5.03
+    },
+    {
+      "name": "Solar Mini 4.5",
+      "value": 5.03
+    },
+    {
+      "name": "Nemotron 3.5 Super VL (free)",
+      "value": 3.99
+    },
+    {
+      "name": "Claude Haiku 5.5",
+      "value": 3.1
+    },
+    {
+      "name": "typesafe/jev-1.14-20261014",
+      "value": 3.07
+    },
+    {
+      "name": "Gemini 4 Neon",
+      "value": 3.01
+    },
+    {
+      "name": "typesafe/jev-1.13-20260917",
+      "value": 2.88
+    }
+  ]
+}

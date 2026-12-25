@@ -1,0 +1,44 @@
+{
+  "gaps": [
+    {
+      "path": "projects/openai-plugins.json#released",
+      "reason": "openai/plugins 在窗口结束日 2026-12-24 及之前没有可核验的 GitHub Release，released 留空，不把仓库创建日或窗口之后的发布写成当期发布。"
+    },
+    {
+      "path": "projects/openai-plugins.json#license",
+      "reason": "openai/plugins 的 GitHub 仓库没有可识别的 SPDX 许可，license 留空。"
+    },
+    {
+      "path": "projects/shanraisshan-claude-code-best-practice.json#released",
+      "reason": "shanraisshan/claude-code-best-practice 在窗口结束日 2026-12-24 及之前没有可核验的 GitHub Release，released 留空，不把仓库创建日或窗口之后的发布写成当期发布。"
+    },
+    {
+      "path": "projects/deepseek-ai-3fs.json#released",
+      "reason": "deepseek-ai/3FS 在窗口结束日 2026-12-24 及之前没有可核验的 GitHub Release，released 留空，不把仓库创建日或窗口之后的发布写成当期发布。"
+    },
+    {
+      "path": "projects/google-gemini-gemini-skills.json#released",
+      "reason": "google-gemini/gemini-skills 在窗口结束日 2026-12-24 及之前没有可核验的 GitHub Release，released 留空，不把仓库创建日或窗口之后的发布写成当期发布。"
+    },
+    {
+      "path": "projects/0x4m4-hexstrike-ai.json#released",
+      "reason": "0x4m4/hexstrike-ai 在窗口结束日 2026-12-24 及之前没有可核验的 GitHub Release，released 留空，不把仓库创建日或窗口之后的发布写成当期发布。"
+    },
+    {
+      "path": "models/Gemini-Helium.json#price",
+      "reason": "Google Antigravity 官方发布原文未写 API 单价，价格改用本期 raw/models/aa-language-models.json 记录的 1.5/7.5 USD 每百万 token。"
+    },
+    {
+      "path": "models/Kimi-K3.2-Flash.json#speed",
+      "reason": "Kimi K3.2 Flash 官方 API 将在未来几周上线，本期 raw/models/openrouter-official-endpoints.json 中没有官方标准档延迟与吞吐，速度与速度名次留空。"
+    },
+    {
+      "path": "models/Muse-Glimmer-1.5.json#speed",
+      "reason": "本期 raw/models/openrouter-official-endpoints.json 中 meta/muse-glimmer-1.5 没有官方标准档延迟与吞吐，速度与速度名次留空。"
+    },
+    {
+      "path": "models/SubQ-Savant-1.5.json",
+      "reason": "Artificial Analysis 记录 SubQ Savant 1.5（2026-12-21）与 dfs-flash1（2026-12-22）在窗口内发布，但 Subquadratic 与 depthfirst 不在订阅 OPML 中，本期 raw/ 没有官方发布原文；按 Skill 不能手写发布方，本期不出模型条目。"
+    }
+  ]
+}

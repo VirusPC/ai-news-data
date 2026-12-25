@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513184&idx=1&sn=b60ab270c71d7c1c612ed3c06f7bdf61",
+  "title": "Qoder 工程实践：视频 AI 正站在 Coding Agent 曾经的十字路口",
+  "link": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513184&idx=1&sn=b60ab270c71d7c1c612ed3c06f7bdf61",
+  "lede": "阿里 Qoder 团队结合 FrontierCutBench 评测剖析<mark class=\"note-card-hl\">视频 Agent</mark>的演进拐点：能操作工具与闭环校验的命令行 Agent 已反超专用剪辑应用。",
+  "category": "实践",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "单镜头视频生成模型已趋成熟，但在真实交付中，按客户要求精确修改时长、音乐踩点与字幕联动仍高度依赖人工回到时间轴返工。",
+    "如何解决": "文章类比 Coding Agent“把 IDE 交给 Agent”的转折，指出视频 AI 需要让 Agent 直接操作剪辑工具链、读取素材与成片反馈，形成<mark class=\"note-card-hl\">做、看、改闭环</mark>而非只靠单次生成按钮。",
+    "效果怎样": "在覆盖 9 类场景、225 个真实任务的 FrontierCutBench 评测中，两款专用剪辑应用得分为 32.48 与 4.03，10 个命令行 Agent 介于 32.69 至 56.79，榜首达 <mark class=\"note-card-hl\">56.82 分</mark>，但尚无系统突破 60 分。",
+    "洞察与启发": "通用 Agent 的竞争力来自可编程工具闭环与自我验收，任何依赖多轮修改的创作领域都在重演 Coding Agent 的路径。",
+    "相关工作": "本周 GitHub Trending 榜首 cinetic 正是用代码驱动视频制作，快手 Tianmu-Video 也探索了视频 Agent 与模型协同。"
+  },
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzg4ntcznzg2oa-mid-2247513184-idx-1-sn-b60ab270c71d7c1c612ed3c06f7bdf61.json"
+}

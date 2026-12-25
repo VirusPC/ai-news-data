@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/design-agent",
+  "title": "How We Built Our Design Agent",
+  "date": "2026-12-20",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "How LangChain built Content Studio, an open-source design agent in Slack that makes on-brand videos, graphics and decks, and the harness that powers it."
+}

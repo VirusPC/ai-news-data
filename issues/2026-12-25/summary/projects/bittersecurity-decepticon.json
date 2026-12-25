@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/BitterSecurity/Decepticon",
+  "source": "cleaned/projects/bittersecurity-decepticon.json",
+  "title": "Decepticon",
+  "link": "https://github.com/BitterSecurity/Decepticon",
+  "lede": "Decepticon 是开源的<mark class=\"note-card-hl\">自动化红队</mark> Agent，可在隔离的 Kali Linux 沙箱中自主推进渗透测试目标。",
+  "category": "开源",
+  "company": "BitterSecurity",
+  "purpose": "面向红队的自主攻击与渗透测试 Agent，基于 LangGraph 驱动交互式安全工具并在隔离容器内执行命令。",
+  "change": "连续两周进入前 5，本周排第 4（上周第 2，stars 从 19203 增至 23627）；最近 Release 为 2026-10-28。",
+  "sections": {
+    "解决什么问题": "传统安全自动化多为静态扫描，难以驱动交互式终端攻击工具，且缺少将攻击执行环境与控制平面隔离的机制。",
+    "如何解决": "Decepticon 基于 LangGraph 编排，在独立的 <mark class=\"note-card-hl\">Kali Linux 沙箱</mark> 中运行命令并保持交互会话，把目标拆解为可执行的渗透步骤。",
+    "效果怎样": "本周继续位居周榜前五且星标持续增长，清洗时核验到 <mark class=\"note-card-hl\">23627</mark> stars，较上周增加 4424 颗星。",
+    "洞察与启发": "高风险领域 Agent 的落地前提是强隔离沙箱与可审计的执行平面。",
+    "相关工作": "本期 OpenAI 推出面向漏洞研究的 GPT-6.2 Cyber，CodeRabbit 也总结了近期 AI 代码安全攻防教训。"
+  },
+  "stars": 23627,
+  "license": "Apache-2.0"
+}

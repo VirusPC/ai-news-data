@@ -1,0 +1,16 @@
+{
+  "id": "https://openai.com/index/how-we-built-intelligent-ui",
+  "source": "cleaned/articles/openai-com-index-how-we-built-intelligent-ui.json",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "link": "https://openai.com/index/how-we-built-intelligent-ui",
+  "lede": "OpenAI 公开 ChatGPT 的 <mark class=\"note-card-hl\">Intelligent UI</mark> 实现架构，用新响应格式、服务端编译器与原生渲染器把对话输出升级为交互界面。",
+  "category": "产品",
+  "company": "OpenAI",
+  "sections": {
+    "解决什么问题": "纯文本对话在展示复杂结构化结果或可交互操作时表达受限，且跨端渲染动态界面容易出现一致性与安全问题。",
+    "如何解决": "团队设计了一套专用响应格式，配合<mark class=\"note-card-hl\">服务端编译器</mark>、客户端运行时与各平台原生渲染器，把模型生成的界面描述安全编译并在多端原生呈现。",
+    "效果怎样": "官方简介说明该架构已用于支撑 ChatGPT 的 Intelligent UI，正文未在订阅摘要中给出量化指标。",
+    "洞察与启发": "生成式界面正在从前端硬编码组件走向“模型输出结构化协议 + 编译运行时”的端到端管线。",
+    "相关工作": "本期 Qoder Fast 用户实践同样呈现“先生成一次性交互界面”的趋势，Anthropic 也推出 Claude 3D Builds 扩展 Artifact 形态。"
+  }
+}

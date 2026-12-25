@@ -1,0 +1,110 @@
+{
+  "keywords": [
+    {
+      "name": "旗舰提质与高速分层",
+      "weight": 5,
+      "targets": [
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6",
+        "Gemini Helium",
+        "Kimi K3.2 Flash",
+        "Muse Glimmer 1.5"
+      ]
+    },
+    {
+      "name": "视频代理与多端协作",
+      "weight": 5,
+      "targets": [
+        "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513184&idx=1&sn=b60ab270c71d7c1c612ed3c06f7bdf61",
+        "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDM0MQ==&mid=2247501893&idx=1&sn=b6245de1343da9f6104b85f3db2a90a6",
+        "https://github.com/Leonxlnx/cinetic",
+        "https://openai.com/index/how-we-built-intelligent-ui",
+        "https://blog.qoder.com/qoderwake-groups",
+        "https://antigravity.google/blog/antigravity-mobile"
+      ]
+    },
+    {
+      "name": "运行时与状态底座",
+      "weight": 5,
+      "targets": [
+        "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812211&idx=1&sn=f7a675689d737f06437d4624c8552cf3",
+        "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812289&idx=1&sn=b452590bfc0dc45dcd47720af5193cb9",
+        "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525890&idx=1&sn=bffd4f4cb47aa2d7a9b2a34563e4a381",
+        "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+        "https://github.com/deepseek-ai/3FS"
+      ]
+    },
+    {
+      "name": "自治研发与闭环验证",
+      "weight": 5,
+      "targets": [
+        "https://coderabbit.ai/blog/claude-opus-sonnet-5-6-code-review",
+        "https://coderabbit.ai/blog/not-every-pull-request-needs-a-human",
+        "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547548&idx=1&sn=5abd18a15a2e4a0998bef08a2794c37d",
+        "https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247608000&idx=1&sn=df9934caaae8b6737193977b1ab141db",
+        "https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607981&idx=1&sn=8bd53e834756dcceb4ab0f22454e4bb8",
+        "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+        "https://github.com/shanraisshan/claude-code-best-practice",
+        "https://github.com/openai/plugins"
+      ]
+    },
+    {
+      "name": "Claude Opus 5.6",
+      "weight": 5,
+      "targets": [
+        "https://claude.com/resources/articles/claude-3d-builds",
+        "https://coderabbit.ai/blog/claude-opus-sonnet-5-6-code-review",
+        "https://github.com/shanraisshan/claude-code-best-practice",
+        "Claude Opus 5.6",
+        "Artificial Analysis Claude Opus 5.6 (Max, Default Fallback)",
+        "Artificial Analysis Claude Opus 5.6 (Xhigh, Default Fallback)",
+        "Artificial Analysis Claude Opus 5.6 (High, Default Fallback)",
+        "Artificial Analysis Claude Opus 5.6 (Low, Default Fallback)",
+        "Artificial Analysis Claude Opus 5.6 (Medium, Default Fallback)"
+      ]
+    },
+    {
+      "name": "Sonnet 5.6",
+      "weight": 5,
+      "targets": [
+        "https://claude.com/resources/articles/claude-3d-builds",
+        "https://coderabbit.ai/blog/claude-opus-sonnet-5-6-code-review",
+        "https://github.com/shanraisshan/claude-code-best-practice",
+        "Claude Sonnet 5.6",
+        "Artificial Analysis Claude Sonnet 5.6 (Max, Default Fallback)",
+        "Artificial Analysis Claude Sonnet 5.6 (Xhigh, Default Fallback)"
+      ]
+    },
+    {
+      "name": "Claude Sonnet 5.6",
+      "weight": 3,
+      "targets": [
+        "Claude Sonnet 5.6",
+        "Artificial Analysis Claude Sonnet 5.6 (Max, Default Fallback)",
+        "Artificial Analysis Claude Sonnet 5.6 (Xhigh, Default Fallback)"
+      ]
+    },
+    {
+      "name": "Gemini Helium",
+      "weight": 2.2,
+      "targets": [
+        "Gemini Helium",
+        "LLM Arena Gemini Helium (xHigh)"
+      ]
+    },
+    {
+      "name": "Kimi K3.2 Flash",
+      "weight": 1.4,
+      "targets": [
+        "Kimi K3.2 Flash"
+      ]
+    },
+    {
+      "name": "Muse Glimmer 1.5",
+      "weight": 1.4,
+      "targets": [
+        "Muse Glimmer 1.5"
+      ]
+    }
+  ]
+}

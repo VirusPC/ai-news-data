@@ -1,0 +1,70 @@
+{
+  "id": "OpenRouter 应用用量",
+  "source": "raw/models/openrouter-app-rankings.json",
+  "publisher": "OpenRouter",
+  "category": "模型榜单",
+  "url": "https://openrouter.ai/rankings",
+  "publish_date": null,
+  "items": [
+    {
+      "name": "Hermes Agent",
+      "value": 14.75
+    },
+    {
+      "name": "pi",
+      "value": 13.77
+    },
+    {
+      "name": "Claude Code",
+      "value": 12.63
+    },
+    {
+      "name": "Kilo Code",
+      "value": 6.69
+    },
+    {
+      "name": "Strix",
+      "value": 4.08
+    },
+    {
+      "name": "Codex",
+      "value": 3.89
+    },
+    {
+      "name": "DeepSeek Harness",
+      "value": 3.25
+    },
+    {
+      "name": "omp",
+      "value": 2.55
+    },
+    {
+      "name": "OpenClaw",
+      "value": 1.71
+    },
+    {
+      "name": "OpenHands",
+      "value": 1.35
+    },
+    {
+      "name": "HighLevel",
+      "value": 0.98
+    },
+    {
+      "name": "ISEKAI ZERO",
+      "value": 0.95
+    },
+    {
+      "name": "Nous Research API",
+      "value": 0.65
+    },
+    {
+      "name": "Portkey AI",
+      "value": 0.62
+    },
+    {
+      "name": "HackerAI",
+      "value": 0.62
+    }
+  ]
+}

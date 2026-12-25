@@ -1,0 +1,37 @@
+{
+  "id": "Gemini Helium",
+  "source": "cleaned/models/Gemini-Helium.json",
+  "title": "Google 发布 Gemini Helium",
+  "link": "https://antigravity.google/blog/gemini-helium-in-google-antigravity",
+  "lede": "Google 推出高效率推理与编码模型 <mark class=\"note-card-hl\">Gemini Helium</mark>，主打低延迟高频迭代、并行子 Agent 与 Orchestrator 执行器角色。",
+  "price": {
+    "text": "参考单价为输入 <mark class=\"note-card-hl\">1.5</mark> 美元、输出 7.5 美元每百万 token（取自 Artificial Analysis）。",
+    "rank": 56
+  },
+  "speed": {
+    "text": "OpenRouter 官方标准档延迟 <mark class=\"note-card-hl\">2.277 秒</mark>，吞吐 130.5 token/s。",
+    "rank": 20
+  },
+  "effect": {
+    "text": "55",
+    "rank": 17
+  },
+  "points": [
+    {
+      "label": "上线",
+      "text": "2026-12-18 随 Google Antigravity App、CLI 与 IDE 插件全量推送，提供 Low、Medium、High、Extra High 四档思考强度。"
+    },
+    {
+      "label": "定位",
+      "text": "面向高频代码库迭代与多 Agent 并行协作，在 Antigravity Orchestrator 中担任高速执行器，配合 Gemini Neon 或 Carbon 负责规划。"
+    },
+    {
+      "label": "成绩",
+      "text": "High 档在减少超 40% 输出 token 下追平 Gemini Hydrogen 最高智力分；SWE-sweep（Extra High 并行子 Agent）达 <mark class=\"note-card-hl\">18.9%</mark>（Hydrogen 为 13.5%），重复读文件减少 54%。"
+    },
+    {
+      "label": "实测",
+      "text": "本期 Artificial Analysis 智力指数 <mark class=\"note-card-hl\">55</mark>（Xhigh），排第 17/111 并新进 LLM Arena Top 15；混合价排第 56/110，OpenRouter 官方标准档延迟排第 20/28。"
+    }
+  ]
+}

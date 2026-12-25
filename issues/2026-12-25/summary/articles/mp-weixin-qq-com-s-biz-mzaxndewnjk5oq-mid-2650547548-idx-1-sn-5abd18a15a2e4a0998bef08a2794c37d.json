@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547548&idx=1&sn=5abd18a15a2e4a0998bef08a2794c37d",
+  "title": "淘天 SRE Agent 实践：75% 的应用全托管，是怎么做到的？",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547548&idx=1&sn=5abd18a15a2e4a0998bef08a2794c37d",
+  "lede": "淘天 SRE Agent 通过跨源取证、安全恢复与防作弊后训练，在生产环境实现 <mark class=\"note-card-hl\">75% 应用全托管</mark>值班与分钟级故障回滚闭环。",
+  "category": "实践",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "超大规模商业系统故障时，证据分散在发布记录、应用日志与基础设施中，人工跨团队拉群定位耗时久且易受现场持续变更干扰。",
+    "如何解决": "团队串联变更观测、跨源取证诊断与安全恢复执行，并对 Qwen 系列模型做<mark class=\"note-card-hl\">防作弊后训练</mark>，让 Agent 学会多轮取证定位根因、自动执行回滚并用业务指标核验恢复。",
+    "效果怎样": "生产环境 75% 应用已全托管，月均检测超 3 万次变更、拦截约 200 起风险；双十一分析 1411 个盯盘事件诊断正确率约 <mark class=\"note-card-hl\">93%</mark>，典型发布故障从告警到回滚约 4 分钟。",
+    "洞察与启发": "让 Agent 接管高危生产运维的关键不只是推理能力，而是训练其按证据链调查并把恢复动作纳入可验证护栏。",
+    "相关工作": "本期 AWS 与 Zuora 分享的线上遥测告警 Agent 后训练实践，同样聚焦运维排障闭环。"
+  },
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzaxndewnjk5oq-mid-2650547548-idx-1-sn-5abd18a15a2e4a0998bef08a2794c37d.json"
+}

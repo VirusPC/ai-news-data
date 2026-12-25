@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812211&idx=1&sn=f7a675689d737f06437d4624c8552cf3",
+  "title": "按下回车之后，Agent 到底做了什么？——从 DeepSeek Harness 源码看一次完整执行",
+  "link": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812211&idx=1&sn=f7a675689d737f06437d4624c8552cf3",
+  "lede": "腾讯工程师拆解 DeepSeek Harness（dsh）源码，以<mark class=\"note-card-hl\">一切皆插件、日志即事实</mark>剖析从用户回车到模型回复的完整执行链路。",
+  "category": "架构",
+  "company": "腾讯",
+  "sections": {
+    "解决什么问题": "开发者常把 Agent 能力归因于模型本身，却不清楚上下文装配、工具并行、权限沙箱以及崩溃后会话恢复在底层如何实现。",
+    "如何解决": "文章以一条改错别字指令为例，顺着 DeepSeek Harness 源码梳理<mark class=\"note-card-hl\">Model + Harness</mark>分层：如何拼装系统提示与 AGENTS.md、如何并行调度工具并设审批超时，以及如何靠日志落盘保证断线与崩溃可恢复。",
+    "效果怎样": "属于源码级架构拆解文章，帮助工程团队建立清晰的 Harness 设计心智模型，不含性能基准数据。",
+    "洞察与启发": "决定 Agent 稳定性和可控性的大部分工程复杂度都落在模型之外的 Harness 层。",
+    "相关工作": "本周腾讯程序员还连续发表了 WeClaw 运行时演进与从 0 到 1 手搓 Agent Harness 两篇实操文，形成完整系列。"
+  },
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mjm5odywmji2ma-mid-2649812211-idx-1-sn-f7a675689d737f06437d4624c8552cf3.json"
+}

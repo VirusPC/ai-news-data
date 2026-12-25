@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/deepseek-ai/3FS",
+  "source": "cleaned/projects/deepseek-ai-3fs.json",
+  "title": "3FS",
+  "link": "https://github.com/deepseek-ai/3FS",
+  "lede": "DeepSeek 开源的高性能分布式文件系统 <mark class=\"note-card-hl\">3FS</mark>，基于现代 SSD 与 RDMA 网络服务 AI 训练与推理存储负载。",
+  "category": "开源",
+  "company": "deepseek-ai",
+  "purpose": "为大规模 AI 训练数据读取、检查点写入与推理 KVCache 共享提供高吞吐、强一致的分布式存储层。",
+  "change": "本周重返 GitHub Trending 周榜第 5，vnext 分支新增纠删码（EC）与专用 KVCache 客户端；清洗时无 GitHub Release。",
+  "sections": {
+    "解决什么问题": "大规模模型训练和长上下文推理对存储带宽、元数据并发与 KVCache 共享提出极高要求，传统分布式文件系统难以兼顾性能与强一致。",
+    "如何解决": "3FS 采用存算分离架构汇总数千块 SSD 与 RDMA 带宽，用 CRAQ 协议保证强一致性，并在 vnext 分支通过 chunk API 直接提供 <mark class=\"note-card-hl\">KVCache 客户端</mark> 与纠删码支持。",
+    "效果怎样": "以标准文件接口和直连 chunk 访问同时覆盖训练与推理存储场景；清洗时核验到 <mark class=\"note-card-hl\">12702</mark> stars。",
+    "洞察与启发": "长上下文与多轮 Agent 推理正在把 KVCache 管理推向底层存储基础设施的必选项。",
+    "相关工作": "本期字节跳动也分享了火山引擎面向 Agent 在线协作与离线训练的存储实践。"
+  },
+  "stars": 12702,
+  "license": "MIT"
+}

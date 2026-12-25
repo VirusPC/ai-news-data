@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/components-building-company-harness",
+  "title": "The five components of building a \"company harness\"",
+  "date": "2026-12-20",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "Learn how LangChain built internal agents across marketing, sales, and engineering, and how they have completely changed how those teams work."
+}

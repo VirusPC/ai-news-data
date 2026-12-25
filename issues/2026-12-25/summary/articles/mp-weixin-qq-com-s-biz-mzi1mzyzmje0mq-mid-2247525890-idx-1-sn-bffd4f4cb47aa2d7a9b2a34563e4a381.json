@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525890&idx=1&sn=bffd4f4cb47aa2d7a9b2a34563e4a381",
+  "title": "从在线协作到离线训练：火山引擎 Agent 存储的六个应用场景",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525890&idx=1&sn=bffd4f4cb47aa2d7a9b2a34563e4a381",
+  "lede": "字节火山引擎梳理面向 Agent 的 <mark class=\"note-card-hl\">State Lake</mark> 存储体系，拆解从在线办公沙箱接续到离线强化学习并行分叉的六大场景。",
+  "category": "架构",
+  "company": "字节",
+  "sections": {
+    "解决什么问题": "在线 Agent 的临时沙箱会在任务结束后回收，跨天续做难以找回脚本与中间文件；离线强化学习则要求一批环境能从同一检查点快速克隆并行试错。",
+    "如何解决": "文章以豆包工作等业务为例，把系统盘依赖、原始资料与中间产物、长期成品按生命周期分层，用弹性块存储 EBS 与弹性文件存储 EFS 等构建<mark class=\"note-card-hl\">状态持久化存储</mark>，同时服务在线跨会话接续与离线并行试验。",
+    "效果怎样": "EBS 与 EFS 已成为豆包工作的默认存储底座，覆盖在线办公、团队创作、并行试验、效果评测、多端同步与运营排查六个场景。",
+    "洞察与启发": "Agent 基础设施正从“无状态请求转发”转向“有状态工作区持久化”，存储层成为长程协作与 RL 训练的共同底座。",
+    "相关工作": "本周 GitHub Trending 第 5 名 DeepSeek 3FS 同样在底层存储层发力，面向训练与推理 KVCache 优化。"
+  },
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzi1mzyzmje0mq-mid-2247525890-idx-1-sn-bffd4f4cb47aa2d7a9b2a34563e4a381.json"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/how-current-models-misbehave",
+  "title": "How current models misbehave",
+  "date": "2026-12-23",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out."
+}

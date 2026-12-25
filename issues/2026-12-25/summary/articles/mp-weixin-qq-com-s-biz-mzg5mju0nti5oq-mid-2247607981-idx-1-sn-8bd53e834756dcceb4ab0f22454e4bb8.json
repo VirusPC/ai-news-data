@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607981&idx=1&sn=8bd53e834756dcceb4ab0f22454e4bb8",
+  "title": "面向图像创作任务的 Skill 自进化机制与实践",
+  "link": "https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607981&idx=1&sn=8bd53e834756dcceb4ab0f22454e4bb8",
+  "lede": "百度 APP 研发中心搭建面向多模态图像创作的 <mark class=\"note-card-hl\">Skill 自进化</mark>系统，不改模型权重即可自动迭代复杂技能规则。",
+  "category": "实践",
+  "company": "百度",
+  "sections": {
+    "解决什么问题": "当业务 Skill 膨胀到多文件、上万字规则与复杂分支后，人工手调提示词极易顾此失彼，修好一类缺陷却引发另一类退步。",
+    "如何解决": "团队结合递归自进化（RSI）思路，在不改动底层模型权重的前提下，对成图结果与创作轨迹进行自动化评估，反推并自动改写 <mark class=\"note-card-hl\">SKILL.md 与规则文档</mark>，再经评测集回归验证。",
+    "效果怎样": "离线评测中，信息图整体可用率从 61% 提升至 <mark class=\"note-card-hl\">85%</mark>，显著减少人工反复调词的维护成本。",
+    "洞察与启发": "当 Skill 成为可版本化的工程资产，围绕它建立自动评测与自进化闭环将比手工雕琢提示词更具扩展性。",
+    "相关工作": "本期 AWS 与 Zuora 利用生产轨迹自动优化系统提示与模型后训练的做法，体现了类似的闭环思路。"
+  },
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzg5mju0nti5oq-mid-2247607981-idx-1-sn-8bd53e834756dcceb4ab0f22454e4bb8.json"
+}

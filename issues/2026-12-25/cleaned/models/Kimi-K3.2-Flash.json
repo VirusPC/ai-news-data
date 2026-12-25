@@ -1,0 +1,71 @@
+{
+  "id": "Kimi K3.2 Flash",
+  "name": "Kimi K3.2 Flash",
+  "release_url": "https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488137&idx=1&sn=8021f013db0879b300d6638c231338d3",
+  "openrouter_slug": "moonshotai/kimi-k3.2-flash",
+  "released": "2026-12-22",
+  "price": {
+    "input": 0.3,
+    "output": 1.2,
+    "unit": "USD per million tokens",
+    "source": "artificial_analysis",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488137&idx=1&sn=8021f013db0879b300d6638c231338d3",
+    "source_quote": "官方发布原文公布人民币 API 定价为每百万 token 输入 2 元、输出 8 元（缓存命中 0.04 元）；用于美元同口径排名的价格取自 raw/models/aa-language-models.json（0.3/1.2 USD 每百万 token）。",
+    "rank": 32,
+    "rank_of": 110,
+    "rank_metric": "blended_input_plus_3_output_over_4",
+    "rank_source": "artificial_analysis",
+    "rank_value": 0.975,
+    "rank_variant": "Kimi K3.2 Flash (Max)"
+  },
+  "speed": {
+    "latency_s": null,
+    "throughput_tps": null,
+    "source": "openrouter_official_standard",
+    "note": "官方 API 将于未来几周上线，本期 OpenRouter 官方端点目录中无 moonshotai/kimi-k3.2-flash 标准档延迟与吞吐，速度暂无。",
+    "rank": null,
+    "rank_of": null,
+    "rank_metric": "latency_p50_s",
+    "rank_source": "openrouter_official_standard"
+  },
+  "aa": {
+    "intelligence_index": 44,
+    "rank": 43,
+    "rank_of": 111,
+    "variant": "Kimi K3.2 Flash (Max)",
+    "aa_slug": "kimi-k3-2-flash",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 827,
+    "scored_models": 111,
+    "intelligence_index_version": 5.1,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-25T09:26:26+08:00",
+    "coding_index": null
+  },
+  "best_for": {
+    "text": "Kimi 首个 Flash 级轻量高速模型，100 万上下文且原生支持图片与视频输入，面向日常高频任务、实时助手，并可配合 K3.1 Pro 作为并行子 Agent；已适配国产芯片，计划数周内开放 API 与模型权重。",
+    "source": "release_article",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488137&idx=1&sn=8021f013db0879b300d6638c231338d3",
+    "source_quote": "这是我们第一次尝试做 Flash 模型，努力在速度、成本和性能三者之间达到更好的平衡。"
+  },
+  "source": "raw/articles/feeds.json",
+  "publisher": "月之暗面",
+  "category": "博客",
+  "url": "https://www.kimi.com/blog/",
+  "intelligence": {
+    "intelligence_index": 44,
+    "rank": 43,
+    "rank_of": 111,
+    "variant": "Kimi K3.2 Flash (Max)",
+    "aa_slug": "kimi-k3-2-flash",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 827,
+    "scored_models": 111,
+    "intelligence_index_version": 5.1,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2026-12-25T09:26:26+08:00",
+    "coding_index": null
+  }
+}

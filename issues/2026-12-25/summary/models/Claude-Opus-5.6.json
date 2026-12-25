@@ -1,0 +1,37 @@
+{
+  "id": "Claude Opus 5.6",
+  "source": "cleaned/models/Claude-Opus-5.6.json",
+  "title": "Anthropic 发布 Claude Opus 5.6",
+  "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "lede": "Anthropic 发布新一代旗舰模型 <mark class=\"note-card-hl\">Claude Opus 5.6</mark>，保持与 Opus 5.5 相同 API 单价，以 65 分登顶 Artificial Analysis 智力指数榜首。",
+  "price": {
+    "text": "API 价格与 Opus 5.5 相同，输入 <mark class=\"note-card-hl\">4</mark> 美元、输出 20 美元每百万 token（Fast 模式 8/40 美元）。",
+    "rank": 85
+  },
+  "speed": {
+    "text": "OpenRouter 官方标准档延迟 <mark class=\"note-card-hl\">2.436 秒</mark>，吞吐 89 token/s。",
+    "rank": 22
+  },
+  "effect": {
+    "text": "65",
+    "rank": 1
+  },
+  "points": [
+    {
+      "label": "上线",
+      "text": "2026-12-21 发布，同步登陆 Claude Platform、Amazon Bedrock、Google Cloud 与 Microsoft Foundry，API 模型名为 claude-opus-5-6；思考模式默认常开。"
+    },
+    {
+      "label": "定位",
+      "text": "面向复杂编码、长文档深度阅读、视觉与空间理解、3D 建模与仿真以及长程计算机操作任务，同步支持 Claude Duet 与 Claude 3D Builds。"
+    },
+    {
+      "label": "成绩",
+      "text": "官方评测在 FrontierCode 2.0 Main（Xhigh）拿到 <mark class=\"note-card-hl\">57.6%</mark>（Opus 5.5 为 47.3%、GPT-6.3 Astra 为 44.1%）；High 档在 AA 智力指数以约三分之一成本追平 GPT-6.3 Astra 最高分。"
+    },
+    {
+      "label": "实测",
+      "text": "本期 Artificial Analysis 智力指数为 <mark class=\"note-card-hl\">65</mark>（Max 档），在 111 个有分模型中排第 1；按混合价在 110 个模型中排第 85，OpenRouter 官方标准档延迟在 28 个模型中排第 22。"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/machine-learning-eval-scores",
+  "title": "What classic machine learning finds in your eval scores",
+  "date": "2026-12-23",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test."
+}

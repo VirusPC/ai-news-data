@@ -1,0 +1,16 @@
+{
+  "id": "https://claude.com/resources/articles/claude-3d-builds",
+  "source": "cleaned/articles/claude-com-resources-articles-claude-3d-builds.json",
+  "title": "Turn ideas into physical objects with Claude 3D Builds",
+  "link": "https://claude.com/resources/articles/claude-3d-builds",
+  "lede": "Anthropic 推出测试版 <mark class=\"note-card-hl\">Claude 3D Builds</mark>，让用户在对话中直接生成、修改并导出可用于制造或 3D 打印的三维模型。",
+  "category": "产品",
+  "company": "Anthropic",
+  "sections": {
+    "解决什么问题": "非专业建模用户想把产品或物件创意变成可 3D 打印的三维模型，往往受限于 CAD 软件门槛与反复建模成本。",
+    "如何解决": "借助 Claude Opus 5.6 与 Sonnet 5.6 增强的空间理解能力，Anthropic 新增 3D Builds 类型 Artifact，支持按自然语言描述<mark class=\"note-card-hl\">生成并迭代 3D 模型</mark>后直接导出。",
+    "效果怎样": "功能已以 beta 形式随 5.6 系列上线，订阅摘要未披露具体成功率或使用量数字。",
+    "洞察与启发": "模型空间与视觉能力的跃升正在把对话式 Artifact 从代码和网页延伸到物理世界制造。",
+    "相关工作": "本期 OpenAI 也在 ChatGPT 推进 Intelligent UI，多模态交互产物的边界持续外扩。"
+  }
+}

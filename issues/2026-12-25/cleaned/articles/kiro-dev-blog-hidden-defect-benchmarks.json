@@ -1,0 +1,10 @@
+{
+  "id": "https://kiro.dev/blog/hidden-defect-benchmarks",
+  "title": "Finding hidden defects in the benchmarks we use to evaluate Kiro",
+  "date": "2026-12-18",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Kiro",
+  "category": "博客",
+  "url": "https://kiro.dev/blog/",
+  "text": "A benchmark task pairs a coding problem with a grader that checks the agent’s work. A defective task still returns a normal-looking score. This post describes how we detect and repair such tasks."
+}

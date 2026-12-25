@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+  "title": "Patterns for building persistent agents",
+  "date": "2026-12-21",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up."
+}

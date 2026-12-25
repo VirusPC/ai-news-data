@@ -1,0 +1,84 @@
+{
+  "id": "OpenRouter 编程用量",
+  "source": "cleaned/models/boards/openrouter-programming.json",
+  "caption": "本榜统计 OpenRouter 编程场景的 token 用量，不是质量榜。DeepSeek V4.1 Flash 1214 新进榜并直接以 40.73T token 登顶第一，DeepSeek V4.1 Flash 1017 以 16.66T 退居第二；Muse Ember 1.1 与 GLM 5.4 新进前十五，Amazon Ergo 与 MiniMax M3.1 Flash 离开榜单。",
+  "highlights": [],
+  "arena_publish_date": null,
+  "items": [
+    {
+      "id": "OpenRouter 编程用量 DeepSeek V4.1 Flash 1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "value": 40.73
+    },
+    {
+      "id": "OpenRouter 编程用量 DeepSeek V4.1 Flash 1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "value": 16.66
+    },
+    {
+      "id": "OpenRouter 编程用量 meta/muse-ember-1.1-20261208:free",
+      "name": "meta/muse-ember-1.1-20261208:free",
+      "value": 7.8
+    },
+    {
+      "id": "OpenRouter 编程用量 Hy4 flash",
+      "name": "Hy4 flash",
+      "value": 4.73
+    },
+    {
+      "id": "OpenRouter 编程用量 DeepSeek V4.1 Flash",
+      "name": "DeepSeek V4.1 Flash",
+      "value": 4.62
+    },
+    {
+      "id": "OpenRouter 编程用量 GLM 5.3 Flash",
+      "name": "GLM 5.3 Flash",
+      "value": 4.22
+    },
+    {
+      "id": "OpenRouter 编程用量 Kimi K3.1 Pro",
+      "name": "Kimi K3.1 Pro",
+      "value": 4.17
+    },
+    {
+      "id": "OpenRouter 编程用量 Muse Ember 1.1",
+      "name": "Muse Ember 1.1",
+      "value": 4.16
+    },
+    {
+      "id": "OpenRouter 编程用量 GLM 5.4",
+      "name": "GLM 5.4",
+      "value": 3.7
+    },
+    {
+      "id": "OpenRouter 编程用量 Claude Opus 5.5",
+      "name": "Claude Opus 5.5",
+      "value": 2.59
+    },
+    {
+      "id": "OpenRouter 编程用量 Nemotron 3.5 Super VL (free)",
+      "name": "Nemotron 3.5 Super VL (free)",
+      "value": 2.55
+    },
+    {
+      "id": "OpenRouter 编程用量 GPT-6 Luna",
+      "name": "GPT-6 Luna",
+      "value": 2.17
+    },
+    {
+      "id": "OpenRouter 编程用量 Gemini 4 Neon",
+      "name": "Gemini 4 Neon",
+      "value": 1.99
+    },
+    {
+      "id": "OpenRouter 编程用量 MiMo-V2.6-Flash",
+      "name": "MiMo-V2.6-Flash",
+      "value": 1.63
+    },
+    {
+      "id": "OpenRouter 编程用量 Nemotron 3 Ultra (free)",
+      "name": "Nemotron 3 Ultra (free)",
+      "value": 1.51
+    }
+  ]
+}

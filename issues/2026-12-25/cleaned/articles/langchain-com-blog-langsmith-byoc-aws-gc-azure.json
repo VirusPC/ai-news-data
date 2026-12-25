@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/langsmith-byoc-aws-gc-azure",
+  "title": "LangSmith BYOC is now available on AWS, Azure, and Google Cloud",
+  "date": "2026-12-20",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "LangSmith BYOC now runs on AWS (GA), Azure and Google Cloud (Beta). Your traces, evals, and agent deployments stay in your cloud account while LangChain runs it."
+}
