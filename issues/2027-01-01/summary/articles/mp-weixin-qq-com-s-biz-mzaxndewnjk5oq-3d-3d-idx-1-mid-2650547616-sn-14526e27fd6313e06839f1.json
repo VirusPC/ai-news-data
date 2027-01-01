@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547616&idx=1&sn=14526e27fd6313e06839f154ed6d71e0",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzaxndewnjk5oq-3d-3d-idx-1-mid-2650547616-sn-14526e27fd6313e06839f1.json",
+  "title": "恩熙数字人的云端运行架构与稳定性实践",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547616&idx=1&sn=14526e27fd6313e06839f154ed6d71e0",
+  "lede": "天猫技术团队介绍云端数字人<mark class=\"note-card-hl\">恩熙同学</mark>的运行架构，用户在钉钉里就能让它排查问题、开发和部署。",
+  "category": "架构",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "数字人要在群聊里协助多人研发，既要隔离执行环境、区分不同成员的权限，又要让每一轮对话的链路可以追踪。",
+    "如何解决": "恩熙后端负责消息接入、沙箱调度和身份绑定，Runtime 在 Aone Sandbox 里维护 Agent 会话；权限采用<mark class=\"note-card-hl\">手脑分离</mark>架构，群沙箱保留讨论上下文，命令则在本轮发起人的个人沙箱中以本人授权执行，每轮对话用 routeId 串起各环节记录。",
+    "效果怎样": "投递与回卡被拆成两个独立动作，后端投递完就能结束请求，Runtime 产出<mark class=\"note-card-hl\">第一段正文</mark>就能流式更新钉钉卡片；文中用告警案例展示 routeId 记录如何帮助定位问题。",
+    "洞察与启发": "群里延续的是上下文，不是上一个人的权限；多人协作的 Agent 需要把决策和执行身份分开。",
+    "相关工作": "同期 DataWorks DataAgent 用 OpenTelemetry trace 串联执行链路，同样依靠统一标识定位问题。"
+  }
+}

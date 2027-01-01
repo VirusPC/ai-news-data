@@ -1,0 +1,52 @@
+{
+  "gaps": [
+    {
+      "path": "projects/releases.json",
+      "reason": "没有单独的仓库发布记录来源，不编空发布列表。"
+    },
+    {
+      "path": "articles/feeds.json#meta-ai",
+      "reason": "主源 feed_meta_ai.xml 与备源 meta-ai-rsshub 均 stopped。列表页 https://ai.meta.com/blog/ 已打开，最新日期 2026-07-27，窗口 2026-12-25 至 2026-12-31内无新文。与上期连续主源和备源都失败，建议换源。（Meta 研究博客 meta-ai-research 列表页可用，最新 2026-12-18，本窗口无新文。）"
+    },
+    {
+      "path": "articles/feeds.json#anthropic-engineering",
+      "reason": "主源 feed_anthropic_engineering.xml 本期 stopped（最新条目 2026-11-25）。列表页 https://www.anthropic.com/engineering 已打开，最新日期 2026-11-25，窗口 2026-12-25 至 2026-12-31内无新文。"
+    },
+    {
+      "path": "articles/feeds.json#cursor",
+      "reason": "主源 feed_cursor.xml 已 stopped，meta 没有备源。列表页 https://cursor.com/blog 与 https://cursor.com/cn/blog 已打开，最新日期 2026-12-07，窗口 2026-12-25 至 2026-12-31内无新文。与上期连续主源失败，建议换源。"
+    },
+    {
+      "path": "articles/feeds.json#deepseek-harness",
+      "reason": "主源已 stopped，meta 没有 listUrls，无法走列表页退路，无法核对窗口 2026-12-25 至 2026-12-31内是否有新文。连续多期主源失败，建议换源。"
+    },
+    {
+      "path": "articles/feeds.json#codebuddy",
+      "reason": "无原生 feed。列表页 https://www.codebuddy.ai/blog 本次请求返回 504 Gateway Timeout，无法核对窗口 2026-12-25 至 2026-12-31内是否有新文。连续多期列表页失败，建议换源。"
+    },
+    {
+      "path": "articles/feeds.json#datacamp",
+      "reason": "无原生 feed。列表页 https://www.datacamp.com/blog/category/ai 的文本转换可读，显示窗口内有 1 篇「Muse Video 2 vs PixVerse V7: Which AI Video Model Wins?」（2026-12-28），但页面 HTML 请求返回 HTTP 403，拿不到文章链接，本次运行没有浏览器可用，未写入 feeds.json。"
+    },
+    {
+      "path": "articles/feeds.json#roocode",
+      "reason": "无原生 feed。列表页 https://roocode.com/blog 跳到 Roomote 产品页，看不到博客文章入口，无法核对本窗口是否有新文。连续多期列表页失败，建议换源。"
+    },
+    {
+      "path": "articles/feeds.json#jxnl",
+      "reason": "主源 feed_rss_created.xml 已 stopped。列表页 https://jxnl.co/writing/ 已打开，没有窗口 2026-12-25 至 2026-12-31内的新文。连续多期主源失败，建议换源。"
+    },
+    {
+      "path": "articles/feeds.json#baoyu",
+      "reason": "主源 baoyu.io/feed.xml 已 stopped（最新 2026-10-20）。列表页 https://baoyu.io/ 已打开，最新日期 2026-10-20，窗口 2026-12-25 至 2026-12-31内无新文。连续多期主源失败，建议换源。"
+    },
+    {
+      "path": "articles/feeds.json#sankalp",
+      "reason": "主源 sankalp.bearblog.dev/feed/ 已 stopped。列表页 https://sankalp.bearblog.dev/blog/ 最新日期 2026-10-20，窗口 2026-12-25 至 2026-12-31内无新文。连续多期主源失败，建议换源。"
+    },
+    {
+      "path": "articles/feeds.json#goose",
+      "reason": "主源 goose-docs.ai/blog/rss.xml 已 stopped。列表页 https://goose-docs.ai/blog/ 最新日期 2026-10-28，窗口 2026-12-25 至 2026-12-31内无新文。连续多期主源失败，建议换源。"
+    }
+  ]
+}

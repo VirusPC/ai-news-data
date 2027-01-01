@@ -1,0 +1,87 @@
+{
+  "id": "Artificial Analysis",
+  "source": "cleaned/models/boards/aa.json",
+  "caption": "窗口内新发布的 Grok 5 有两个档位进入 Top 15：Grok 5 (High) 与 Grok 5 (Max) 均为 60 分，并列第 7。Claude Opus 5.6 (Max, Default Fallback) 以 65 分保持第一，前 6 名与上一期相同；GPT-6.3 Astra (High) 与 Claude Sonnet 5.6 (Xhigh, Default Fallback) 离开 Top 15。红圈：Grok 5 (High)、Grok 5 (Max)。",
+  "highlights": [
+    "Grok 5 (High)",
+    "Grok 5 (Max)"
+  ],
+  "arena_publish_date": null,
+  "items": [
+    {
+      "id": "Artificial Analysis Claude Opus 5.6 (Max, Default Fallback)",
+      "name": "Claude Opus 5.6 (Max, Default Fallback)",
+      "value": 65
+    },
+    {
+      "id": "Artificial Analysis Claude Fable 5.2 (Max, Default Fallback)",
+      "name": "Claude Fable 5.2 (Max, Default Fallback)",
+      "value": 62
+    },
+    {
+      "id": "Artificial Analysis Claude Opus 5.6 (Xhigh, Default Fallback)",
+      "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+      "value": 62
+    },
+    {
+      "id": "Artificial Analysis Claude Opus 5.6 (High, Default Fallback)",
+      "name": "Claude Opus 5.6 (High, Default Fallback)",
+      "value": 61
+    },
+    {
+      "id": "Artificial Analysis GPT-6.3 Astra (Max)",
+      "name": "GPT-6.3 Astra (Max)",
+      "value": 61
+    },
+    {
+      "id": "Artificial Analysis GPT-6.3 Astra (Persistent)",
+      "name": "GPT-6.3 Astra (Persistent)",
+      "value": 61
+    },
+    {
+      "id": "Artificial Analysis Grok 5 (High)",
+      "name": "Grok 5 (High)",
+      "value": 60
+    },
+    {
+      "id": "Artificial Analysis Grok 5 (Max)",
+      "name": "Grok 5 (Max)",
+      "value": 60
+    },
+    {
+      "id": "Artificial Analysis Claude Fable 5.2 (Xhigh, Default Fallback)",
+      "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+      "value": 59
+    },
+    {
+      "id": "Artificial Analysis Claude Opus 5.6 (Low, Default Fallback)",
+      "name": "Claude Opus 5.6 (Low, Default Fallback)",
+      "value": 59
+    },
+    {
+      "id": "Artificial Analysis Claude Opus 5.6 (Medium, Default Fallback)",
+      "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+      "value": 59
+    },
+    {
+      "id": "Artificial Analysis Claude Sonnet 5.6 (Max, Default Fallback)",
+      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "value": 59
+    },
+    {
+      "id": "Artificial Analysis GPT-6.3 Astra (Xhigh)",
+      "name": "GPT-6.3 Astra (Xhigh)",
+      "value": 59
+    },
+    {
+      "id": "Artificial Analysis Gemini 4 Neon (Xhigh)",
+      "name": "Gemini 4 Neon (Xhigh)",
+      "value": 59
+    },
+    {
+      "id": "Artificial Analysis Claude Fable 5.2 (High, Default Fallback)",
+      "name": "Claude Fable 5.2 (High, Default Fallback)",
+      "value": 58
+    }
+  ]
+}

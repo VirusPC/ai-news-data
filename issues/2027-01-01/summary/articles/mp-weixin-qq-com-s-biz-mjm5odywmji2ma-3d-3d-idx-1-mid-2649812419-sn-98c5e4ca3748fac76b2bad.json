@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812419&idx=1&sn=98c5e4ca3748fac76b2bad74f06afc11",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mjm5odywmji2ma-3d-3d-idx-1-mid-2649812419-sn-98c5e4ca3748fac76b2bad.json",
+  "title": "AI 编程时代的降熵方法与工程实践",
+  "link": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812419&idx=1&sn=98c5e4ca3748fac76b2bad74f06afc11",
+  "lede": "腾讯工程师提出<mark class=\"note-card-hl\">架构驱动开发</mark>（ADD），用共同的架构视图替代全量人工审码和文档驱动开发。",
+  "category": "实践",
+  "company": "腾讯",
+  "sections": {
+    "解决什么问题": "AI 让代码生成速度提升了 1～2 个数量级，人类却既审不动海量代码，也管不住 AI 维护的庞大文档，仓库里的偶发复杂度快速累积。",
+    "如何解决": "作者从《人月神话》的复杂度理论和信息论的降熵视角出发，把人与 AI、AI 与 AI 的对齐载体放在架构视图上；开源项目 <a href=\"https://github.com/liupengfeiCk/arch-model\">arch-model</a> 以仓库中的 <mark class=\"note-card-hl\">.arch/*.mmd</mark>（Mermaid）文本为唯一真源，做多 Agent 架构协作与演进看板。",
+    "效果怎样": "文章论证全量人工审码在带宽上已经失效、SDD 会暴露<mark class=\"note-card-hl\">六类结构性失灵</mark>，并展示 arch-model 在真实研发工作台中的落地形态；没有给出量化对比。",
+    "洞察与启发": "自然语言文档同样是高熵媒介，约束 AI 需要可校验、低熵的结构化载体。",
+    "相关工作": "CodeRabbit 关于 PR 的讨论和淘宝的 AI Coding 复盘都在回应同一个审核瓶颈。"
+  }
+}

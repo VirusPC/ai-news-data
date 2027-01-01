@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/engineering-leaders-roi",
+  "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+  "date": "2026-12-31",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend."
+}

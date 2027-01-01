@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525963&idx=3&sn=e14ce4e3cfdfcea58b6922a425539dc0",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzi1mzyzmje0mq-3d-3d-idx-3-mid-2247525963-sn-e14ce4e3cfdfcea58b6922.json",
+  "title": "AgentKit 全新升级：助力企业 Agent 走向规模应用",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525963&idx=3&sn=e14ce4e3cfdfcea58b6922a425539dc0",
+  "lede": "火山引擎 <mark class=\"note-card-hl\">AgentKit</mark> 升级六项能力，目标是让企业 Agent 从生产可用走向规模应用。",
+  "category": "产品",
+  "company": "字节",
+  "sections": {
+    "解决什么问题": "Agent 数量和任务时长都在快速增长，企业需要解决长任务持续运行、并行任务互不干扰、跨团队复用、权限治理和上线效果评估等问题。",
+    "如何解决": "这次升级了 AgentKit Studio（开发、调试、评测一体）、Execution Plane（决策、执行与状态解耦，支持<mark class=\"note-card-hl\">断点恢复</mark>）、Sandbox（按需隔离的执行环境）、Gateway 与 Registry（统一接入、能力复用与模型路由）、Control Plane（身份、权限与审计）以及 Eval（把真实运行轨迹转成评测用例）。",
+    "效果怎样": "演讲引用 IDC 预测：到 2027 年，全球 2000 强企业的 Agent 使用规模将增至 10 倍，Token 与 API 调用负荷将增至 <mark class=\"note-card-hl\">1000 倍</mark>；升级本身没有给出效果数字。",
+    "洞察与启发": "企业 Agent 的瓶颈正在从模型转向运行时、沙箱、网关与治理这些基础设施。",
+    "相关工作": "同期 AWS 推出 Bedrock Managed Agents for OpenAI，同样托管长时间运行的 Agent 循环。"
+  }
+}

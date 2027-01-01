@@ -1,0 +1,10 @@
+{
+  "id": "https://x.com/Alibaba_Qwen/status/2138511056800755952",
+  "title": "Qwen-Audio-4-ASR ranks #1 on the AA-WER Index for Speech to Text, with a 1.58% word error rate. Come...",
+  "date": "2026-12-31",
+  "source": "raw/articles/feeds.json",
+  "publisher": "千问",
+  "category": "博客",
+  "url": "https://qwen.ai/research",
+  "text": "Qwen-Audio-4-ASR ranks #1 on the AA-WER Index for Speech to Text, with a 1.58% word error rate. Come build with it! 🥳 @ArtificialAnlys Artificial Analysis@ArtificialAnlys Alibaba's Qwen-Audio-4-ASR ranks #1 on the AA-WER Index for non-streaming Speech to Text, at 1.58% word error rate It transcribes pre-recorded audio through Alibaba Cloud's Model Studio API. ➤ AA-WER Index: just ahead of Seed ASR 2.5 (1.59%), and down from 3.94% for Alibaba's earlier Qwen3 ASR Flash ➤ By dataset: #2 on AA-AgentTalk, #3 on Earnings22, #9 on VoxPopuli ➤ Speed: 38x faster than real time, slower than most of the 10 most accurate models ➤ Price: $1.68 per 1,000 minutes, less than Seed ASR 2.5 ($2.00) Congratulations to the @Alibaba_Qwen team on the release! 🧵 🔗 View Quoted Tweet 💬83🔄32❤️650👀48760📊122 ⚡ Powered by xgo.ing"
+}

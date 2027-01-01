@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/kalil0321/reverse-api-engineer",
+  "source": "cleaned/projects/kalil0321-reverse-api-engineer.json",
+  "title": "reverse-api-engineer",
+  "link": "https://github.com/kalil0321/reverse-api-engineer",
+  "lede": "reverse-api-engineer 能把没有 API 的网站<mark class=\"note-card-hl\">逆向</mark>成带类型的 API 客户端。",
+  "category": "开源",
+  "company": "kalil0321",
+  "purpose": "读取网页背后的请求，为没有公开 API 的网站生成带类型、经过验证的 API 客户端。",
+  "change": "本周 GitHub Trending 周榜第 3，上周未进榜；窗口结束日及之前最近的 Release 发布于 2026-12-28。",
+  "sections": {
+    "解决什么问题": "很多网站没有公开 API，手工抓包、分析请求再写客户端很耗时。",
+    "如何解决": "用户自己浏览网站，或者交给 Agent 去浏览，rae 读取页面背后的请求，用指定语言写出客户端，并<mark class=\"note-card-hl\">检查它能否工作</mark>；它在本机运行，接入 Claude Code、Codex、Cursor、OpenCode、Copilot 等现有 Agent。",
+    "效果怎样": "通过 uv tool install 即可安装；默认对模型<mark class=\"note-card-hl\">隐藏识别出的凭证</mark>，并提供 purge 命令删除保存的录制和对话。",
+    "洞察与启发": "Agent 让「逆向接口再封装」这类脏活变成可复用的流水线，而凭证隔离成了默认设计。",
+    "相关工作": "它和把现有系统封装成 MCP 服务器供 Agent 调用的做法思路互补。"
+  },
+  "stars": 17335,
+  "license": "MIT"
+}

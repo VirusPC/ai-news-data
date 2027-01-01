@@ -1,0 +1,10 @@
+{
+  "id": "https://www.warp.dev/blog/software-factory-as-code",
+  "title": "How to define software factories as code",
+  "date": "2026-12-30",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Warp",
+  "category": "博客",
+  "url": "https://www.warp.dev/blog",
+  "text": "How to use the open-source Open Factory Spec to define software factories, blueprints to coordinate agents, and evals to measure performance, with best practices from the Warp team."
+}

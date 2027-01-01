@@ -1,0 +1,16 @@
+{
+  "id": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+  "source": "cleaned/articles/aws-amazon-com-blogs-machine-learning-introducing-amazon-bedrock-managed-agents-for-openai.json",
+  "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+  "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+  "lede": "AWS 以预览版推出 <mark class=\"note-card-hl\">Amazon Bedrock Managed Agents for OpenAI</mark>，把 OpenAI 的 Codex harness 作为托管 Agent 循环运行在 Bedrock 上。",
+  "category": "产品",
+  "company": "AWS",
+  "sections": {
+    "解决什么问题": "自建 Agent 不只是写提示词，还要编写并托管循环、存储会话、随历史增长裁剪上下文、安全运行工具、从中断中恢复并接入认证与审计，每个 Agent 都要重复搭这些管道。",
+    "如何解决": "BMA 由 AWS 托管 Agent 循环：推理与会话状态留在 Bedrock，工具执行留在用户可控的计算环境，沿用现有 IAM 身份与权限；一个 Agent 由指令、Skills、<mark class=\"note-card-hl\">MCP</mark> 工具、执行环境和 IAM 角色组成，每个任务对应一个会话。",
+    "效果怎样": "文中以发票核对为例：一张发票起初超出已批准采购单 <mark class=\"note-card-hl\">15%</mark>，Agent 先核对一次，供应商更正后又在同一会话里再次核对。目前是预览版，没有给出性能数字。",
+    "洞察与启发": "云厂商开始把模型厂的 harness 当作托管运行时来提供，Agent 循环本身正在变成基础设施的一部分。",
+    "相关工作": "同期火山引擎 AgentKit 升级 Execution Plane 与 Sandbox，也在解决长任务持续运行与隔离执行的问题。"
+  }
+}

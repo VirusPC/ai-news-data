@@ -1,0 +1,16 @@
+{
+  "id": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+  "source": "cleaned/articles/langchain-com-blog-towards-automating-eval-engineering.json",
+  "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+  "link": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+  "lede": "LangChain 推出 <mark class=\"note-card-hl\">Eval Engineering Skill</mark>，从 Agent 的仓库和运行轨迹出发起草评测。",
+  "category": "产品",
+  "company": "LangChain",
+  "sections": {
+    "解决什么问题": "给 Agent 写评测需要理解它的代码和真实运行轨迹，手工整理评测用例成本高。",
+    "如何解决": "这个 Skill 检查 Agent 的仓库与 traces，通过<mark class=\"note-card-hl\">用户访谈</mark>提出评测建议，最后输出可以直接运行的 Harbor 任务。",
+    "效果怎样": "订阅摘要只给出<mark class=\"note-card-hl\">能力描述</mark>，没有提供评测覆盖率之类的数字。",
+    "洞察与启发": "评测工程本身也在被做成 Skill，交给 Agent 去完成。",
+    "相关工作": "本期 Warp 的 Open Factory Spec 同样把 evals 作为衡量软件工厂表现的一部分。"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "Grok 5",
+  "source": "cleaned/models/Grok-5.json",
+  "title": "SpaceX Super Intelligence 发布 Grok 5 beta",
+  "link": "https://x.ai/news/grok-5",
+  "lede": "SpaceX Super Intelligence 以 beta 形式发布 <mark class=\"note-card-hl\">Grok 5</mark>，定位编码、工程与知识工作的前沿模型。",
+  "price": {
+    "text": "输入 <mark class=\"note-card-hl\">2</mark> 美元、输出 6 美元每百万 token，缓存 token 0.2 美元；beta 期间 API 价格五折。",
+    "rank": 60
+  },
+  "speed": {
+    "text": "暂无"
+  },
+  "effect": {
+    "text": "60",
+    "rank": 7
+  },
+  "points": [
+    {
+      "label": "上线",
+      "text": "2026-12-31 以 beta 形式发布，可以申请加入 beta 提供反馈；beta 期间 API 价格五折，使用上限也大幅提高。"
+    },
+    {
+      "label": "定位",
+      "text": "面向工程、数学与科学难题，从芯片设计、车辆仿真到开放研究问题；官方称它在 SpaceX 与 Tesla 的真实工程基准上超过所有公开可用模型。"
+    },
+    {
+      "label": "成绩",
+      "text": "官方表格中 Grok 5 Beta（max）的 CodeBench 4.1 为 <mark class=\"note-card-hl\">67.5%</mark>，Terminal-Bench 4.1 为 67.7%，SWE-Marathon v1.2 为 85.0%。"
+    },
+    {
+      "label": "架构",
+      "text": "官方称 Grok 5 是 1.8 万亿参数的 looped transformer，模型架构针对 NVIDIA GB300 NVL72 机架设计。"
+    },
+    {
+      "label": "实测",
+      "text": "本期 Artificial Analysis 智力指数为 <mark class=\"note-card-hl\">60</mark>（High 档），在 123 个有分模型中排第 7；按混合价在 121 个模型中排第 60；本期 OpenRouter 官方端点目录里还没有它的速度数据。"
+    }
+  ]
+}

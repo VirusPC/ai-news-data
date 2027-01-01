@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247501958&idx=1&sn=d2be70a1a482568419446ab5a33f0c16",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzkxmtyymtazna-3d-3d-idx-1-mid-2247501958-sn-d2be70a1a482568419446a.json",
+  "title": "Qwen-Audio-4 API上线：“听”“说”再进阶，“聊”“办”两不误",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247501958&idx=1&sn=d2be70a1a482568419446ab5a33f0c16",
+  "lede": "千问 AI 平台上线 <mark class=\"note-card-hl\">Qwen-Audio-4</mark> 系列 API，用 Live、TTS、ASR 三款专项模型分别覆盖实时对话、语音合成与语音识别。",
+  "category": "模型",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "语音交互里的一次停顿、一处重音或中途改主意都会改变一句话的含义，AI 需要在任务已经开始后继续听懂这些变化，并及时调整回应与行动。",
+    "如何解决": "新一代模型统一建模音频理解、音频生成与轮次式语音交互。Qwen-Audio-4-Live 是原生全双工实时语音模型，依托前后台协同在持续对话中执行任务，做到<mark class=\"note-card-hl\">边听边说、边聊边办</mark>；TTS 通过音色与韵律解耦分别控制声音身份和表达风格，ASR 支持实时分角色识别、视觉上下文增强与可控文本润色。",
+    "效果怎样": "TTS 支持 <mark class=\"note-card-hl\">138</mark> 种语言，ASR 支持 153 种语言；文中称 TTS 在 Artificial Analysis 最新语音模型榜拿下语音合成与声音复刻两项第一，时长控制演示中目标 11.8 秒的合成实测为 11.76 秒。",
+    "洞察与启发": "语音模型正从被动应答转向持续交互，全双工加后台任务执行，让语音成为人与 Agent 实时协作的入口。",
+    "相关工作": "Live 模型建立在 Qwen-Audio-3.1-Live 的基础上，进一步降低应答时延并增强多步任务执行能力。"
+  }
+}

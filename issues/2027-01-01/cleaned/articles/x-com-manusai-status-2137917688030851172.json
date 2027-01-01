@@ -1,0 +1,10 @@
+{
+  "id": "https://x.com/ManusAI/status/2137917688030851172",
+  "title": "Try persistent mode :)",
+  "date": "2026-12-29",
+  "source": "raw/articles/feeds.json",
+  "publisher": "Manus",
+  "category": "博客",
+  "url": "https://manus.im/blog",
+  "text": "Try persistent mode :) Fan Bin@roxasorag Just shipped Persistent mode in @ManusAI 2.0 Max, powered by GPT-6.3 Astra. I tested it by asking Manus to visualize a prompt's journey from Singapore to OpenAI's GPUs and back in interactive 3D. With Persistent mode, Manus kept iterating and refining the page on its own after just one prompt. Didn't even need Blender — built entirely in WebGL, so you can explore it right in your browser. prompt-journey.manus.space Genuinely blew me away watching it. Crazy to actually see how the bleeding edge of the modern internet works under the hood: Your browser does not support the video tag. 🔗 View on Twitter 🔗 View Quoted Tweet 💬7🔄7❤️112👀15737📊17 ⚡ Powered by xgo.ing"
+}

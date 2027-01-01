@@ -1,0 +1,70 @@
+{
+  "id": "LLM Arena",
+  "source": "raw/models/llm-arena-2026-12-28.json",
+  "publisher": "LLM Arena",
+  "category": "模型榜单",
+  "url": "https://arena.ai/",
+  "publish_date": "2026-12-28",
+  "items": [
+    {
+      "name": "GPT-6.3 Astra (Max)",
+      "value": 1550.81
+    },
+    {
+      "name": "Gemini 4 Carbon (High)",
+      "value": 1530.79
+    },
+    {
+      "name": "Gemini 4 Argon (High)",
+      "value": 1523.27
+    },
+    {
+      "name": "Gemini 4 Neon (xHigh)",
+      "value": 1518.51
+    },
+    {
+      "name": "Muse Wonder (Max)",
+      "value": 1513.5
+    },
+    {
+      "name": "Claude Fable 5 (High)",
+      "value": 1503.8
+    },
+    {
+      "name": "Claude Fable 5.2 (Max)",
+      "value": 1503.79
+    },
+    {
+      "name": "Claude Opus 5.5 (High)",
+      "value": 1503.05
+    },
+    {
+      "name": "Claude Opus 4.6 (High)",
+      "value": 1502.87
+    },
+    {
+      "name": "Claude Opus 4.7 (High)",
+      "value": 1501.26
+    },
+    {
+      "name": "Claude Fable 5.1 (Max)",
+      "value": 1500.25
+    },
+    {
+      "name": "Gemini 4 Hydrogen (xHigh)",
+      "value": 1498.3
+    },
+    {
+      "name": "Gemini 3.8 Flash (High)",
+      "value": 1498.07
+    },
+    {
+      "name": "Muse Spark 1.3 (Max)",
+      "value": 1497.9
+    },
+    {
+      "name": "Gemini Helium (xHigh)",
+      "value": 1496.2
+    }
+  ]
+}

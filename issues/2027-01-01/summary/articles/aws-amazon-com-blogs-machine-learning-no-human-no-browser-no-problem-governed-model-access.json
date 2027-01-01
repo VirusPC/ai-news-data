@@ -1,0 +1,16 @@
+{
+  "id": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+  "source": "cleaned/articles/aws-amazon-com-blogs-machine-learning-no-human-no-browser-no-problem-governed-model-access.json",
+  "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+  "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+  "lede": "AWS 介绍如何让无人值守的编码 Agent 通过 AgentCore gateway 获得<mark class=\"note-card-hl\">受治理的模型访问</mark>。",
+  "category": "实践",
+  "company": "AWS",
+  "sections": {
+    "解决什么问题": "编码 Agent 越来越多地在 CI 流水线、软件工厂或工单触发下无人运行，而企业 LLM 网关通常依赖交互式浏览器登录来认证调用方，无人值守时没人能完成登录。",
+    "如何解决": "做法是为每个或每一类 Agent 在企业身份提供商注册 OAuth 客户端，走 <mark class=\"note-card-hl\">OAuth 2.0 client credentials</mark> 机器对机器流程换取短期 JWT，再通过 AgentCore gateway inference targets 访问模型。",
+    "效果怎样": "令牌交换只是<mark class=\"note-card-hl\">一次 HTTPS 调用</mark>，Agent 会话一启动就能认证；运维团队仍能在中央网关统一观察和控制成本、访问与审计。文中没有给出量化数据。",
+    "洞察与启发": "Agent 需要一个与调用它的人分开的机器身份，这是把编码 Agent 放进生产流水线的前提。",
+    "相关工作": "它是 AWS 另一篇《Hosting coding agents on Amazon Bedrock AgentCore》的下半篇，前者讲怎样给这些 Agent 一个安全的运行环境。"
+  }
+}

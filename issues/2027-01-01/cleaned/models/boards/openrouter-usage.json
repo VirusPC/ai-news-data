@@ -1,0 +1,70 @@
+{
+  "id": "OpenRouter 本周用量",
+  "source": "raw/models/openrouter-rankings-daily.json",
+  "publisher": "OpenRouter",
+  "category": "模型榜单",
+  "url": "https://openrouter.ai/rankings",
+  "publish_date": null,
+  "items": [
+    {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "value": 128.41
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "value": 26.21
+    },
+    {
+      "name": "Hy4.1 flash",
+      "value": 25.68
+    },
+    {
+      "name": "DeepSeek V4.1 Flash",
+      "value": 8.92
+    },
+    {
+      "name": "GPT-6 Luna",
+      "value": 6.99
+    },
+    {
+      "name": "Solar Mini 4.5",
+      "value": 6.74
+    },
+    {
+      "name": "GLM 5.3 Flash",
+      "value": 6.71
+    },
+    {
+      "name": "Kimi K3.1 Pro",
+      "value": 5.7
+    },
+    {
+      "name": "Muse Ember 1.1",
+      "value": 5.22
+    },
+    {
+      "name": "MiniMax M4",
+      "value": 4.89
+    },
+    {
+      "name": "Claude Opus 5.5",
+      "value": 4.03
+    },
+    {
+      "name": "Mistral 5 Flash",
+      "value": 3.76
+    },
+    {
+      "name": "Nemotron 3.5 Super VL (free)",
+      "value": 3.21
+    },
+    {
+      "name": "Kimi K3.2 Flash",
+      "value": 3.09
+    },
+    {
+      "name": "perplexity/pplx-decider-v1.3-20261112:free",
+      "value": 2.99
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+  "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+  "date": "2026-12-29",
+  "source": "raw/articles/feeds.json",
+  "publisher": "LangChain",
+  "category": "博客",
+  "url": "https://www.langchain.com/blog",
+  "text": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks."
+}

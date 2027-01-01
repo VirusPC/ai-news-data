@@ -1,0 +1,60 @@
+{
+  "keywords": [
+    {
+      "name": "审核瓶颈",
+      "weight": 5,
+      "targets": [
+        "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547666&idx=1&sn=fad0b62fb3a4726416e03d0f331dc089",
+        "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812419&idx=1&sn=98c5e4ca3748fac76b2bad74f06afc11",
+        "https://coderabbit.ai/blog/if-nobody-reads-the-code-why-bother-with-pull-requests",
+        "https://ampcode.com/news/one-file-at-a-time"
+      ]
+    },
+    {
+      "name": "托管运行时",
+      "weight": 5,
+      "targets": [
+        "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+        "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525963&idx=3&sn=e14ce4e3cfdfcea58b6922a425539dc0",
+        "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+        "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547616&idx=1&sn=14526e27fd6313e06839f154ed6d71e0",
+        "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513216&idx=1&sn=fdf8557fe04699ff0488559c836c2c0a",
+        "https://github.com/NVIDIA/NOCA"
+      ]
+    },
+    {
+      "name": "硬核工程任务",
+      "weight": 5,
+      "targets": [
+        "Grok 5"
+      ]
+    },
+    {
+      "name": "Skill 扩展能力",
+      "weight": 5,
+      "targets": [
+        "https://github.com/0x0funky/agent-sprite-forge",
+        "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "https://github.com/kalil0321/reverse-api-engineer",
+        "https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488191&idx=1&sn=46a94ece6d45cbba22a6f981178d876b",
+        "https://www.langchain.com/blog/towards-automating-eval-engineering"
+      ]
+    },
+    {
+      "name": "Grok 5",
+      "weight": 3,
+      "targets": [
+        "Grok 5",
+        "Artificial Analysis Grok 5 (High)",
+        "Artificial Analysis Grok 5 (Max)"
+      ]
+    },
+    {
+      "name": "Qwen-Audio-4 API",
+      "weight": 1.4,
+      "targets": [
+        "https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247501958&idx=1&sn=d2be70a1a482568419446ab5a33f0c16"
+      ]
+    }
+  ]
+}

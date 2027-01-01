@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488191&idx=1&sn=46a94ece6d45cbba22a6f981178d876b",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzcwmjm3odezoa-3d-3d-idx-1-mid-2247488191-sn-46a94ece6d45cbba22a6f9.json",
+  "title": "开放模型加速科学研究：科研工作者如何使用 Kimi？",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488191&idx=1&sn=46a94ece6d45cbba22a6f981178d876b",
+  "lede": "月之暗面推出「<mark class=\"note-card-hl\">Kimi 生命科学</mark>」套件，同时强调开放权重可以让科研团队在自有集群里做后训练。",
+  "category": "产品",
+  "company": "Kimi",
+  "sections": {
+    "解决什么问题": "新药研发周期长、失败率高，科研工作者既缺少不必自建环境就能用的 AI 工具，又需要在数据不离开内部环境的前提下，把专有实验数据和领域知识融入模型。",
+    "如何解决": "套件在 Kimi Work 与 Kimi.com 同步上线，一次安装即可启用 20 个科研 Skills、连接 10+ 个生物医学数据库，覆盖靶点评估、组学分析、蛋白质设计、科研绘图与论文撰写；另一条路是基于开放权重在自有集群部署并<mark class=\"note-card-hl\">后训练</mark>。",
+    "效果怎样": "文中举例 <mark class=\"note-card-hl\">Benchling</mark> 对 Kimi K3 做专项后训练，用于湿实验问题诊断与方案优化；Periodic Labs 基于 Kimi K2.6 训练材料科学模型 Neon，用于分析 X 射线衍射图谱。套件目前是早期版本。",
+    "洞察与启发": "开放权重在定制化、自主可控和可审计三方面对科研场景有独特价值，Skills 化封装则把专业工具的门槛降给了不会训练模型的研究者。",
+    "相关工作": "月之暗面也承认，在一些高难度科研任务上 Kimi 与前沿模型仍有差距，并表示会继续与科研社区分享进展。"
+  }
+}

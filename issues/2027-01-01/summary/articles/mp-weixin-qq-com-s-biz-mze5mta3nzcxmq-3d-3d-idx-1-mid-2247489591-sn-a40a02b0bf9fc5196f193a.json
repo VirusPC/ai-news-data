@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489591&idx=1&sn=a40a02b0bf9fc5196f193aa1580a27b7",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mze5mta3nzcxmq-3d-3d-idx-1-mid-2247489591-sn-a40a02b0bf9fc5196f193a.json",
+  "title": "MiniMax Research：网络安全需要一个新范式",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489591&idx=1&sn=a40a02b0bf9fc5196f193aa1580a27b7",
+  "lede": "MiniMax 复盘了一轮内部<mark class=\"note-card-hl\">极限安全评估</mark>，提出面向 AI 自动化攻击者的防守新范式。",
+  "category": "实践",
+  "company": "MiniMax",
+  "sections": {
+    "解决什么问题": "大模型降低了 0-day 挖掘门槛，让「许愿式」自动化渗透成为可能，并把攻防推向业务逻辑层；基于木马行为和持久化行为的传统检测规则难以发现这类无持久化攻击。",
+    "如何解决": "团队围绕五项核心能力重构防御，其中包括融合业务风控的 7×24 小时 <mark class=\"note-card-hl\">AI 狩猎中心</mark>，以及在主机侧引入独立的 LLM 巡检 Agent，不依赖可能被致盲的 EDR 管道，主动核查核心服务器状态。",
+    "效果怎样": "第一阶段模拟对抗中，自动化攻击的渗透速度<mark class=\"note-card-hl\">远超预期</mark>；经过半个多月密集的架构治理和 7×24 小时持续自检机制落地，内网被突破的几率大幅降低，文中没有给出具体数字。",
+    "洞察与启发": "拥有高权限的安全产品自身也是代码，会成为 AI 挖洞的目标；防守方需要从静态规则转向用模型持续狩猎。",
+    "相关工作": "本期 AWS 为无人值守编码 Agent 设计独立机器身份，也是在回应凭证被冒用与越权调用的风险。"
+  }
+}

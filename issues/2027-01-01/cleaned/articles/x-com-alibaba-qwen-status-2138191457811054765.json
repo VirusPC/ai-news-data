@@ -1,0 +1,10 @@
+{
+  "id": "https://x.com/Alibaba_Qwen/status/2138191457811054765",
+  "title": "Qwen-Image-3.5 scores 1481 pts and makes Alibaba the #2 lab overall. 🎉 Thanks @arena. Give it a try...",
+  "date": "2026-12-30",
+  "source": "raw/articles/feeds.json",
+  "publisher": "千问",
+  "category": "博客",
+  "url": "https://qwen.ai/research",
+  "text": "Qwen-Image-3.5 scores 1481 pts and makes Alibaba the #2 lab overall. 🎉 Thanks @arena. Give it a try! Arena.ai@arena Exciting news! Qwen-Image-3.5 just landed in the Image Edit Arena with 1481 pts. This release makes @Alibaba_Qwen the #2 lab overall. Qwen-Image-3.5 is tied for #3 (1481 pts) by model in the Image Edit Arena with a median cost of $0.01 per edit, and #4 in Multi Image Edit with 1476 pts. In both arenas, it reshaped the Pareto frontier! See placement and more details in thread. In the Image Edit Arena, Qwen-Image-3.5 marks a +118 pt improvement over its predecessor, Qwen-Image-2.1, which ranks #26 with 1363 pts. It improved across all categories: - #2 in Cartoon, Anime & Fantasy (+126 pts) - #3 in Text Rendering (+167 pts) - #3 in Portraits (+113 pts) - #4 in 3D Imaging & Modeling (+110 pts) - #4 in Product, Branding & Commercial Design (+137 pts) - #5 in Photorealistic & Cinematic Imagery (+105 pts) - #10 in Agentic (+77 pts) Congrats to the @Alibaba_Qwen team on this release! 🔗 View Quoted Tweet 💬81🔄70❤️1364👀76003📊183 ⚡ Powered by xgo.ing"
+}

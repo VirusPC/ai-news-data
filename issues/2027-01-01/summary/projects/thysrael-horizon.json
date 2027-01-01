@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/Thysrael/Horizon",
+  "source": "cleaned/projects/thysrael-horizon.json",
+  "title": "Horizon",
+  "link": "https://github.com/Thysrael/Horizon",
+  "lede": "Horizon 是开源的<mark class=\"note-card-hl\">个人 AI 新闻雷达</mark>，自动收集、筛选并摘要多个来源的信息，生成每日简报。",
+  "category": "开源",
+  "company": "Thysrael",
+  "purpose": "个人 AI 新闻雷达：聚合 RSS、Hacker News、Reddit、X、GitHub 等来源，按自定义评分筛选后生成中英文每日简报。",
+  "change": "本周 GitHub Trending 周榜第 1，上周未进榜；窗口结束日及之前最近的 Release 发布于 2026-12-28。",
+  "sections": {
+    "解决什么问题": "好内容分散在各种 feed、论坛和时间线里，而注意力有限，需要有人替读者收集、过滤和去重。",
+    "如何解决": "Horizon 聚合 RSS、Hacker News、Reddit、Telegram、X、GitHub 等来源，用 Processing Profiles 为不同类型的内容定义 <mark class=\"note-card-hl\">0–10</mark> 评分标准和输出结构，合并重复报道，并按需补充历史简报、网络背景与社区讨论。",
+    "效果怎样": "可以生成多语言 Markdown 简报，发布到 GitHub Pages，并推送到飞书、邮件和微信等渠道；<mark class=\"note-card-hl\">v2.1.0</mark> 新增 Bluesky、GitHub Trending 与企业微信推送。",
+    "洞察与启发": "个人信息流正在被可配置的 LLM 评分与摘要管线接管，读什么由自己写的规则决定，而不是平台算法。",
+    "相关工作": "它和 AI 资讯周报这类「多源抓取、筛选、再摘要」的流程思路相近。"
+  },
+  "stars": 24979,
+  "license": "MIT"
+}

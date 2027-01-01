@@ -1,0 +1,16 @@
+{
+  "id": "https://www.warp.dev/blog/software-factory-as-code",
+  "source": "cleaned/articles/warp-dev-blog-software-factory-as-code.json",
+  "title": "How to define software factories as code",
+  "link": "https://www.warp.dev/blog/software-factory-as-code",
+  "lede": "Warp 介绍如何用开源的 <mark class=\"note-card-hl\">Open Factory Spec</mark> 以代码形式定义软件工厂。",
+  "category": "实践",
+  "company": "Warp",
+  "sections": {
+    "解决什么问题": "多个 Agent 协作写软件时，工厂的结构、协作方式和效果衡量缺少一份可以版本化管理的描述。",
+    "如何解决": "用 Open Factory Spec 定义软件工厂，用 <mark class=\"note-card-hl\">blueprints</mark> 协调 Agent，用 evals 衡量表现，并附上 Warp 团队的最佳实践。",
+    "效果怎样": "订阅摘要没有给出<mark class=\"note-card-hl\">量化结果</mark>，只说明了规范本身与实践建议。",
+    "洞察与启发": "把 Agent 编排当成代码管理，软件工厂就能像基础设施一样被评审、复用和迭代。",
+    "相关工作": "Warp 同期另一篇文章认为验证是代码评审瓶颈的最大来源，建议精简测试、加快静态检查并引入 QA Agent。"
+  }
+}

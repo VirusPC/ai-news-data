@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812397&idx=1&sn=110f8dfea0ce19e6cd93f6e36315d688",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mjm5odywmji2ma-3d-3d-idx-1-mid-2649812397-sn-110f8dfea0ce19e6cd93f6.json",
+  "title": "边界比能力更早决定 Agent 的成败",
+  "link": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812397&idx=1&sn=110f8dfea0ce19e6cd93f6e36315d688",
+  "lede": "腾讯工程师提出用可逆性、可预知性、存续期和使用者<mark class=\"note-card-hl\">四把尺子</mark>给 Agent 任务分级，再决定确定性外壳加多厚。",
+  "category": "实践",
+  "company": "腾讯",
+  "sections": {
+    "解决什么问题": "企业 Agent 上线后常常靠事故驱动打补丁，退款上限、审批节点和超时时长都说不清依据，外壳该在哪里加厚、加多厚缺少方法。",
+    "如何解决": "文章用 R 可逆性、P 可预知性、S 存续期、U 使用者四个事前可观测的问题，把任务钉在风险坐标的一个格子上，再据此设计审批、权限与真值归属；可逆性排第一，因为单步可靠性做不到 100%，只能让出错后果<mark class=\"note-card-hl\">可承受</mark>。",
+    "效果怎样": "文章以方法论和案例为主，例如一个客服 Agent 的单笔退款被封在 <mark class=\"note-card-hl\">500 元</mark>，只因上个月退错过一笔 8000 元，用来说明补丁式设计的问题；没有量化评测。",
+    "洞察与启发": "功能「顺手也给隔壁组用一下」这类小变化，会让 Agent 悄悄升一个风险等级，应当当成架构变更来评审。",
+    "相关工作": "AWS 为无人值守编码 Agent 设计机器身份、恩熙数字人区分群聊上下文与个人权限，处理的都是 Agent「替谁行事」的问题。"
+  }
+}

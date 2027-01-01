@@ -1,0 +1,10 @@
+{
+  "id": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+  "title": "🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! It supports te...",
+  "date": "2026-12-30",
+  "source": "raw/articles/feeds.json",
+  "publisher": "千问",
+  "category": "博客",
+  "url": "https://qwen.ai/research",
+  "text": "🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! It supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution. Main upgrades: - Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes. - Up to 10 reference images: fuse people, objects, scenes, and styles into one image, and edit exactly what you point to. - Native RGBA transparency: outputs four-channel transparent images directly, ready to drop into posters and game engines. - Multilingual and world-aware: renders dozens of languages natively for cross-market localization, with stronger world knowledge and reasoning. Price: - Input: $0.008 / image (both 1K and 2K) - Output: $0.012 / image (1K), $0.024 / image (2K) Learn more about Qwen-Image-3.5 and try it out! 👀 - Blog:qwen.ai/blog?id=qwen-i…ZZ - QwenCloud:qwencloud.com/models/qwen-im…cW Your browser does not support the video tag. 🔗 View on Twitter 💬531🔄1036❤️11640👀941530📊2504 ⚡ Powered by xgo.ing"
+}
