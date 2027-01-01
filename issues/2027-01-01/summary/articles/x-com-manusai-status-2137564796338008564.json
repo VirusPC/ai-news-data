@@ -1,0 +1,16 @@
+{
+  "id": "https://x.com/ManusAI/status/2137564796338008564",
+  "source": "cleaned/articles/x-com-manusai-status-2137564796338008564.json",
+  "title": "Rome wasn’t built in a day. Good thing Manus works nights, too. Meet Persistent Mode. Set the bar ...",
+  "link": "https://x.com/ManusAI/status/2137564796338008564",
+  "lede": "Manus 推出 <mark class=\"note-card-hl\">Persistent Mode</mark>，让 Agent 持续构建、测试并打磨产出，直到达到用户设定的标准。",
+  "category": "产品",
+  "company": "Manus",
+  "sections": {
+    "解决什么问题": "复杂任务一次生成往往达不到用户的标准，用户需要反复返工和追问。",
+    "如何解决": "用户先把标准定高，Manus 再花更长时间自行构建、测试和迭代；Manus 转发的用户实测提到，这一模式在 Manus 2.0 Max 中由 <mark class=\"note-card-hl\">GPT-6.3 Astra</mark> 驱动。",
+    "效果怎样": "那位用户让 Manus 用<mark class=\"note-card-hl\">交互式 3D</mark> 可视化一条提示词从新加坡到 OpenAI GPU 再返回的旅程，Manus 持续迭代完善页面；官方没有给出量化指标。",
+    "洞察与启发": "把「用时间换质量」做成显式模式，说明 Agent 产品正在从单次应答走向长程自治。",
+    "相关工作": "同期 AWS Bedrock Managed Agents 与火山引擎 AgentKit 都在基础设施层支持长时间运行的 Agent 任务。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/NVIDIA/NOCA",
+  "source": "cleaned/projects/nvidia-noca.json",
+  "title": "NOCA",
+  "link": "https://github.com/NVIDIA/NOCA",
+  "lede": "NOCA 是 NVIDIA 开源的<mark class=\"note-card-hl\">计算机操作 Agent</mark> 与 CLI，在隔离的目标机上运行桌面、浏览器和终端任务。",
+  "category": "开源",
+  "company": "NVIDIA",
+  "purpose": "面向研究者的实验性工具包，用于研究 AI Agent 如何安全地操作桌面应用、浏览器和终端。",
+  "change": "本周 GitHub Trending 周榜第 4，上周未进榜；窗口结束日及之前最近的 Release 发布于 2026-12-23。",
+  "sections": {
+    "解决什么问题": "研究 AI 安全地操作计算机，需要隔离环境、可以替换的模型配置，以及能回看的动作记录。",
+    "如何解决": "NOCA 提供配置、运行和检查实验所需的 Agent 与工具，<mark class=\"note-card-hl\">NVIDIA OpenShell</mark> 提供带文件系统与网络访问控制的沙箱，目标机与 Agent 沙箱彼此分离；规划与执行可以分别换用不同模型。",
+    "效果怎样": "示例实验从一个终端并行驱动<mark class=\"note-card-hl\">八台虚拟机</mark>、八个沙箱和八个任务，并记录工具审批、动作与结果；仓库附有 OSWorld 等基准的运行结果。",
+    "洞察与启发": "计算机操作 Agent 的研究重点正从「能不能做」转向「怎样用沙箱策略、凭证分离和审批来约束它」。",
+    "相关工作": "本期 AWS Bedrock Managed Agents 与火山引擎 AgentKit 也都把隔离执行环境和权限审计放在核心位置。"
+  },
+  "stars": 15260,
+  "license": "Apache-2.0"
+}

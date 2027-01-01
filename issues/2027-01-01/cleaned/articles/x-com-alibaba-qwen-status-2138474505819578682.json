@@ -1,0 +1,10 @@
+{
+  "id": "https://x.com/Alibaba_Qwen/status/2138474505819578682",
+  "title": "Qwen-Audio-4-TTS ranks #1 in English on both Speech Arena leaderboards. Thanks @ArtificialAnlys! Now...",
+  "date": "2026-12-31",
+  "source": "raw/articles/feeds.json",
+  "publisher": "千问",
+  "category": "博客",
+  "url": "https://qwen.ai/research",
+  "text": "Qwen-Audio-4-TTS ranks #1 in English on both Speech Arena leaderboards. Thanks @ArtificialAnlys! Now available globally. Try it out! 🎙️ Artificial Analysis@ArtificialAnlys Alibaba's Qwen-Audio-4-TTS takes #1 in English on both Artificial Analysis Speech Arena leaderboards: Provider Voice and Controlled Voice For now, its API is only available via Aliyun, and not yet globally via Alibaba Cloud ➤ Provider Voice: #1, on par with Qwen-Audio-3.1-TTS-Plus ➤ Controlled Voice: #1 in English, just ahead of MOSS-TTS-2.0-Pro-Preview ➤ Mandarin: #3, behind Seed TTS 3.0 and MOSS-TTS-2.0-Pro-Preview Congratulations to @Alibaba_Qwen on the release! 🧵 🔗 View Quoted Tweet 💬40🔄42❤️548👀49387📊92 ⚡ Powered by xgo.ing"
+}

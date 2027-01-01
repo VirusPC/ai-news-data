@@ -1,0 +1,8 @@
+{
+  "gaps": [
+    {
+      "path": "models/Grok-5.json#speed",
+      "reason": "cleaned/models/Grok-5.json 的速度与速度名次为空（本期 OpenRouter 官方端点目录没有 Grok 5），卡片速度写「暂无」。"
+    }
+  ]
+}

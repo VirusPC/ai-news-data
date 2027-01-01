@@ -1,0 +1,70 @@
+{
+  "id": "OpenRouter 编程用量",
+  "source": "raw/models/openrouter-rankings-programming.json",
+  "publisher": "OpenRouter",
+  "category": "模型榜单",
+  "url": "https://openrouter.ai/rankings",
+  "publish_date": null,
+  "items": [
+    {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "value": 49.4
+    },
+    {
+      "name": "Hy4.1 flash",
+      "value": 11.96
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "value": 9.84
+    },
+    {
+      "name": "Muse Ember 1.1",
+      "value": 6.76
+    },
+    {
+      "name": "Kimi K3.1 Pro",
+      "value": 4.09
+    },
+    {
+      "name": "DeepSeek V4.1 Flash",
+      "value": 3.42
+    },
+    {
+      "name": "Hy4 flash",
+      "value": 2.92
+    },
+    {
+      "name": "GLM 5.3 Flash",
+      "value": 2.69
+    },
+    {
+      "name": "Nemotron 3.5 Super VL (free)",
+      "value": 2.32
+    },
+    {
+      "name": "GPT-6 Luna",
+      "value": 1.89
+    },
+    {
+      "name": "Claude Opus 5.5",
+      "value": 1.62
+    },
+    {
+      "name": "Gemini 4 Neon",
+      "value": 1.37
+    },
+    {
+      "name": "MiMo-V2.6-Flash",
+      "value": 1.32
+    },
+    {
+      "name": "Solar Mini 4.5",
+      "value": 1.27
+    },
+    {
+      "name": "Mistral 5 Flash",
+      "value": 1.18
+    }
+  ]
+}

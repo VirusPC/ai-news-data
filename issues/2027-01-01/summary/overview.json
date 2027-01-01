@@ -1,0 +1,100 @@
+{
+  "skill": {
+    "name": "weekly-ai-blogs-digest",
+    "version": "0.0.12"
+  },
+  "themes": [
+    {
+      "kind": "model",
+      "tag": "硬核工程任务",
+      "text": "本周模型侧的重点，是把前沿能力指向更硬的工程与科学任务。Grok 5 以 beta 形式上线，定位编码、工程与知识工作，官方称它面向芯片设计、车辆仿真和开放研究问题，并在 SpaceX 与 Tesla 的真实工程基准上超过所有公开可用模型；官方表格中 CodeBench 4.1 为 67.5%，Terminal-Bench 4.1 为 67.7%。本期 Artificial Analysis 智力指数给它 60 分，在 123 个有分模型中排第 7，定价为每百万 token 输入 2 美元、输出 6 美元，beta 期间 API 五折。",
+      "refs": [
+        {
+          "id": "Grok 5",
+          "label": "Grok 5"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "托管运行时",
+      "text": "企业 Agent 的竞争正在下沉到运行时。AWS 预览推出 Amazon Bedrock Managed Agents for OpenAI，托管运行 Codex harness；火山引擎 AgentKit 升级执行面、沙箱与控制面，支持断点恢复和统一审计。身份与可观测是另一半：AWS 让无人值守的编码 Agent 经 AgentCore gateway 用机器身份访问模型，恩熙同学分开群聊上下文与个人权限，DataWorks DataAgent 用 trace 定位慢请求，NOCA 则把沙箱隔离带进计算机操作 Agent 研究。",
+      "refs": [
+        {
+          "id": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+          "label": "Amazon Bedrock Managed Agents for OpenAI"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525963&idx=3&sn=e14ce4e3cfdfcea58b6922a425539dc0",
+          "label": "AgentKit"
+        },
+        {
+          "id": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+          "label": "AgentCore gateway"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547616&idx=1&sn=14526e27fd6313e06839f154ed6d71e0",
+          "label": "恩熙同学"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513216&idx=1&sn=fdf8557fe04699ff0488559c836c2c0a",
+          "label": "DataWorks DataAgent"
+        },
+        {
+          "id": "https://github.com/NVIDIA/NOCA",
+          "label": "NOCA"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "审核瓶颈",
+      "text": "AI 把写代码变快之后，瓶颈移到了人工审核。淘宝交易研发团队复盘 8 个月落地，近一个多月一百多个真实需求里，清晰的局部改动约一半能走到预发，人工把关仍是串行瓶颈；腾讯提出架构驱动开发，用 arch-model 这类共同架构视图替代全量审码和文档驱动开发；CodeRabbit 认为没人逐行读代码时也该保留 pull request，让它承载测试是否覆盖关键场景的证据。Amp 的 Files pane 则按重要性排序改动，让人只钻取值得看的文件。",
+      "refs": [
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547666&idx=1&sn=fad0b62fb3a4726416e03d0f331dc089",
+          "label": "淘宝交易研发团队"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812419&idx=1&sn=98c5e4ca3748fac76b2bad74f06afc11",
+          "label": "架构驱动开发"
+        },
+        {
+          "id": "https://coderabbit.ai/blog/if-nobody-reads-the-code-why-bother-with-pull-requests",
+          "label": "pull request"
+        },
+        {
+          "id": "https://ampcode.com/news/one-file-at-a-time",
+          "label": "Files pane"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "tag": "Skill 扩展能力",
+      "text": "Skill 正在成为给 Agent 加能力的通用单位。本周 GitHub Trending 前五里，agent-sprite-forge 用一组 Skills 让编码 Agent 生成 2D 游戏美术和浏览器游戏，ui-ux-pro-max-skill 把设计系统生成交给 Agent，reverse-api-engineer 把没有 API 的网站逆向成带类型的客户端。厂商也在跟进：Kimi 生命科学一次安装启用 20 个科研 Skills，LangChain 的 Eval Engineering Skill 从仓库和 traces 起草评测任务。",
+      "refs": [
+        {
+          "id": "https://github.com/0x0funky/agent-sprite-forge",
+          "label": "agent-sprite-forge"
+        },
+        {
+          "id": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "label": "ui-ux-pro-max-skill"
+        },
+        {
+          "id": "https://github.com/kalil0321/reverse-api-engineer",
+          "label": "reverse-api-engineer"
+        },
+        {
+          "id": "https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488191&idx=1&sn=46a94ece6d45cbba22a6f981178d876b",
+          "label": "Kimi 生命科学"
+        },
+        {
+          "id": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+          "label": "Eval Engineering Skill"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "gaps": [
+    {
+      "path": "projects/opendatalab-mineru.json#license",
+      "reason": "opendatalab/MinerU 的 GitHub 仓库没有可识别的 SPDX 许可，license 留空。"
+    },
+    {
+      "path": "projects/anhao-ai-pose-gallery-zh.json#released",
+      "reason": "anhao/ai-pose-gallery-zh 在窗口结束日 2026-12-31 及之前没有可核验的 GitHub Release，released 留空，不把仓库创建日或窗口之后的发布写成当期发布。"
+    },
+    {
+      "path": "models/Grok-5.json#speed",
+      "reason": "本期 raw/models/openrouter-official-endpoints.json 中没有 Grok 5 的官方标准档延迟与吞吐，速度与速度名次留空。"
+    },
+    {
+      "path": "models/Ling-3.3-Flash.json",
+      "reason": "Artificial Analysis 记录 Ling 3.3 Flash（InclusionAI，2026-12-25）与 Xing4.1-Flash（China Telecom AI，2026-12-30）在窗口内发布，但两家不在订阅 OPML 中，本期 raw/ 没有官方发布原文；按 Skill 不能手写发布方，本期不出模型条目。"
+    },
+    {
+      "path": "models/Qwen-Image-3.5.json",
+      "reason": "Qwen-Image-3.5（2026-12-30）与 Qwen-Audio-4 系列（2026-12-31）是图像与语音模型，本期 raw/models/aa-language-models.json（语言模型目录）与 OpenRouter 官方端点里都没有对应价格、速度与智力指数，不出模型事实条目；发布原文留在文章候选里。"
+    }
+  ]
+}

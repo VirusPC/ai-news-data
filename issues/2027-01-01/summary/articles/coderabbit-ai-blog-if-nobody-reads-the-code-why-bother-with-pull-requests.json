@@ -1,0 +1,16 @@
+{
+  "id": "https://coderabbit.ai/blog/if-nobody-reads-the-code-why-bother-with-pull-requests",
+  "source": "cleaned/articles/coderabbit-ai-blog-if-nobody-reads-the-code-why-bother-with-pull-requests.json",
+  "title": "If nobody reads the code, why bother with pull requests?",
+  "link": "https://coderabbit.ai/blog/if-nobody-reads-the-code-why-bother-with-pull-requests",
+  "lede": "CodeRabbit 认为即使没人逐行读代码，<mark class=\"note-card-hl\">pull request</mark> 仍然值得保留。",
+  "category": "实践",
+  "company": "CodeRabbit",
+  "sections": {
+    "解决什么问题": "编码 Agent 大量提交之后，人工逐行评审沦为形式，不少人开始把 PR 称为走过场，质疑这套流程还有没有意义。",
+    "如何解决": "作者主张按风险区分变更：改按钮错字可以直接上线，改变行为的变更则要在 PR 里回答<mark class=\"note-card-hl\">测试是否覆盖</mark>关键场景，例如支付成功后超时重试会不会重复扣款。",
+    "效果怎样": "文章用一次假想的<mark class=\"note-card-hl\">重复扣款</mark>事故说明：一个名为 retry after timeout 的测试可能照样通过，因为它只模拟了请求没到达支付方的情形。文章给出的是论证，没有量化数据。",
+    "洞察与启发": "PR 的价值正在从「谁点了批准」转向「留下可追溯的验证证据」。",
+    "相关工作": "腾讯的降熵文章和淘宝的 AI Coding 复盘同样指出，人工审码已经成为 AI 研发的瓶颈。"
+  }
+}

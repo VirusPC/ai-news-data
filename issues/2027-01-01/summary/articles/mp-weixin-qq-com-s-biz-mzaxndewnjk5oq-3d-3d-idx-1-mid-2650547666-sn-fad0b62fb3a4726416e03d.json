@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547666&idx=1&sn=fad0b62fb3a4726416e03d0f331dc089",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzaxndewnjk5oq-3d-3d-idx-1-mid-2650547666-sn-fad0b62fb3a4726416e03d.json",
+  "title": "把 AI Coding 用在淘宝交易研发里：我们踩过的 4 个坑",
+  "link": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547666&idx=1&sn=fad0b62fb3a4726416e03d0f331dc089",
+  "lede": "淘宝交易研发团队复盘 8 个月的 AI Coding 落地，方案从 Skill 驱动改成<mark class=\"note-card-hl\">工程化 Harness</mark> 加可视化追踪评测。",
+  "category": "实践",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "在复杂核心业务里，AI 对 PRD 缺乏有效阅读、产物难以快速 Loop 验证、历史背景与跨仓关联缺失，离可上线还有差距，人工审核成了多 Agent 并行时的瓶颈。",
+    "如何解决": "团队围绕 AI 提效的定位、Skill 与工程化的边界、工具推广、功能优化取舍和<mark class=\"note-card-hl\">实践检验真理</mark>五个问题反复验证，把最早的 Skill 驱动方案改成工程化 Harness，并配上可视化追踪评测。",
+    "效果怎样": "近一个多月跑了一百多个真实需求，比较清晰的局部改动差不多有<mark class=\"note-card-hl\">一半</mark>能一路走到预发。",
+    "洞察与启发": "价值在向「决定做什么」和「弄清为什么有效」两端移动，中间写代码省下的力气转嫁到了人工把关输入和输出上。",
+    "相关工作": "腾讯的架构驱动开发文章和 CodeRabbit 关于 PR 的讨论，都在回答人审不过来之后怎么办。"
+  }
+}

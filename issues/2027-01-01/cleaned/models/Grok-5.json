@@ -1,0 +1,72 @@
+{
+  "id": "Grok 5",
+  "name": "Grok 5",
+  "release_url": "https://x.ai/news/grok-5",
+  "openrouter_slug": "x-ai/grok-5",
+  "released": "2026-12-31",
+  "price": {
+    "input": 2,
+    "output": 6,
+    "unit": "USD per million tokens",
+    "source": "release_article",
+    "source_url": "https://x.ai/news/grok-5",
+    "source_quote": "Grok 5 is priced at $2/M input, $6/M output, and $0.2/M cached tokens.",
+    "rank": 60,
+    "rank_of": 121,
+    "rank_metric": "blended_input_plus_3_output_over_4",
+    "rank_source": "artificial_analysis",
+    "rank_value": 5,
+    "rank_variant": "Grok 5 (High)"
+  },
+  "speed": {
+    "latency_s": null,
+    "throughput_tps": null,
+    "source": "openrouter_official_standard",
+    "note": "本期 OpenRouter 官方端点目录中没有 Grok 5 的官方标准档延迟与吞吐，速度暂无。",
+    "rank": null,
+    "rank_of": null,
+    "rank_metric": "latency_p50_s",
+    "rank_source": "openrouter_official_standard"
+  },
+  "aa": {
+    "intelligence_index": 60,
+    "rank": 7,
+    "rank_of": 123,
+    "variant": "Grok 5 (High)",
+    "aa_slug": "grok-5-high",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 839,
+    "scored_models": 123,
+    "intelligence_index_version": 5.1,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2027-01-01T09:22:14+08:00",
+    "coding_index": null
+  },
+  "best_for": {
+    "text": "面向工程、数学与科学难题，如芯片设计、车辆仿真和开放研究问题；本期以 beta 形式开放。",
+    "source": "release_article",
+    "source_url": "https://x.com/SpaceXSI/status/2138737896547057845",
+    "source_file": "raw/articles/feeds.json",
+    "source_quote": "Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle simulation to open research questions."
+  },
+  "source": "raw/models/release-grok-5.json",
+  "publisher": "xAI",
+  "category": "博客",
+  "url": "https://x.ai/news",
+  "intelligence": {
+    "intelligence_index": 60,
+    "rank": 7,
+    "rank_of": 123,
+    "variant": "Grok 5 (High)",
+    "aa_slug": "grok-5-high",
+    "rank_method": "competition（同分同名次，下一有效名次跳过）",
+    "catalog_size": 839,
+    "scored_models": 123,
+    "intelligence_index_version": 5.1,
+    "tier": "free",
+    "source": "Artificial Analysis",
+    "fetched_at": "2027-01-01T09:22:14+08:00",
+    "coding_index": null
+  }
+}

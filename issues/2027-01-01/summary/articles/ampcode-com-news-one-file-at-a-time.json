@@ -1,0 +1,16 @@
+{
+  "id": "https://ampcode.com/news/one-file-at-a-time",
+  "source": "cleaned/articles/ampcode-com-news-one-file-at-a-time.json",
+  "title": "Ah, Files.",
+  "link": "https://ampcode.com/news/one-file-at-a-time",
+  "lede": "Amp 新增 <mark class=\"note-card-hl\">Files pane</mark>，让开发者不用翻完整 diff 也能按文件查看 Agent 的改动。",
+  "category": "产品",
+  "company": "Amp",
+  "sections": {
+    "解决什么问题": "越来越多人不再阅读 Agent 生成的代码，但偶尔仍要深入具体文件，滚动一整面 diff 墙效率很低。",
+    "如何解决": "Files 面板按文件夹分组变更文件、<mark class=\"note-card-hl\">按重要性排序</mark>并弱化可以跳过的文件，支持 ⌘O 或 Ctrl+O 快速跳转、直接在 diff 里编辑工作区改动、查看符号树，并接入 LSP 提供悬停提示、跳转定义与引用。",
+    "效果怎样": "移动端在有符号时默认以<mark class=\"note-card-hl\">符号视图</mark>打开文件；选中一段代码可以让 Amp 解释。官方没有给出量化数据。",
+    "洞察与启发": "编码 Agent 的审阅界面正在从完整 diff 转向按重要性筛选的导航。",
+    "相关工作": "CodeRabbit 同期讨论了没人读代码时 PR 还剩什么价值。"
+  }
+}

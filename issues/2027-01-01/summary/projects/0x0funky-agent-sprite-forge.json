@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/0x0funky/agent-sprite-forge",
+  "source": "cleaned/projects/0x0funky-agent-sprite-forge.json",
+  "title": "agent-sprite-forge",
+  "link": "https://github.com/0x0funky/agent-sprite-forge",
+  "lede": "agent-sprite-forge 是一组 <mark class=\"note-card-hl\">Agent Skills</mark>，把一句需求变成 2D 游戏美术，乃至能在浏览器里玩的游戏。",
+  "category": "开源",
+  "company": "0x0funky",
+  "purpose": "给编码 Agent 用的 Skills，生成 2D 游戏角色、招式、地图和可在浏览器运行的完整游戏。",
+  "change": "本周 GitHub Trending 周榜第 2，上周未进榜；窗口结束日及之前最近的 Release 发布于 2026-12-31。",
+  "sections": {
+    "解决什么问题": "独立开发者制作 2D 游戏的角色、动作和地图美术成本高、周期长。",
+    "如何解决": "项目以 Agent Skills 形式运行在 Claude Code、Codex、Grok 和 Antigravity 中，<mark class=\"note-card-hl\">一个 AI 订阅</mark>就够用，不需要 API key，可以生成角色、招式、地图和完整的浏览器游戏。",
+    "效果怎样": "项目展示的短片里，场景、主角、Boss、装备和特效都由它制作（Claude 导演、Codex 绘制），并提供含两个 Boss 的免费试玩版 HUNDRED BONES；示例中三套服装配五种武器生成了 <mark class=\"note-card-hl\">15</mark> 组待机动作。",
+    "洞察与启发": "多个编码 Agent 分工协作，一个导演、一个绘制，正在被用于创意生产，而不只是写代码。",
+    "相关工作": "本期 ui-ux-pro-max-skill 同样用 Skill 给编码 Agent 补上设计方面的能力。"
+  },
+  "stars": 15969,
+  "license": "MIT"
+}

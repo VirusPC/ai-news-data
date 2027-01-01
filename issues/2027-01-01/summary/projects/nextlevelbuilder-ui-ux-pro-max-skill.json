@@ -1,0 +1,20 @@
+{
+  "id": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "source": "cleaned/projects/nextlevelbuilder-ui-ux-pro-max-skill.json",
+  "title": "ui-ux-pro-max-skill",
+  "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "lede": "ui-ux-pro-max-skill 是一个为多平台 UI/UX 开发提供<mark class=\"note-card-hl\">设计知识</mark>的 AI Skill。",
+  "category": "开源",
+  "company": "nextlevelbuilder",
+  "purpose": "给 AI 编码工具提供专业 UI/UX 设计判断，按项目需求生成完整的设计系统。",
+  "change": "本周 GitHub Trending 周榜第 5，上周未进榜；窗口结束日及之前最近的 Release 发布于 2026-08-13。",
+  "sections": {
+    "解决什么问题": "AI 编码工具生成的界面常常缺少专业设计判断，风格、配色和版式不统一。",
+    "如何解决": "v2.0 的旗舰功能 <mark class=\"note-card-hl\">Design System Generator</mark> 会分析项目需求，推理出一整套定制设计系统，包括页面模式、视觉风格、配色和 CTA 布局建议。",
+    "效果怎样": "README 的示例为一家水疗店生成推荐设计系统，给出 Hero-Centric + Social Proof 页面模式、<mark class=\"note-card-hl\">Soft UI Evolution</mark> 风格和具体色值；项目支持多个平台与框架。",
+    "洞察与启发": "把设计知识以 Skill 形式注入 Agent，是弥补模型审美短板的低成本做法。",
+    "相关工作": "本期 agent-sprite-forge 同样用 Skills 扩展编码 Agent 的创意能力。"
+  },
+  "stars": 177369,
+  "license": "MIT"
+}

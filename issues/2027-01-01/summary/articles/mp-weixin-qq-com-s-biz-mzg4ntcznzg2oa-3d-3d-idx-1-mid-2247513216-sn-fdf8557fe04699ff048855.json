@@ -1,0 +1,16 @@
+{
+  "id": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513216&idx=1&sn=fdf8557fe04699ff0488559c836c2c0a",
+  "source": "cleaned/articles/mp-weixin-qq-com-s-biz-mzg4ntcznzg2oa-3d-3d-idx-1-mid-2247513216-sn-fdf8557fe04699ff048855.json",
+  "title": "从黑盒到可观测：DataWorks DataAgent 的可观测能力建设",
+  "link": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513216&idx=1&sn=fdf8557fe04699ff0488559c836c2c0a",
+  "lede": "阿里云 DataWorks 基于 <mark class=\"note-card-hl\">OpenTelemetry</mark> 为 DataAgent 建设可观测能力，把一次交互拆成 trace、log、metric 三类信号。",
+  "category": "架构",
+  "company": "阿里",
+  "sections": {
+    "解决什么问题": "DataAgent 已经演进为跨控制台、IDE、BFF、模型网关、MCP 与数据服务的 Agent，一次「慢」或「卡住」可能牵涉多个系统和团队，只靠 JSONL 日志难以还原调用之间的父子关系。",
+    "如何解决": "团队用 trace 把 interaction、llm_request、tool、blocked_on_user、execution 等 span 组织成可查询、可下钻的诊断视图，并做跨进程上下文传播，覆盖 subagent 并发、MCP 与<mark class=\"note-card-hl\">模型网关</mark>。",
+    "效果怎样": "一次约 120s 的慢请求展开后，第二次模型请求约 <mark class=\"note-card-hl\">99.1s</mark>，第一次约 19.4s，工具执行只有约 1.2s，直接定位到慢在模型生成。",
+    "洞察与启发": "可观测不是附加功能，而是企业 Agent 走向规模化使用的基础设施。",
+    "相关工作": "恩熙数字人用 routeId 串联每轮记录，火山引擎 AgentKit 也把观测与评测列为 Agent 基础设施的一部分。"
+  }
+}
